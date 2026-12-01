@@ -1,0 +1,80 @@
+agent_id: jeroen-janssen-housing-strategy-resident-experience-and-keynotes
+name: "Jeroen Janssen \xB7 Housing strategy, resident experience and keynotes"
+a2a_config:
+  agent_card_url: https://jeroen-janssen.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: liven-world-development
+  name: "Liven World \xB7 development partner for residential environments"
+  tags:
+  - residential development
+  - area development
+  - development partner
+  - neighbourhood
+  - living infrastructure
+  - woningontwikkeling
+  - gebiedsontwikkeling
+  - ontwikkelpartner
+  - woonwijk
+  - voorzieningen
+- id: rede-experience-architecture
+  name: "REDE \xB7 experience architecture for a specific place"
+  tags:
+  - experience architecture
+  - resident experience
+  - programme
+  - plinth
+  - spatial brief
+  - operations
+  - experience-architectuur
+  - bewonerservaring
+  - invulling
+  - plint
+  - ruimtelijke brief
+  - exploitatie
+- id: xd-experience-diagnostic
+  name: "XD \xB7 Experience Diagnostic before capital commits"
+  tags:
+  - pre-investment
+  - experience diligence
+  - acquisition
+  - build-to-rent
+  - hold period
+  - underwriting
+  - investment committee
+  - aankoop
+  - investeringsbesluit
+  - belegger
+  - family office
+  - haalbaarheid
+  - plinthuur
+- id: speaking-keynotes
+  name: "Speaking \xB7 keynotes and closed sessions"
+  tags:
+  - keynote
+  - speaker
+  - housing
+  - IC offsite
+  - board session
+  - spreker
+  - lezing
+  - congres
+  - wonen
+  - bestuurssessie
+health_check:
+  url: https://jeroen-janssen.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://jeroen-janssen.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Routing agent for the practice of Jeroen Janssen, place strategist for
+  housing. It matches a client question to one of four practice lines (Liven World,
+  REDE, XD, Speaking), says in one sentence why that line fits and returns the service
+  page and the contact route, in Dutch or English. A specific question that could
+  go two ways gets one short clarifying question. The agent only routes: Jeroen does
+  the advisory work himself and handles every enquiry personally via the contact page.'
+version: 1.1.1

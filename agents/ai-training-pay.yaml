@@ -1,0 +1,58 @@
+agent_id: ai-training-pay
+name: AI Training Pay
+a2a_config:
+  agent_card_url: https://www.aitrainingpay.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-ai-training-jobs
+  name: Search open AI training jobs
+  tags:
+  - jobs
+  - ai training
+  - rlhf
+  - data annotation
+  - remote work
+  - pay
+- id: ai-training-pay
+  name: What AI training work pays
+  tags:
+  - pay
+  - salary
+  - hourly rate
+  - ai training
+  - labor market
+- id: ai-training-platform
+  name: Is an AI training platform legit?
+  tags:
+  - due diligence
+  - scam check
+  - ai training platforms
+  - contractor work
+- id: new-ai-training-jobs
+  name: New AI training jobs this week
+  tags:
+  - jobs
+  - new listings
+  - ai training
+- id: list-platforms-and-fields
+  name: Platforms and fields covered
+  tags:
+  - reference
+  - ai training platforms
+health_check:
+  url: https://www.aitrainingpay.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.aitrainingpay.com/about
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Finds open AI training jobs (RLHF, model evaluation, data annotation,
+  expert data, language and voice work) from 16 platforms'' public job boards, with
+  each role''s stated pay normalized to hourly, and answers whether an AI training
+  platform is legit with sourced profiles. Results are ordered by pay; referral bonuses
+  never change the order. Read-only, free, no sign-in. Ask in plain English or call
+  a skill with a data part {"skill": "<id>", "arguments": {...}}.'
+version: 1.0.0

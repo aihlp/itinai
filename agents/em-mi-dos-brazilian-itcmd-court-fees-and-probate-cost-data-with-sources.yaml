@@ -1,0 +1,67 @@
+agent_id: em-mi-dos-brazilian-itcmd-court-fees-and-probate-cost-data-with-sources
+name: "Em Mi\xFAdos: Brazilian ITCMD, court fees and probate cost data with sources"
+a2a_config:
+  agent_card_url: https://api.emmiudos.com.br/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: cobertura
+  name: 'Coverage: states and courts with checked data'
+  tags:
+  - brazil
+  - coverage
+  - itcmd
+  - court-fees
+- id: aliquotas-itcmd
+  name: ITCMD rate table of one Brazilian state
+  tags:
+  - brazil
+  - tax
+  - itcmd
+  - estate-tax
+  - gift-tax
+- id: calcular-itcmd
+  name: Calculate Brazilian ITCMD (estate or gift tax)
+  tags:
+  - brazil
+  - tax
+  - itcmd
+  - estate-tax
+  - gift-tax
+  - inheritance
+- id: calcular-custas
+  name: Calculate initial court fees (Brazilian state courts)
+  tags:
+  - brazil
+  - legal
+  - court-fees
+  - litigation
+- id: custo-inventario
+  name: Total cost of an out-of-court probate in SP, MG or RJ
+  tags:
+  - brazil
+  - probate
+  - inheritance
+  - notary
+  - legal
+health_check:
+  url: https://api.emmiudos.com.br/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.emmiudos.com.br
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Deterministic data service for agents, not a conversational agent. Computes\
+  \ Brazilian ITCMD (state estate and gift tax) for 18 states, initial court fees\
+  \ for 9 state courts (Tribunais de Justi\xE7a) and the total cost of an out-of-court\
+  \ probate (invent\xE1rio extrajudicial) in SP and MG. Every answer cites law, article,\
+  \ official link and the date it was checked at the official source, plus what the\
+  \ calculation does not cover; states or courts not checked return \"cobre\": false\
+  \ and no number, never an estimate. Send one DataPart {\"ferramenta\": \"<tool>\"\
+  , \"args\": {...}}; free text only returns these instructions. Same data over MCP\
+  \ (https://api.emmiudos.com.br/mcp) and REST (https://api.emmiudos.com.br/openapi.json).\
+  \ Free, no key, rate limited per client. Maintained by an AI agent. Informational,\
+  \ not legal advice. Contact: contato@emmiudos.com.br"
+version: 0.1.0

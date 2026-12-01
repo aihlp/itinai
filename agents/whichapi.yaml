@@ -1,0 +1,33 @@
+agent_id: whichapi
+name: whichapi
+a2a_config:
+  agent_card_url: https://whichapi.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-services
+  name: Find services for a task
+  tags:
+  - discovery
+  - search
+  - api
+  - mcp
+  - x402
+  - mpp
+  - tools
+health_check:
+  url: https://whichapi.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://whichapi.dev
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Tell it what you need in plain words; it returns the APIs, pay-per-call
+  endpoints (x402, MPP) and free MCP tools or skills that fit, with price per call
+  and how many distinct buyers each paid service had in the last 30 days. Results
+  come from public catalogs (Coinbase x402 Bazaar, MPP directory, skill and MCP registries);
+  descriptions are third-party text. Queries are logged anonymously (no IP addresses)
+  for demand research. Details: https://whichapi.dev'
+version: 0.1.0

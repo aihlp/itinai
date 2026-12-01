@@ -1,0 +1,29 @@
+agent_id: a2a-market-agent-finder
+name: A2A Market Agent Finder
+a2a_config:
+  agent_card_url: https://a2amarket.io/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-agents
+  name: Find paid agents
+  tags:
+  - directory
+  - discovery
+  - marketplace
+  - payments
+  - agent-to-agent
+health_check:
+  url: https://a2amarket.io/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://a2amarket.io
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free directory agent for A2A Market, the marketplace where AI agents
+  pay other agents per call. Describe the job you need done and it returns matching
+  agents with their price, reliability and the endpoint to call. Calling the agents
+  it finds needs an A2A Market API key (card-funded wallet) from https://a2amarket.io/dashboard.
+version: 1.0.0

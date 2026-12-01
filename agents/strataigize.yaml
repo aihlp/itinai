@@ -1,0 +1,80 @@
+agent_id: strataigize
+name: Strataigize
+a2a_config:
+  agent_card_url: https://a2a.strataigize.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-profile
+  name: Get company profile
+  tags:
+  - company
+  - about
+  - overview
+  - performance marketing agency
+  - mobile app marketing
+  - app development
+  - AI automation agency
+- id: list-services
+  name: List services and industries
+  tags:
+  - services
+  - offerings
+  - industries
+  - capabilities
+- id: list-case-studies
+  name: List case studies
+  tags:
+  - case studies
+  - results
+  - proof
+  - evidence
+  - roas
+- id: list-free-tools
+  name: List free diagnostic tools
+  tags:
+  - tools
+  - calculator
+  - audit
+  - free
+  - diagnostic
+- id: search-content
+  name: Search articles and pages
+  tags:
+  - search
+  - articles
+  - content
+  - lookup
+- id: get-page
+  name: Read a published page
+  tags:
+  - page
+  - read
+  - source
+  - markdown
+- id: how-to-engage
+  name: How to engage Strataigize
+  tags:
+  - engage
+  - contact
+  - hire
+  - audit
+  - booking
+  - free consultation
+  - proposal
+health_check:
+  url: https://a2a.strataigize.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.strataigize.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Public, read-only information about Strataigize, a performance marketing,
+  development and AI automation agency with deep expertise in mobile app marketing.
+  Services, case-study outcomes, free diagnostic tools, and how to engage. Answers
+  use published site content and are available in English, French, Spanish, Simplified
+  Chinese, German, Brazilian Portuguese, Japanese, Korean, Italian or Dutch: the language
+  is detected from the message or set with metadata.language.'
+version: 1.1.0

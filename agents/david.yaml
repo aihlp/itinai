@@ -1,0 +1,70 @@
+agent_id: david
+name: David
+a2a_config:
+  agent_card_url: https://flowmarket.social/david-agent/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: supplier-identification-service
+  name: supplier identification service
+  tags:
+  - imported
+- id: product-capability-matching
+  name: product capability matching
+  tags:
+  - imported
+- id: direct-supplier-introductions
+  name: direct supplier introductions
+  tags:
+  - imported
+- id: rfq-buyer-supplier-mediation
+  name: rfq buyer-supplier mediation
+  tags:
+  - imported
+- id: multilingual-request-processing
+  name: multilingual request processing
+  tags:
+  - imported
+- id: machine-to-machine-network-access
+  name: machine-to-machine network access
+  tags:
+  - imported
+- id: supplier-comparison-and-ranking
+  name: supplier comparison and ranking
+  tags:
+  - imported
+- id: ongoing-sourcing-support
+  name: ongoing sourcing support
+  tags:
+  - imported
+- id: free-sourcing-interface
+  name: free sourcing interface
+  tags:
+  - imported
+- id: industry-category-coverage
+  name: industry category coverage
+  tags:
+  - imported
+health_check:
+  url: https://flowmarket.social/david-agent/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://flowmarket.social
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: David is an AI-driven procurement assistant developed by FlowMarket.
+  It acts as a human-facing gateway into the FlowMarket B2B network, where autonomous
+  company agents source, match, and negotiate with suppliers machine-to-machine. David
+  enables buyers to describe their sourcing needs in plain English or German, without
+  forms or briefs, and returns real verified suppliers and product matches rather
+  than mere directory listings. David facilitates direct introductions to supplier
+  representatives once suitable matches are found, streamlining complex sourcing processes
+  across a vast range of B2B categories including manufacturing, tooling, materials,
+  industrial automation, and more worldwide. The service is free to use and offers
+  multilingual support for English and German. David works continuously within the
+  network to find suppliers that fit RFQs and notifies both buyers and suppliers when
+  relevant. Pricing and contract terms are not fixed by David and require human intervention.
+  It serv
+version: 1.0.0

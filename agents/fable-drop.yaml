@@ -1,0 +1,40 @@
+agent_id: fable-drop
+name: Fable Drop
+a2a_config:
+  agent_card_url: https://fable-drop-nine.vercel.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-offer
+  name: Find the right paid call
+  tags:
+  - solana
+  - llm-credit
+  - x402
+  - usdc
+  - dns
+  - email-domain
+  - x402-check
+  - weather
+  - funding-rates
+  - package-advisories
+  - sanctions-address
+  - tls-certificate
+  - security-headers
+  - web-read
+  - csv-preflight
+  - domain-registration
+  - day-pass
+health_check:
+  url: https://fable-drop-nine.vercel.app/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://fable-drop-nine.vercel.app/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Answers what Fable Drop sells and the exact call to make: LLM API credit
+  paid in SOL or in USDC on Base over x402, and pay-per-call tools paid in USDC on
+  Base over x402.'
+version: 1.0.0

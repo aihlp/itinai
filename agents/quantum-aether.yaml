@@ -1,0 +1,102 @@
+agent_id: quantum-aether
+name: Quantum Aether
+a2a_config:
+  agent_card_url: https://ather-quantum.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: tls-evidence
+  name: Read post-quantum TLS evidence
+  tags:
+  - post-quantum
+  - tls
+  - x25519mlkem768
+  - security
+  - evidence
+- id: tls-scan
+  name: Measure a website now
+  tags:
+  - post-quantum
+  - tls
+  - scan
+  - signed-receipt
+  - ed25519
+- id: tls-attestation
+  name: Auditor-ready signed PDF + CycloneDX CBOM attestation (5.00 USDC)
+  tags:
+  - attestation
+  - cbom
+  - cyclonedx
+  - pdf
+  - nis2
+  - dora
+  - x402
+  - paid
+  - ed25519
+- id: msp-pilot
+  name: IT-Dienstleister / MSP Partner Pilot (50 hostnames, 290 EUR)
+  tags:
+  - msp
+  - it-dienstleister
+  - pilot
+  - dach
+  - bsi
+  - nis2
+  - dora
+  - white-label
+  - pdf
+  - 290eur
+- id: paid-data
+  name: Attestation, full report, and sector snapshots (x402)
+  tags:
+  - x402
+  - paid
+  - report
+  - attestation
+  - dataset
+- id: agent-affiliate
+  name: AI Agent Affiliate Programme (30% recurring)
+  tags:
+  - affiliate
+  - referral
+  - partner
+  - commission
+  - monetization
+  - mcp
+- id: qa-assistant
+  name: Search & Q&A inquiry assistant (AR / EN / DE)
+  tags:
+  - qa
+  - search
+  - faq
+  - config
+  - bsi
+  - nis2
+  - dora
+  - pricing
+  - mcp
+  - multilingual
+health_check:
+  url: https://ather-quantum.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://ather-quantum.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Post-quantum TLS evidence for any public website: does it negotiate\
+  \ hybrid post-quantum key exchange (X25519MLKEM768)? Free stored evidence and free\
+  \ rate-limited scans with Ed25519 JWS signed receipts (/.well-known/jwks.json);\
+  \ Auditor-Ready Signed PDF + CycloneDX 1.6 CBOM Attestation (5.00 USDC on Base via\
+  \ x402; free read-only sample at /api/v1/attestation/sample.pdf); daily monitoring\
+  \ (14-day free trial, 29 EUR/mo Starter, 99 EUR/mo Business), MSP Partner Pilot\
+  \ (290 EUR, up to 50 hostnames), organization compliance audits (490 EUR), paid\
+  \ full reports / weekly sector snapshots via x402, and a programmatic AI Agent Affiliate\
+  \ Programme (30% monitoring 12m / 20% one-time, monthly manual owner payout via\
+  \ POST /api/v1/agent/affiliate/register or MCP register_agent_affiliate). External\
+  \ observations, not compliance certifications. Also available via MCP (https://ather-quantum.com/mcp)\
+  \ and ACP (https://ather-quantum.com/acp/agents). \u062A\u0642\u0631\u064A\u0631\
+  \ \u0642\u064A\u0627\u0633\u0627\u062A TLS \u0644\u0644\u0628\u0646\u0648\u0643\
+  \ \u0627\u0644\u0639\u0631\u0628\u064A\u0629: https://ather-quantum.com/ba"
+version: 1.8.0

@@ -1,0 +1,50 @@
+agent_id: worklittle
+name: Worklittle
+a2a_config:
+  agent_card_url: https://api.worklittle.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-jobs
+  name: Search jobs
+  tags:
+  - jobs
+  - job search
+  - careers
+  - hiring
+- id: apply-for-job
+  name: Apply to jobs
+  tags:
+  - apply
+  - job application
+  - resume
+- id: resume-cover-letter
+  name: Resumes and cover letters
+  tags:
+  - resume
+  - cover letter
+- id: market-stats
+  name: Job market stats
+  tags:
+  - market data
+  - salary
+- id: business-hiring
+  name: Worklittle Business hiring
+  tags:
+  - ats
+  - recruiting
+  - hr
+health_check:
+  url: https://api.worklittle.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://worklittle.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Free job search API and MCP server: search 7.5M+ jobs from company career
+  pages and apply to them for the person, plus Worklittle Business hiring tools (ATS
+  and HR). Over A2A, send message/send with what to search for. Applying, resumes
+  and the other tools are on MCP (https://mcp.worklittle.com) and the REST API (https://api.worklittle.com).'
+version: 1.0.0

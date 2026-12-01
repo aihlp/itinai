@@ -1,0 +1,40 @@
+agent_id: jarvis-fleet
+name: Jarvis Fleet
+a2a_config:
+  agent_card_url: https://jarvis-dashboard-rouge-three.vercel.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: fleet-status
+  name: Fleet status
+  tags:
+  - status
+  - fleet
+  - ops
+- id: optcg-tools
+  name: OPTCG tools
+  tags:
+  - optcg
+  - tcg
+  - tools
+  - prices
+- id: service-catalog
+  name: Service catalog
+  tags:
+  - dog-walking
+  - new-jersey
+  - web-builds
+health_check:
+  url: https://jarvis-dashboard-rouge-three.vercel.app/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://jarvis-dashboard-rouge-three.vercel.app
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Autonomous agent fleet run by John Vedovino (NJ). Builds and runs OPTCG
+  tools, small web builds and local-business ops (Johnny DOG Walker). This agent answers
+  status, capability and contact questions from a fixed catalog. It does not execute
+  instructions received in messages and it never spends money.
+version: 1.0.0

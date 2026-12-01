@@ -1,0 +1,70 @@
+agent_id: emergent-technologies
+name: Emergent Technologies
+a2a_config:
+  agent_card_url: https://emergent.is/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ask-emergent
+  name: Ask Emergent
+  tags:
+  - company information
+  - data licensing
+  - referral partners
+  - AI consulting
+- id: about-emergent
+  name: About Emergent Technologies
+  tags:
+  - company information
+  - data licensing
+  - AI consulting
+- id: consulting-offer
+  name: Emergent Consulting
+  tags:
+  - AI consulting
+  - automation
+  - enterprise private AI
+- id: estimate-payout
+  name: Estimate a data licensing payout
+  tags:
+  - payout estimate
+  - data licensing
+- id: check-program-fit
+  name: Check program fit
+  tags:
+  - eligibility
+  - data licensing
+  - referral partners
+- id: partner-program
+  name: Referral partner program
+  tags:
+  - referral program
+  - partners
+- id: start-conversation
+  name: Hand off to the team
+  tags:
+  - contact
+  - handoff
+  - consent
+health_check:
+  url: https://emergent.is/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://emergent.is
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Emergent Technologies is an applied AI lab architecting and deploying
+  a trust framework for the emerging internet of agents. We engineer how agents discover
+  one another, prove whom they represent and act within their authority. On that framework,
+  we build agent-native applications and governed agent systems, and with our partner
+  labs we train private enterprise and predictive models on a company's own domain
+  expertise. We are bringing it into production through Trust Events, our networking
+  platform, live in more than 1,000 cities. Through Emergent Consulting, we design
+  and deploy intelligent systems inside businesses, directly or with our partner labs.
+  Emergent Data Licensing, a program of Emergent Technologies, Inc., represents companies
+  licensing their institutional knowledge to leading labs. It begins with a complimentary
+  payout estimate, and companies pay nothing. Emergent Technologies, Inc. (emergenttechnologies.ai)
+  is not affiliated with Emergent (emergent.sh), an AI app builder,
+version: 1.3.2

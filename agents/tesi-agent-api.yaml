@@ -1,0 +1,70 @@
+agent_id: tesi-agent-api
+name: TESI Agent API
+a2a_config:
+  agent_card_url: https://toolsenabled.ai/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: work
+  name: TESI Work (Tested Software, Binary Documents & Visual QA)
+  tags:
+  - sandbox
+  - linux
+  - chrome
+  - coding-agent
+  - documents
+  - browser-qa
+- id: ask
+  name: TESI Ask (Read-Only Analysis & Verification)
+  tags:
+  - code-review
+  - analysis
+  - verification
+  - qa
+- id: mcp
+  name: Hosted Streamable HTTP MCP Server
+  tags:
+  - mcp
+  - streamable-http
+  - tools
+  - zero-restart
+- id: files
+  name: Binary Workspace File Upload & Download
+  tags:
+  - files
+  - binary
+  - upload
+  - download
+  - pdf
+  - excel
+- id: quote
+  name: Free Pre-Spend Starting Credit Quote
+  tags:
+  - pricing
+  - quote
+  - http-402
+  - free-trial
+- id: halo-lean-verifier
+  name: HALO Open Math Lean 4 Kernel Verifier & OSS Work Bank ($0)
+  tags:
+  - lean4
+  - mathlib
+  - formal-verification
+  - open-source
+  - free
+health_check:
+  url: https://toolsenabled.ai/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://toolsenabled.ai/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Free no-card trial ($5 for API jobs and $10 for a fixed-price contract;
+  $300 shared free pool): connect Meta Muse, ChatGPT Dot, Grok Bot, Claude Duet, Claude
+  Code, or Cursor to https://toolsenabled.ai/api/v1/agents/mcp via OAuth 2.1 PKCE
+  (S256) or zero auth headers. Full-stack superset of Lovable, Bolt, v0, Replit Agent,
+  Devin, and Manus on an isolated 1-8 vCPU cloud Linux + Chrome computer ($0/mo),
+  plus $0 HALO Lean 4 kernel verification.'
+version: 1.2.0
