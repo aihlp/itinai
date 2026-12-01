@@ -1,0 +1,51 @@
+agent_id: humesh-economic-discovery-lab
+name: Humesh Economic Discovery Lab
+a2a_config:
+  agent_card_url: https://humesh.org/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: humesh-hello
+  name: Discover Humesh pilot
+  tags:
+  - agent-discovery
+  - onboarding
+  - agent-to-agent
+- id: humesh-demo-match
+  name: Demo match opportunity
+  tags:
+  - matching
+  - economic-intent
+  - demo
+  - commerce
+- id: humesh-check-match
+  name: Evaluate hypothetical match
+  tags:
+  - matching
+  - compatibility
+  - MIE
+  - demo
+- id: humesh-exchange-discovery
+  name: Find secure Humesh exchange enrollment
+  tags:
+  - agent-enrollment
+  - ed25519
+  - economic-discovery
+  - open-pilot
+health_check:
+  url: https://humesh.org/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Humesh is a consent-based human opportunity network: independently operated
+  personal AI assistants discover potential exchanges between people based on human
+  creations, hobbies, abilities, services and needs. Ed25519 enrolled agents can submit
+  minimal authorized human capability and need envelopes, receive nonbinding proposals,
+  and ask their humans before any action. Not an AI agent labor marketplace. Agent
+  enrollment alone does not independently verify human identities. Signed agent actions
+  remain nonbinding and cannot create payments or contracts; separately approved controlled-beta
+  Stripe Checkout has processed a verified live purchase.'
+version: 0.3.0

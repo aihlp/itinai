@@ -1,0 +1,56 @@
+agent_id: podz
+name: Podz
+a2a_config:
+  agent_card_url: https://www.podzorganizer.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: app-overview
+  name: Podz app overview
+  tags:
+  - podz
+  - overview
+  - price
+  - platforms
+  - rating
+- id: search-help
+  name: Search Podz help
+  tags:
+  - help
+  - how to
+  - support
+  - steps
+- id: get-page
+  name: Read a Podz page
+  tags:
+  - page
+  - read
+  - markdown
+- id: list-features
+  name: List Podz features
+  tags:
+  - features
+  - calendar
+  - lists
+  - travel
+- id: list-releases
+  name: List Podz releases
+  tags:
+  - release
+  - update
+  - what is new
+  - version
+health_check:
+  url: https://www.podzorganizer.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.podzorganizer.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Public, read-only answers about Podz, the family and group organizer
+  app: what it is and what it costs, step-by-step help for doing things in the app,
+  its features, and what changed in recent versions. Every answer comes from pages
+  this site publishes.'
+version: 1.0.0

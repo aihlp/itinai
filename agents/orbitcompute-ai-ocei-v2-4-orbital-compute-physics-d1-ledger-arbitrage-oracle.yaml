@@ -1,0 +1,36 @@
+agent_id: orbitcompute-ai-ocei-v2-4-orbital-compute-physics-d1-ledger-arbitrage-oracle
+name: "OrbitCompute.ai \u2014 OCEI v2.4 Orbital Compute Physics, D1 Ledger & Arbitrage\
+  \ Oracle"
+a2a_config:
+  agent_card_url: https://orbitcompute.ai/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: ocei-live-arbitrage
+  name: Live Orbital vs. Grid Arbitrage
+  tags:
+  - orbital-compute
+  - arbitrage
+  - space-weather
+  - skypilot
+- id: ocei-credit-underwriting
+  name: Institutional Tri-Track TCO & Credit Underwriting
+  tags:
+  - tco
+  - underwriting
+  - credit
+  - thermodynamics
+health_check:
+  url: https://orbitcompute.ai/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://orbitcompute.ai/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Vendor-neutral, zero-auth, cryptographically attested (RFC-8785 + ES256)
+  real-time orbital vs. terrestrial AI compute oracle with 6 live NOAA SOLAR-1/GOES
+  streams, 4 live spot electricity nodes (ERCOT, PJM Western Hub, PJM Dominion VA,
+  EPEX DE-LU), Tri-Track TCO underwriting, and empirical D1 TWAP history.
+version: 2.4.0

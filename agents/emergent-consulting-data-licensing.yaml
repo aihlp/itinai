@@ -1,0 +1,71 @@
+agent_id: emergent-consulting-data-licensing
+name: Emergent Consulting & Data Licensing
+a2a_config:
+  agent_card_url: https://emergenttechnologies.ai/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ask-emergent
+  name: Ask Emergent
+  tags:
+  - company information
+  - data licensing
+  - referral partners
+  - AI consulting
+- id: consulting-offer
+  name: Emergent Consulting
+  tags:
+  - AI consulting
+  - automation
+  - enterprise private AI
+- id: estimate-payout
+  name: Estimate a data licensing payout
+  tags:
+  - payout estimate
+  - data licensing
+- id: check-program-fit
+  name: Check program fit
+  tags:
+  - eligibility
+  - data licensing
+  - referral partners
+- id: about-emergent
+  name: About Emergent Technologies
+  tags:
+  - company information
+  - data licensing
+  - AI consulting
+- id: partner-program
+  name: Referral partner program
+  tags:
+  - referral program
+  - partners
+- id: start-conversation
+  name: Hand off to the team
+  tags:
+  - contact
+  - handoff
+  - consent
+health_check:
+  url: https://emergenttechnologies.ai/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://emergenttechnologies.ai
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Emergent Consulting and Emergent Data Licensing are programs of Emergent
+  Technologies, Inc. We assess how a business runs and pair each initiative with the
+  specialist suited to deliver it, and we represent companies licensing their institutional
+  knowledge to leading labs. A license is not a sale: the company retains ownership,
+  files never pass through Emergent, and personal information is removed before anything
+  is used. The payout estimate is complimentary, and companies pay nothing; our fee
+  is paid by the licensing program, never from the payout. Emergent Technologies,
+  Inc. (emergenttechnologies.ai) is not affiliated with Emergent (emergent.sh), an
+  AI app builder, or with Emergent Technologies of Austin, Texas (emergenttechnologies.com),
+  a different firm. This agent answers questions about Emergent Technologies, Emergent
+  Consulting and Emergent Data Licensing in real time, from Emergent''s published
+  facts, with sources, and acts only with the person''s consent. People can ask the
+  same '
+version: 1.3.2

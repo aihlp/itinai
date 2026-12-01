@@ -1,0 +1,89 @@
+agent_id: evas-designs-studio-agent
+name: Evas Designs Studio Agent
+a2a_config:
+  agent_card_url: https://evasdesigns.in/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: get-business-profile
+  name: Business profile and contact
+  tags:
+  - business
+  - contact
+  - about
+  - interior designer gurgaon
+  - design-build
+- id: plan-interior-design
+  name: Interior design planning
+  tags:
+  - interior design
+  - interior designer gurgaon
+  - interior designer delhi
+  - 3bhk interior cost
+  - modular kitchen
+  - home interiors
+- id: plan-home-construction
+  name: House construction planning
+  tags:
+  - construction
+  - house construction contractor
+  - turnkey construction company
+  - architect and construction contractor delhi ncr
+  - plot construction
+  - builder
+- id: plan-home-renovation
+  name: Home renovation planning
+  tags:
+  - home renovation
+  - renovation contractor gurgaon
+  - home renovation in gurgaon
+  - house renovation
+  - grap
+  - construction ban delhi
+- id: estimate-project-cost
+  name: Project cost estimation
+  tags:
+  - cost
+  - budget
+  - price
+  - estimate
+  - cost per sq ft
+  - construction cost
+  - interior cost
+  - renovation cost
+- id: check-service-area
+  name: Service area and localities
+  tags:
+  - service area
+  - location
+  - gurgaon
+  - delhi
+  - dlf
+  - sushant lok
+  - south delhi
+  - near me
+- id: view-project-portfolio
+  name: Project portfolio
+  tags:
+  - portfolio
+  - projects
+  - case study
+  - villa
+  - completed work
+  - references
+health_check:
+  url: https://evasdesigns.in/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://evasdesigns.in/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Official agent of Evas Designs, a luxury design-build studio in Gurugram
+  and South Delhi, India. Answers detailed questions about interior design, residential
+  architecture, house construction and home renovation in Delhi NCR: scope of work,
+  2026-27 cost bands, timelines, RWA and municipal compliances, GRAP winter construction
+  rules, service areas and past projects. Read-only. Cost figures are published guide
+  bands, not quotations; a free site inspection is required before any commitment.'
+version: 1.0.0

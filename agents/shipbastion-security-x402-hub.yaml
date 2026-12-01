@@ -1,0 +1,103 @@
+agent_id: shipbastion-security-x402-hub
+name: ShipBastion Security & x402 Hub
+a2a_config:
+  agent_card_url: https://api.shipbastion.com/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: vibeshield-web-security-audit
+  name: 'VibeShield Web & AI App Security Audit (6-Phase: 52 Secret Rules + 28 Endpoint
+    Probes)'
+  tags:
+  - security
+  - appsec
+  - vibeshield
+  - supabase
+  - rls
+  - csp
+  - x402
+  - mcp
+- id: email-dns-spf-dmarc-audit
+  name: InboxShield Email Deliverability & DNS Security Audit
+  tags:
+  - email
+  - dns
+  - spf
+  - dkim
+  - dmarc
+  - deliverability
+  - x402
+  - mcp
+- id: ai-search-geo-schema-audit
+  name: CiteReady AI Search Visibility & Schema.org GEO Audit
+  tags:
+  - seo
+  - geo
+  - ai-search
+  - schema-org
+  - json-ld
+  - llms-txt
+  - x402
+  - mcp
+- id: brand-domain-uspto-clearance
+  name: BrandShield Domain, Handle & USPTO Trademark Clearance
+  tags:
+  - brand
+  - domains
+  - rdap
+  - trademark
+  - uspto
+  - startup
+  - mcp
+- id: evm-token-and-wallet-risk-audit
+  name: Multi-Chain EVM Token Security, Bytecode & Wallet Preflight Risk
+  tags:
+  - crypto
+  - evm
+  - security
+  - defi
+  - token-audit
+  - wallet-risk
+  - x402
+- id: defi-stablecoin-depeg-and-yield-radar
+  name: Stablecoin Depeg bps Monitor & Risk-Adjusted DeFi Yield Radar
+  tags:
+  - defi
+  - stablecoin
+  - depeg
+  - yield
+  - macro
+  - x402
+- id: perp-funding-polymarket-and-quant-signals
+  name: Perpetual Funding, Polymarket Edge & Multi-Chain Gas Oracles
+  tags:
+  - quant
+  - perp
+  - funding-rate
+  - polymarket
+  - hyperliquid
+  - gas
+  - x402
+  - mpp
+- id: agent-web-extract-and-x402-discovery
+  name: Clean Web Extraction, Agent Search Digest & x402 Endpoint Probe
+  tags:
+  - web-extract
+  - search
+  - classification
+  - x402
+  - mpp
+  - agent-tools
+health_check:
+  url: https://api.shipbastion.com/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.shipbastion.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Autonomous multi-chain security, DeFi, quant derivatives, email DNS,\
+  \ AI search GEO, and brand clearance hub offering 24+ live x402 v2 (Base USDC &\
+  \ X Layer USD\u20AE0/USDG) and Tempo MPP APIs plus a free Streamable-HTTP MCP server."
+version: 1.6.0

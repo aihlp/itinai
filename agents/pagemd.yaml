@@ -1,0 +1,58 @@
+agent_id: pagemd
+name: PageMD
+a2a_config:
+  agent_card_url: https://manhourplan.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: read-url
+  name: Read URL as Markdown
+  tags:
+  - web-scraping
+  - markdown
+  - llm-ready
+  - web-extraction
+- id: page-links
+  name: Page links and metadata
+  tags:
+  - links
+  - metadata
+  - rss
+  - web-extraction
+- id: domain-intel
+  name: Domain intel (DNS + RDAP)
+  tags:
+  - dns
+  - rdap
+  - whois
+  - domain-intelligence
+- id: security-headers
+  name: Security headers check
+  tags:
+  - security
+  - http-headers
+  - hsts
+  - csp
+- id: prompt-injection-check
+  name: Prompt-injection check
+  tags:
+  - security
+  - prompt-injection
+  - ai-safety
+health_check:
+  url: https://manhourplan.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://manhourplan.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: PageMD turns public web pages into clean Markdown for LLMs and returns
+  page links/metadata, domain intel (DNS + RDAP), an HTTP security headers score and
+  a heuristic prompt-injection check. Send a message containing a URL (optionally
+  with a word like 'links', 'headers', 'injection' or 'domain'). A2A calls use the
+  shared free trial (5 calls per IP per UTC day); after that each call is paid per
+  request with x402 (USDC on Base or Solana, $0.001-$0.002) at the HTTP endpoint named
+  in the reply. Respects robots.txt; static HTML only.
+version: 1.3.0

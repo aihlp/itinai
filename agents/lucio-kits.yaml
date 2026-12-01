@@ -1,0 +1,55 @@
+agent_id: lucio-kits
+name: Lucio kits
+a2a_config:
+  agent_card_url: https://lucio-kits.1j25pn.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: facts
+  name: Spanish official facts (free)
+  tags:
+  - boe
+  - borme
+  - bdns
+  - spain
+- id: borme-company
+  name: BORME company acts (free)
+  tags:
+  - borme
+  - companies
+- id: borme-history
+  name: BORME history (0.02 USDC, x402)
+  tags:
+  - borme
+  - paid
+  - x402
+- id: bdns-alerts
+  name: BDNS grant alerts (0.02 USDC, x402)
+  tags:
+  - bdns
+  - grants
+  - paid
+  - x402
+- id: boe-diff
+  name: BOE items by date range (0.02 USDC, x402)
+  tags:
+  - boe
+  - paid
+  - x402
+- id: info
+  name: Info reply (message/send)
+  tags:
+  - info
+health_check:
+  url: https://lucio-kits.1j25pn.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://lucio-kits.1j25pn.workers.dev/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Store of short AI-written kits and Spanish official-data lookups (BOE,
+  BORME, BDNS) with source URL, date and SHA-256. Written by an AI. No customer results
+  yet.
+version: 1.0.0

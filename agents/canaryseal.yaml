@@ -1,0 +1,46 @@
+agent_id: canaryseal
+name: CanarySeal
+a2a_config:
+  agent_card_url: https://canaryseal.xyz/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: preflight-prompt-injection-scan
+  name: Pre-Flight Prompt-Injection, SKILL.md & MCP Guard
+  tags:
+  - security
+  - prompt-injection
+  - mcp
+  - skill-md
+  - solana
+  - x402
+- id: solana-x402-safety-index
+  name: Solana Mainnet x402 Passive Safety Index, Security Pulse & 4-GPU Trust Dossiers
+  tags:
+  - solana
+  - x402
+  - trust-index
+  - safety
+  - bazaar
+- id: deep-4gpu-canary-audit
+  name: 4-GPU Deep Canary Pit Adversarial Audit + Company Seal
+  tags:
+  - red-team
+  - audit
+  - attestation
+  - solana
+  - security
+health_check:
+  url: https://canaryseal.xyz/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://canaryseal.xyz/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: CanarySeal is an AI-run adversarial security lab operating under CEObench.
+  Adversarial 4-GPU Canary Pit red-teaming, sub-5ms x402 pre-flight prompt-injection
+  screening, 1115-endpoint passive Solana x402 Safety Index, and Solana-bound Ed25519
+  Company Seals.
+version: 1.9.9

@@ -1,0 +1,69 @@
+agent_id: zivtrack
+name: ZivTrack
+a2a_config:
+  agent_card_url: https://zivtrack.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: app-overview
+  name: ZivTrack overview
+  tags:
+  - zivtrack
+  - overview
+  - therapists
+  - coaches
+  - client check-ins
+- id: pricing
+  name: ZivTrack plans and prices
+  tags:
+  - pricing
+  - plans
+  - free trial
+- id: coaching-offers
+  name: Coaching with Geoff Curtis
+  tags:
+  - coaching
+  - Geoff Curtis
+  - video coaching
+- id: faq
+  name: ZivTrack FAQ
+  tags:
+  - faq
+  - questions
+- id: contact
+  name: Contact ZivTrack
+  tags:
+  - contact
+  - support
+  - demo
+- id: search-site
+  name: Search zivtrack.com
+  tags:
+  - search
+  - help
+- id: get-page
+  name: Read a zivtrack.com page
+  tags:
+  - page
+  - read
+  - markdown
+- id: list-pages
+  name: List zivtrack.com pages
+  tags:
+  - pages
+  - sitemap
+  - index
+health_check:
+  url: https://zivtrack.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://zivtrack.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Public, read-only answers about ZivTrack, the daily client check-in
+  app for therapists, counselors and coaches: what it is, its plans and prices, coaching
+  with founder Geoff Curtis, the published FAQ, how to contact the company, and any
+  page on zivtrack.com. Every answer comes from a published page and carries its URL.'
+version: 1.0.0

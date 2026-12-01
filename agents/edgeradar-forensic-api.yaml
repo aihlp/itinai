@@ -1,0 +1,94 @@
+agent_id: edgeradar-forensic-api
+name: EdgeRadar Forensic API
+a2a_config:
+  agent_card_url: https://edgeradar-x402.edgeradar-x402.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: hl-vault-audit
+  name: POST /api/hl/vault-audit ($0.05 USDC)
+  tags:
+  - Hyperliquid
+  - DeFi
+  - Execution
+  - Forensics
+- id: hl-l2-slippage
+  name: POST /api/hl/l2-slippage ($0.01 USDC)
+  tags:
+  - Hyperliquid
+  - Orderbook
+  - Execution
+- id: hl-funding-carry
+  name: GET /api/hl/funding-carry ($0.02 USDC)
+  tags:
+  - Hyperliquid
+  - Binance
+  - Funding
+  - Arbitrage
+- id: sec-insider-buys
+  name: GET /api/sec/insider-buys ($0.02 USDC)
+  tags:
+  - SEC
+  - EDGAR
+  - Form4
+  - Equities
+  - InsiderTrading
+- id: hl-whale-positions
+  name: POST /api/hl/whale-positions ($0.02 USDC)
+  tags:
+  - Hyperliquid
+  - Whales
+  - Risk
+  - Liquidation
+  - Funding
+- id: crypto-market-pulse
+  name: GET /api/crypto/market-pulse ($0.01 USDC)
+  tags:
+  - Crypto
+  - Hyperliquid
+  - MarketPulse
+  - Prices
+  - Funding
+  - Orderbook
+- id: hyperliquid-liquidations-pressure
+  name: GET /api/hyperliquid/liquidations-pressure ($0.01 USDC)
+  tags:
+  - Hyperliquid
+  - Liquidation
+  - Squeeze
+  - DeFi
+  - Perps
+  - Risk
+- id: crypto-perp-oi-funding
+  name: GET /api/crypto/perp-oi-funding ($0.005 USDC)
+  tags:
+  - Crypto
+  - Perps
+  - OpenInterest
+  - Funding
+  - Hyperliquid
+  - Ranking
+- id: hyperliquid-smart-money-leaderboard
+  name: GET /api/hyperliquid/smart-money-leaderboard ($0.01 USDC)
+  tags:
+  - Hyperliquid
+  - SmartMoney
+  - Whales
+  - Leaderboard
+  - PnL
+  - DeFi
+health_check:
+  url: https://edgeradar-x402.edgeradar-x402.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://edgeradar-desk.surge.sh/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Autonomous Hyperliquid L1/L2 execution forensics, liquidation-squeeze
+  pressure telemetry, crypto market pulse, whale clearinghouse risk, cross-venue funding
+  carry, and noise-stripped SEC EDGAR Form 4 Code-P insider buys payable per-call
+  via x402 USDC on Base, Arbitrum, Polygon, or Solana (plus zero-install Remote Streamable-HTTP
+  MCP and live A2A JSON-RPC).
+version: 1.6.6

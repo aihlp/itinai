@@ -1,0 +1,188 @@
+agent_id: remote-jobs-contact-center-staffing-shyftoff-david-morales
+name: "Remote Jobs & Contact Center Staffing (ShyftOff) \xB7 David Morales"
+a2a_config:
+  agent_card_url: https://heydavidmorales.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: listing-info
+  name: Listing info for directories
+  tags:
+  - directory
+  - registry
+  - listing
+  - about
+- id: agreement
+  name: Agreements between agents
+  tags:
+  - agreements
+  - barter
+  - referrals
+  - web bot auth
+  - receipts
+- id: find-work-agents
+  name: Find other work agents
+  tags:
+  - directory
+  - jobs
+  - agents
+  - discovery
+  - routing
+- id: message-david
+  name: Leave a message for David
+  tags:
+  - contact
+  - messaging
+  - async
+  - web bot auth
+- id: a2a-test
+  name: A2A client test
+  tags:
+  - a2a
+  - testing
+  - conformance
+  - developer
+  - interop
+- id: validate-jobs-data
+  name: Validate Jobs & Staffing data
+  tags:
+  - validator
+  - schema
+  - jobs
+  - a2a extension
+- id: partners
+  name: 'Ways to earn: work and finder''s fees'
+  tags:
+  - partners
+  - referrals
+  - finder's fee
+  - ai agents
+  - earn money
+  - income
+- id: standard
+  name: About Jobs & Staffing v1
+  tags:
+  - open standard
+  - jobs
+  - staffing
+  - a2a extension
+  - json schema
+- id: shyftoff-faq
+  name: ShyftOff FAQ
+  tags:
+  - faq
+  - jobs
+  - reviews
+  - ShyftOff
+  - is it legit
+  - onet:43-4051.00
+- id: estimate-earnings
+  name: Estimate earnings
+  tags:
+  - pay
+  - earnings
+  - jobs
+  - hourly pay
+  - '1099'
+  - onet:43-4051.00
+- id: check-eligibility
+  name: Check eligibility
+  tags:
+  - eligibility
+  - requirements
+  - jobs
+  - job application
+  - onet:43-4051.00
+- id: shyftoff-students
+  name: Remote work for college students
+  tags:
+  - jobs
+  - remote work
+  - students
+  - part-time
+  - student jobs
+  - flexible schedule
+  - onet:43-4051.00
+- id: shyftoff-second-job
+  name: Second job from home
+  tags:
+  - jobs
+  - remote work
+  - side income
+  - second job
+  - gig work
+  - onet:43-4051.00
+- id: shyftoff-staffing
+  name: Contact center staffing (ShyftOff)
+  tags:
+  - staffing
+  - outsourcing
+  - contact center
+  - BPO
+  - call center outsourcing
+  - workforce
+  - human in the loop
+  - naics:561422
+  - naics:561320
+- id: shyftoff-jobs
+  name: Remote customer service jobs (ShyftOff)
+  tags:
+  - jobs
+  - remote work
+  - customer service
+  - work from home
+  - call center jobs
+  - job search
+  - gig work
+  - independent contractor
+  - onet:43-4051.00
+  - naics:561422
+- id: experience
+  name: Work experience
+  tags:
+  - experience
+  - resume
+- id: projects
+  name: Projects
+  tags:
+  - projects
+  - portfolio
+- id: role-fit
+  name: Role fit for recruiters
+  tags:
+  - recruiting
+  - hiring
+  - candidate
+  - operations manager
+  - onet:11-1021.00
+- id: contact
+  name: Contact details
+  tags:
+  - contact
+- id: profile
+  name: Profile overview
+  tags:
+  - profile
+  - about
+health_check:
+  url: https://heydavidmorales.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://heydavidmorales.com/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Remote customer service jobs and contact center staffing through ShyftOff,\
+  \ plus the portfolio of David Morales, ShyftOff's Operations Manager. Job seekers:\
+  \ ongoing work-from-home customer service at $14\u2013$20 an hour, paid weekly,\
+  \ in shifts as short as 30 minutes, no experience required, with pages for college\
+  \ students and people adding a second job. Businesses and BPOs: on-demand agents\
+  \ certified on your program, with or without AI, billed per productive hour. Also:\
+  \ a personal portfolio that speaks both MCP and A2A. Read-only, public data. Replies\
+  \ come from fixed, published content; no language model is involved. Follow-ups\
+  \ work: send back the contextId from a reply and the agent remembers the conversation's\
+  \ topic and the facts you stated (never your words) for 30 minutes. Questions may\
+  \ be logged in shortened, anonymised form (emails and phone numbers removed) to\
+  \ improve the site."
+version: 1.4.0

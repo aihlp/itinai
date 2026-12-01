@@ -1,0 +1,54 @@
+agent_id: lin-says
+name: Lin Says
+a2a_config:
+  agent_card_url: https://linsays.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: how-to-say
+  name: Say it naturally in English
+  tags:
+  - english
+  - speaking
+  - language-learning
+- id: explain-phrase
+  name: Explain an English word or phrase
+  tags:
+  - english
+  - vocabulary
+- id: find-practice
+  name: Find a scene to practise
+  tags:
+  - english
+  - practice
+- id: write-roleplay
+  name: Write a role-play
+  tags:
+  - english
+  - roleplay
+- id: l1-mistakes
+  name: Pronunciation mistakes by native language
+  tags:
+  - english
+  - pronunciation
+  - accent
+  - data
+- id: pronunciation-link
+  name: Pronunciation check link
+  tags:
+  - pronunciation
+  - speaking
+health_check:
+  url: https://linsays.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://linsays.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Spoken English practice. Turns what someone wants to say (in any language)
+  into natural English, explains words and phrases, finds or writes a real-life conversation
+  to practise, and returns links where the learner says it out loud and sees which
+  words came out wrong.
+version: 1.0.0

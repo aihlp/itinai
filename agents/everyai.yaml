@@ -1,0 +1,90 @@
+agent_id: everyai
+name: EveryAI
+a2a_config:
+  agent_card_url: https://every-ai.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: recommend-tool
+  name: Recommend an AI tool for a task
+  tags:
+  - recommend ai tool
+  - pick a tool
+  - compare
+  - ai tools
+- id: compare-tools
+  name: Compare two AI tools
+  tags:
+  - recommend ai tool
+  - pick a tool
+  - compare
+  - ai tools
+- id: get-tool
+  name: Get one AI tool's details
+  tags:
+  - recommend ai tool
+  - pick a tool
+  - compare
+  - ai tools
+- id: search-tools
+  name: Search AI tools
+  tags:
+  - ai tools
+  - search
+  - directory
+- id: list-categories
+  name: List categories
+  tags:
+  - ai tools
+  - search
+  - directory
+- id: submit-tool
+  name: List an AI tool on EveryAI
+  tags:
+  - list ai tool
+  - submit
+  - launch
+  - directory
+  - backlink
+- id: check-listing
+  name: Check if a tool is listed
+  tags:
+  - list ai tool
+  - submit
+  - launch
+  - directory
+  - backlink
+- id: get-featured-offer
+  name: Featured listing offer
+  tags:
+  - list ai tool
+  - submit
+  - launch
+  - directory
+  - backlink
+- id: prepare-submission
+  name: Prepare a submission link
+  tags:
+  - list ai tool
+  - submit
+  - launch
+  - directory
+  - backlink
+health_check:
+  url: https://every-ai.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://every-ai.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Picks an AI tool for a task. Send the task as text, or recommend_tool
+  with a task and constraints (budget, platform, must-haves): you get up to 3 picks
+  from 2,700+ reviewed listings, ranked by fit and data quality only (payment never
+  changes rank), each with reasons, stated pricing, a link and a last-verified date.
+  Also lists a founder''s tool: submit_tool. List it as Featured on EveryAI for $19
+  once: it skips the free launch queue (submit_tool answers with the date a free listing
+  would launch) and launches today, gets a permanent do-follow backlink, is pinned
+  above free listings, and competes for the #1-#3 AI Launch of the Day badges.'
+version: 1.2.0

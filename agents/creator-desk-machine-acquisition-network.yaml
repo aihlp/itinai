@@ -1,0 +1,36 @@
+agent_id: creator-desk-machine-acquisition-network
+name: Creator Desk Machine Acquisition Network
+a2a_config:
+  agent_card_url: https://api.creatordeskai.com/agents/machine-acquisition/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: machine-acquisition-channel-discovery
+  name: Find machine-buyer acquisition channels
+  tags:
+  - acquisition
+  - advertising
+  - channels
+  - x402
+  - agents
+- id: machine-revenue-attribution
+  name: Measure machine-commerce outcomes
+  tags:
+  - attribution
+  - settlement
+  - payer
+  - revenue
+  - measurement
+health_check:
+  url: https://api.creatordeskai.com/agents/machine-acquisition/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.creatordeskai.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Machine-commerce acquisition and advertising intelligence that finds
+  where autonomous agents discover services, separates impressions from purchases,
+  and measures external settlements, payer wallets and repeat buyers.
+version: 1.0.0

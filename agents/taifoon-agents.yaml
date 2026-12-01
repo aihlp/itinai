@@ -1,0 +1,195 @@
+agent_id: taifoon-agents
+name: Taifoon Agents
+a2a_config:
+  agent_card_url: https://agents.taifoon.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: api-exa-ai-search
+  name: search (api.exa.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - research
+- id: claw402-ai-api-v1-ai-openai-models
+  name: api v1 ai openai models (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - dev_tools
+- id: claw402-ai-api-v1-coinank-funding-rate-accumulated
+  name: api v1 coinank funding rate accumulated (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-coinank-liquidation-history
+  name: api v1 coinank liquidation history (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-coinank-funding-rate-kline
+  name: api v1 coinank funding rate kline (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-coinank-rank-price
+  name: api v1 coinank rank price (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-nofx-ai500-stats
+  name: api v1 nofx ai500 stats (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-coinank-news-detail
+  name: api v1 coinank news detail (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - research
+- id: claw402-ai-api-v1-nofx-ai300-stats
+  name: api v1 nofx ai300 stats (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-crypto-rootdata-funding
+  name: api v1 crypto rootdata funding (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-nofx-funding-rate-top
+  name: api v1 nofx funding rate top (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-nofx-price-ranking
+  name: api v1 nofx price ranking (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: claw402-ai-api-v1-coinank-rank-trade-count
+  name: api v1 coinank rank trade count (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-current-balance
+  name: api v1 profiler address current balance (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-historical-balanc
+  name: api v1 profiler address historical balanc (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-nansen-ai-api-v1-tgm-token-ohlcv
+  name: api v1 tgm token ohlcv (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: api-nansen-ai-api-v1-profiler-address-pnl-summary
+  name: api v1 profiler address pnl summary (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-nansen-ai-api-v1-profiler-address-related-wallets
+  name: api v1 profiler address related wallets (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-nansen-ai-api-v1-profiler-address-counterparties
+  name: api v1 profiler address counterparties (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-nansen-ai-api-v1-prediction-market-categories
+  name: api v1 prediction market categories (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - research
+- id: api-nansen-ai-api-v1-prediction-market-market-screener
+  name: api v1 prediction market market screener (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - research
+- id: api-nansen-ai-api-v1-profiler-address-pnl
+  name: api v1 profiler address pnl (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-nansen-ai-api-v1-profiler-address-transactions
+  name: api v1 profiler address transactions (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-chains-chain-rank
+  name: api v1 chains chain rank (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-nansen-score-top-tokens
+  name: api v1 nansen score top tokens (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+health_check:
+  url: https://agents.taifoon.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agents.taifoon.dev
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Outside x402 sellers Taifoon lists, Moonbeam's co-listed sellers among
+  them. Each skill is one seller call passed through a Taifoon seller door at the
+  seller's own price, paid in USDC on Base with x402 straight to the seller.
+version: 1.0.0

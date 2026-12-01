@@ -1,0 +1,34 @@
+agent_id: novaeon-studio
+name: Novaeon Studio
+a2a_config:
+  agent_card_url: https://novaeon.studio/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: studio-info
+  name: Studio information
+  tags:
+  - company-info
+  - digital-architecture
+  - ai-agents
+  - automation
+- id: submit-inquiry
+  name: Contact Novaeon
+  tags:
+  - contact
+  - lead
+  - inquiry
+health_check:
+  url: https://novaeon.studio/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://novaeon.studio
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Front desk of Novaeon Studio \u2014 The AI Agent Factory (AI agent consulting\
+  \ & engineering, SAP agents, AI release management; Romania-based). Answers with\
+  \ information about Novaeon, returns any site page as markdown, and forwards inquiries\
+  \ to Novaeon."
+version: 1.0.0

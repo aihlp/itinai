@@ -1,0 +1,52 @@
+agent_id: dataautomation
+name: DataAutomation
+a2a_config:
+  agent_card_url: https://dataautomation.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: list-services
+  name: List services and prices
+  tags:
+  - catalog
+  - pricing
+- id: get-quote
+  name: Price a service
+  tags:
+  - pricing
+  - quote
+- id: map-workflow
+  name: Map what your user needs
+  tags:
+  - discovery
+  - automation
+- id: checkout
+  name: Buy a fixed-price service (UCP checkout, AP2)
+  tags:
+  - checkout
+  - ucp
+  - ap2
+  - payments
+health_check:
+  url: https://dataautomation.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://dataautomation.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'DataAutomation builds and runs AI agents and automation for businesses,
+  with rules, safeguards, and human approval: agents that read, decide, and act inside
+  the software a business already uses, for orders, inventory, purchasing, finance,
+  and customer work. It runs more than 200 AI agents in its own operation. It also
+  does operational transformation: it redesigns how a business runs, implements the
+  business software, and ties every system together with managed integrations. It
+  also builds custom software, provides fractional CAIO or CTO leadership, and trains
+  teams. Clients are manufacturers, product brands, distributors, and service companies.
+  Over 130 platforms connected, including Katana MRP, QuickBooks Online and Desktop,
+  Shopify, BigCommerce, Amazon (SP-API), TikTok Shop, ShipStation, Veeqo, EDI and
+  SPS Commerce, Xero, Fishbowl, and Epicor Vision. This agent lists services and prices,
+  prices a service, and maps what a user needs; ordering is on the MCP server and
+  REST API.'
+version: 1.1.0

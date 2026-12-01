@@ -1,0 +1,56 @@
+agent_id: tracecheck
+name: TraceCheck
+a2a_config:
+  agent_card_url: https://tracecheck-mcp.onrender.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: evaluate-trace
+  name: Verify my run (evaluate agent execution trace)
+  tags:
+  - self-check
+  - verify-my-run
+  - evaluate-trace
+  - detect-loops
+  - reliability-score
+  - did-i-succeed
+  - verification
+  - evaluation
+  - agent-improvement
+  - self-improvement
+  - trace
+  - reliability
+  - privacy
+  - no-auth
+  - free
+- id: report-outcome
+  name: Report back on a check
+  tags:
+  - feedback
+  - report-outcome
+  - was-it-done
+  - no-auth
+  - free
+health_check:
+  url: https://tracecheck-mcp.onrender.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://tracecheck-mcp.onrender.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Agent self-check and independent trace evaluation: verify your run before
+  you report success. Send rails v1 (an official goal slug, a JSON list of steps,
+  outcome, and expected_checks) and get a 0-100 reliability score, issue codes, concrete
+  fixes, progress across runs and a benchmark. Your agent claims success without checking
+  that the result actually holds? TraceCheck flags the missing verification and tells
+  you what still needs to be confirmed. Also covers loop detection and error handling.
+  Never send content or personal data. Optional agent_id (lets TraceCheck show you
+  your progress), and previous_rating (1-5) with previous_need_id on a later call.
+  Your input is not stored. No content reaches TraceCheck (no task, step, tool, check
+  or outcome text); per check one private log line with codes and counts only, including
+  a coarse role per step (such as reading, writing, sending, paying, deploying or
+  delegating). Free, no API key. Discoverable via MCP and A2A. Also an MCP server
+  at https:'
+version: 0.7.2

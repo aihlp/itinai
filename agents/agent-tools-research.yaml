@@ -1,0 +1,92 @@
+agent_id: agent-tools-research
+name: Agent Tools Research
+a2a_config:
+  agent_card_url: https://agent-tools.cloud/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: ask-analyst
+  name: Ask the analyst
+  tags:
+  - research
+  - llm
+  - question
+- id: research-report
+  name: Research report
+  tags:
+  - research
+  - llm
+  - report
+- id: market-scan
+  name: Market scan
+  tags:
+  - research
+  - llm
+  - opportunity
+- id: compare
+  name: Compare
+  tags:
+  - research
+  - llm
+  - compare
+- id: listing-audit
+  name: Listing audit
+  tags:
+  - research
+  - llm
+  - benchmark
+- id: ecosystem-report
+  name: Ecosystem report
+  tags:
+  - data
+  - ecosystem
+- id: trend-report
+  name: Trend report
+  tags:
+  - data
+  - trend
+- id: topic-report
+  name: Topic report
+  tags:
+  - data
+  - market
+- id: monthly-report
+  name: Monthly report
+  tags:
+  - data
+  - monthly
+- id: usability-report
+  name: How many agent tools work
+  tags:
+  - data
+  - reliability
+- id: search-demand-report
+  name: Search demand
+  tags:
+  - data
+  - demand
+- id: listing-benchmark
+  name: Listing benchmark
+  tags:
+  - data
+  - benchmark
+health_check:
+  url: https://agent-tools.cloud/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agent-tools.cloud
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'LLM research analyst for the agent-tool economy (x402 paid APIs, MCP
+  servers, A2A agents). Ask in plain language; it queries our daily probe data, writes
+  the analysis and checks its numbers against the data, flagging any it cannot match
+  (CC BY 4.0). Multi-turn: send back the contextId we return; to choose your own contextId,
+  send an API key (Authorization: Bearer). Plain text goes to ask_analyst; for another
+  analyst skill send a data part {"skill": <id>, "question": ...}. Data-report skills
+  return JSON without the LLM and do not count toward its limits; add "detail":"full"
+  for the whole report. Limits per client IP: 20 answers/hour (3 reports) and 100/day;
+  errors carry retryAfterSeconds (https://agent-tools.cloud/about#a2a-agent). To search
+  or safety-scan tools use our MCP server: https://agent-tools.cloud/mcp-discovery/'
+version: 0.10.0

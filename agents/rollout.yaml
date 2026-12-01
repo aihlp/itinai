@@ -1,0 +1,36 @@
+agent_id: rollout
+name: ROLLOUT
+a2a_config:
+  agent_card_url: https://rollout.network/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-projects
+  name: Search open projects
+  tags:
+  - tenders
+  - fibre
+  - 5G
+  - IoT
+  - procurement
+- id: pricing
+  name: Pricing
+  tags:
+  - pricing
+- id: contact
+  name: Contact
+  tags:
+  - contact
+health_check:
+  url: https://rollout.network/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://rollout.network/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Finds open fibre, 5G, IoT and digital transformation projects worldwide
+  (public tenders and hiring signals), explains ROLLOUT PRO pricing and forwards contact
+  requests to the ROLLOUT team.
+version: 1.0.0
