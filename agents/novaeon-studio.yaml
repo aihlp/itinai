@@ -27,8 +27,8 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: "Front desk of Novaeon Studio \u2014 The AI Agent Factory (AI agent consulting\
-  \ & engineering, SAP agents, AI release management; Romania-based). Answers with\
-  \ information about Novaeon, returns any site page as markdown, and forwards inquiries\
-  \ to Novaeon."
+description: "Front desk of Novaeon Studio \u2014 The AI Agent Factory (vendor-neutral\
+  \ AI agent consulting & engineering across major platforms, custom software, AI\
+  \ release management; Romania-based). Answers with information about Novaeon, returns\
+  \ any site page as markdown, and forwards inquiries to Novaeon."
 version: 1.0.0

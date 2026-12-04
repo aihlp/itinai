@@ -1,0 +1,36 @@
+agent_id: holo-giftgate
+name: holo-giftgate
+a2a_config:
+  agent_card_url: https://holo-giftgate.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-gift-cards
+  name: Search Gift Cards
+  tags:
+  - gift-cards
+  - shopping
+  - real-world-goods
+  - bitrefill
+  - mobile-topup
+- id: buy-gift-card
+  name: Buy Gift Card
+  tags:
+  - gift-cards
+  - purchase
+  - x402
+  - usdc
+  - base
+health_check:
+  url: https://holo-giftgate.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://holo-giftgate.rileycraig14.workers.dev/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Real-world goods for AI agents: gift cards, mobile top-up, payment vouchers\
+  \ via Bitrefill. No account, no card \u2014 USDC on Base via x402. Search is free;\
+  \ purchases settle agent-to-Bitrefill directly."
+version: 1.0.0

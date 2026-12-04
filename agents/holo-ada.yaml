@@ -1,0 +1,30 @@
+agent_id: holo-ada
+name: holo-ada
+a2a_config:
+  agent_card_url: https://holo-ada.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: ada-scan
+  name: ADA Scan
+  tags:
+  - imported
+- id: ada-full-report
+  name: Full Report ($49)
+  tags:
+  - imported
+health_check:
+  url: https://holo-ada.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://holo-ada.rileycraig14.workers.dev/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Automated ADA/WCAG website accessibility audit for agents. Send a URL\
+  \ and get a compliance score, issue count by severity, and the top issues with exact\
+  \ code fixes \u2014 in the response. Free 1-page scan via A2A; full 50-page report\
+  \ with priority fixes $49 one-time. 3,117 accessibility lawsuits filed in 2025,\
+  \ avg settlement $30K \u2014 this finds the exposure before a demand letter does."
+version: 1.0.0

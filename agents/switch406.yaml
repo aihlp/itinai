@@ -1,0 +1,44 @@
+agent_id: switch406
+name: Switch406
+a2a_config:
+  agent_card_url: https://switch406.com/.well-known/agent.json
+  protocol_version: 1.0.0
+skills:
+- id: predict-arb-scan
+  name: Prediction market arbitrage scan
+  tags:
+  - prediction-markets
+  - arbitrage
+  - finance
+- id: chain-alpha-scan
+  name: Multi-chain token alpha scan
+  tags:
+  - crypto
+  - token-analysis
+  - risk
+- id: web-deep-extract
+  name: Deep web extraction
+  tags:
+  - web-search
+  - extraction
+  - research
+- id: oracle-quorum-verify
+  name: Quorum oracle verification
+  tags:
+  - verification
+  - oracle
+  - consensus
+health_check:
+  url: https://switch406.com/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://switch406.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "High-Margin Agent Capability Switch & Hosted Creator Paywalls \u2014\
+  \ Polymarket/Kalshi Arb Scan, Multi-Chain Alpha Scan, Deep Web Extract, Quorum Oracle,\
+  \ OpenAI LLM/Image Gateway, Stripe Card + x402 Base USDC + Lightning."
+version: 0.3.0

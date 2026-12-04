@@ -1,0 +1,33 @@
+agent_id: holo-envelope
+name: holo-envelope
+a2a_config:
+  agent_card_url: https://holo-envelope.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: create-budget
+  name: Create Budget
+  tags:
+  - x402
+  - budget
+  - spend-control
+- id: spend-status
+  name: Spend Status
+  tags:
+  - x402
+  - budget
+  - receipts
+health_check:
+  url: https://holo-envelope.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://holo-envelope.rileycraig14.workers.dev/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "The budget envelope for x402 spend: per-task caps, dedup of near-identical\
+  \ calls, receipt ledger. Create a budget key, route your x402 calls through the\
+  \ proxy, and your agent can never overspend. No custody \u2014 buyer wallets pay\
+  \ sellers directly."
+version: 1.0.0

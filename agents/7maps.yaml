@@ -1,0 +1,48 @@
+agent_id: 7maps
+name: 7Maps
+a2a_config:
+  agent_card_url: https://7it.co.il/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: find-live-server-or-agent
+  name: Find a live MCP server or A2A agent for a task
+  tags:
+  - mcp
+  - a2a
+  - discovery
+  - search
+  - status
+- id: check-status
+  name: Status of an MCP server or A2A agent
+  tags:
+  - mcp
+  - a2a
+  - status
+  - uptime
+  - conformance
+  - signature
+- id: package-risk
+  name: Risk line of an MCP package
+  tags:
+  - mcp
+  - npm
+  - pypi
+  - supply-chain
+  - advisories
+health_check:
+  url: https://7it.co.il/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://7it.co.il/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: A live map of public MCP servers and A2A agents (software, not geography),
+  built from our own checks. It finds a server or agent for a task, reports the current
+  status of one server or agent (answering, sign-in, A2A 1.0 conformance, card signature)
+  and gives the risk line of an npm or PyPI MCP package. Read only. Every answer carries
+  the check time and the source page as data fields. 7IT Solutions runs it; placement
+  on the map is never sold.
+version: 1.0.0

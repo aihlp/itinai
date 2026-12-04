@@ -50,7 +50,7 @@ source:
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
 description: 'Finds open AI training jobs (RLHF, model evaluation, data annotation,
-  expert data, language and voice work) from 16 platforms'' public job boards, with
+  expert data, language and voice work) from 17 platforms'' public job boards, with
   each role''s stated pay normalized to hourly, and answers whether an AI training
   platform is legit with sourced profiles. Results are ordered by pay; referral bonuses
   never change the order. Read-only, free, no sign-in. Ask in plain English or call

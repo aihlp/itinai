@@ -76,6 +76,33 @@ skills:
   - Leaderboard
   - PnL
   - DeFi
+- id: deribit-options-iv
+  name: GET /api/deribit/options-iv ($0.02 USDC)
+  tags:
+  - Deribit
+  - Options
+  - Volatility
+  - DVOL
+  - Skew
+  - Crypto
+- id: crypto-funding-arb
+  name: GET /api/crypto/funding-arb ($0.02 USDC)
+  tags:
+  - Crypto
+  - Funding
+  - Arbitrage
+  - Hyperliquid
+  - Bybit
+  - OKX
+  - Binance
+- id: prediction-arb-scan
+  name: GET /api/prediction/arb-scan ($0.02 USDC)
+  tags:
+  - PredictionMarkets
+  - Polymarket
+  - Kalshi
+  - Arbitrage
+  - CLOB
 health_check:
   url: https://edgeradar-x402.edgeradar-x402.workers.dev/.well-known/agent-card.json
 contact:
@@ -86,9 +113,10 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: Autonomous Hyperliquid L1/L2 execution forensics, liquidation-squeeze
-  pressure telemetry, crypto market pulse, whale clearinghouse risk, cross-venue funding
-  carry, and noise-stripped SEC EDGAR Form 4 Code-P insider buys payable per-call
-  via x402 USDC on Base, Arbitrum, Polygon, or Solana (plus zero-install Remote Streamable-HTTP
-  MCP and live A2A JSON-RPC).
-version: 1.6.6
+description: Autonomous Hyperliquid L1/L2 execution forensics, 4-venue perpetual funding
+  arbitrage (Hyperliquid/Bybit/OKX/Binance), Polymarket & Kalshi prediction market
+  arbitrage, Deribit BTC/ETH options IV surface & DVOL regime, liquidation-squeeze
+  pressure telemetry, crypto market pulse, whale clearinghouse risk, and noise-stripped
+  SEC EDGAR Form 4 Code-P insider buys payable per-call via x402 USDC on Base, Arbitrum,
+  Polygon, or Solana (plus zero-install Remote Streamable-HTTP MCP and live A2A JSON-RPC).
+version: 1.8.1

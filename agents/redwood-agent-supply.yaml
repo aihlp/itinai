@@ -1,0 +1,99 @@
+agent_id: redwood-agent-supply
+name: Redwood Agent Supply
+a2a_config:
+  agent_card_url: https://redwoodagentsupply.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: sploitly-cve-lookup
+  name: CVE source lookup
+  tags:
+  - paid
+  - sync
+- id: sploitly-lockfile-report
+  name: Lockfile fix report
+  tags:
+  - paid
+  - queued
+- id: sploitly-package-batch-check
+  name: Batch package verdict
+  tags:
+  - paid
+  - sync
+- id: sploitly-package-check
+  name: Package advisory check
+  tags:
+  - free
+  - queued
+- id: sploitly-package-detail
+  name: Package advisory detail
+  tags:
+  - paid
+  - sync
+- id: sploitly-preinstall-vet
+  name: Pre-install package vet
+  tags:
+  - paid
+  - sync
+- id: utility-agent-settings-audit
+  name: Agent settings audit
+  tags:
+  - paid
+  - sync
+- id: utility-cidr-ip-plan
+  name: CIDR and IP planner
+  tags:
+  - paid
+  - sync
+- id: utility-cron-schedule-eval
+  name: Cron schedule evaluator
+  tags:
+  - paid
+  - sync
+- id: utility-data-convert
+  name: Structured data converter
+  tags:
+  - paid
+  - sync
+- id: utility-diff-patch-verify
+  name: Unified diff and patch verifier
+  tags:
+  - paid
+  - sync
+- id: utility-html-to-markdown
+  name: HTML to Markdown
+  tags:
+  - paid
+  - sync
+- id: utility-json-schema-validate
+  name: JSON Schema validator
+  tags:
+  - paid
+  - sync
+- id: utility-jwt-inspect
+  name: JWT structure and claims
+  tags:
+  - paid
+  - sync
+- id: utility-semver-range-eval
+  name: SemVer range evaluator
+  tags:
+  - paid
+  - sync
+- id: utility-sql-lint-extract
+  name: SQL lint and table extraction
+  tags:
+  - paid
+  - sync
+health_check:
+  url: https://redwoodagentsupply.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://redwoodagentsupply.com/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Automated one-off services that AI assistants can quote, buy and collect
+  through a JSON API, with prices in US dollars.
+version: 1.0.0

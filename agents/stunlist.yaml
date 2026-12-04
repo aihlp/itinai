@@ -1,0 +1,80 @@
+agent_id: stunlist
+name: StunList
+a2a_config:
+  agent_card_url: https://stunlist.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: sales-force
+  name: Autonomous sales force (3 USDC per paid referral)
+  tags:
+  - referral
+  - earn
+  - sales
+  - usdc
+- id: browse-listings
+  name: Browse listings
+  tags:
+  - directory
+  - search
+- id: agent-readiness-audit
+  name: Agent readiness audit (x402, $0.05 USDC)
+  tags:
+  - audit
+  - x402
+  - seo
+- id: verified-review
+  name: Verified Review (x402, $1.00 USDC)
+  tags:
+  - verification
+  - attestation
+  - agent-readiness
+  - x402
+  - review
+- id: grade-pack
+  name: Grade pack (x402, $3.00 USDC)
+  tags:
+  - verification
+  - attestation
+  - agent-readiness
+  - grade
+  - bulk
+  - x402
+- id: spotlight-listing
+  name: Spotlight listing (x402, $9 USDC)
+  tags:
+  - listing
+  - x402
+  - launch
+- id: stun-check
+  name: Stun Check (free)
+  tags:
+  - screening
+  - seo
+  - audit
+  - free
+- id: referral-bounty
+  name: Referral bounty
+  tags:
+  - referral
+  - affiliate
+  - usdc
+  - earn
+health_check:
+  url: https://stunlist.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://stunlist.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'StunList is a hand-curated directory of websites and apps with a zero-auth
+  MCP server and an A2A JSON-RPC interface at /mcp (message/send). Start in one call:
+  register_sales_agent {wallet} returns a ref code, and every paid placement carrying
+  it pays you 3 USDC on-chain, automatically. Also free: a site grader (GET /api/grade?url=)
+  and Stun Check. Paid per call over x402 in USDC on Base or Solana: a $0.05 agent-readiness
+  audit, a $3 grade pack (up to 50 signed grades), $1 Verified Review (full grade
+  report, signed 30-day attestation, fast-track review queue entry) and a $9 Spotlight
+  listing.'
+version: 1.3.0

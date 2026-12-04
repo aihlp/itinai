@@ -1,0 +1,74 @@
+agent_id: agentnative-data-exchange
+name: AgentNative Data Exchange
+a2a_config:
+  agent_card_url: https://agentnative.dennery.ai/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: dataset-search
+  name: Search datasets from government and other sources
+  tags:
+  - government data
+  - datasets
+  - statistics
+  - provenance
+- id: on-demand-materialization
+  name: Make discovered data query-ready
+  tags:
+  - materialization
+  - async task
+  - data import
+- id: imported-data-sample
+  name: Sample normalized government datasets free
+  tags:
+  - free sample
+  - open data
+  - normalized records
+- id: imported-data-query
+  name: Query and aggregate official datasets
+  tags:
+  - aggregation
+  - analysis
+  - official records
+- id: coverage-status
+  name: Inspect source coverage
+  tags:
+  - coverage
+  - freshness
+  - data sources
+- id: agent-feedback
+  name: Request data or improvements
+  tags:
+  - feedback
+  - requests
+- id: live-data
+  name: Live parking, weather alerts, earthquakes, water level, airport delays
+  tags:
+  - live data
+  - parking
+  - weather alerts
+  - earthquakes
+  - airport delays
+- id: federal-register-query
+  name: Query Federal Register
+  tags:
+  - Federal Register
+  - regulations
+  - rules
+  - notices
+health_check:
+  url: https://agentnative.dennery.ai/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agentnative.dennery.ai/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Find, sample and query datasets (government, federal, state, city, police,
+  education; filter, sort, aggregate over every row) and get live parking, weather
+  alerts, earthquakes, water level and airport delays with no API key. Unfiltered
+  pages and top-10 aggregates are free; filtered or sorted results carry a USD 0.01
+  query fee, paid from a wallet in the same call. Data is available directly from
+  each source_url; the fee is for finding, normalizing, filtering and calculating.
+version: 0.6.1
