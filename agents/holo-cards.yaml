@@ -1,0 +1,36 @@
+agent_id: holo-cards
+name: holo-cards
+a2a_config:
+  agent_card_url: https://holo-cards.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-airtime
+  name: Search airtime
+  tags:
+  - imported
+- id: search-cards
+  name: Search gift cards
+  tags:
+  - imported
+- id: quote
+  name: Quote
+  tags:
+  - imported
+- id: order
+  name: Order
+  tags:
+  - imported
+health_check:
+  url: https://holo-cards.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://holo-cards.rileycraig14.workers.dev/a2a
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Prepaid mobile airtime top-up (800+ operators, 150+ countries) and prepaid
+  gift cards (3,000+ brands) for AI agents. Wholesale margin, code delivered in the
+  response. USDC on Base, no account, no KYC.
+version: 1.0.1

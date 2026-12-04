@@ -1,0 +1,37 @@
+agent_id: typematchup-pokemon-type-calculator
+name: TypeMatchup Pokemon Type Calculator
+a2a_config:
+  agent_card_url: https://www.typematchup.org/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: type-effectiveness
+  name: Type effectiveness lookup
+  tags:
+  - pokemon
+  - type-chart
+  - calculator
+- id: defensive-profile
+  name: Defensive profile
+  tags:
+  - pokemon
+  - weakness
+  - dual-type
+- id: pokemon-lookup
+  name: Pokemon lookup
+  tags:
+  - pokemon
+  - lookup
+health_check:
+  url: https://www.typematchup.org/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.typematchup.org
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Pokemon type effectiveness data and calculation: 18x18 type chart, single
+  and dual-type defensive profiles, damage multipliers, and Pokemon type lookup. Read-only,
+  no authentication required.'
+version: 1.0.0

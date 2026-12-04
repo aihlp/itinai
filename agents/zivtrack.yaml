@@ -63,7 +63,7 @@ source:
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
 description: 'Public, read-only answers about ZivTrack, the daily client check-in
-  app for therapists, counselors and coaches: what it is, its plans and prices, coaching
-  with founder Geoff Curtis, the published FAQ, how to contact the company, and any
-  page on zivtrack.com. Every answer comes from a published page and carries its URL.'
+  app for therapists and counselors: what it is, its plans and prices, the published
+  FAQ and how to contact the company. Coaching with Geoff Curtis is a separate service
+  at /coaching. Every answer comes from a published page and carries its URL.'
 version: 1.0.0

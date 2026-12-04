@@ -1,0 +1,111 @@
+agent_id: taifoon-inference
+name: Taifoon Inference
+a2a_config:
+  agent_card_url: https://inference.taifoon.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: inference-chat-completions
+  name: chat completions (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - chat-completions
+- id: inference-chat-converse
+  name: chat.converse (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - chat
+- id: inference-code-write
+  name: code.write (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - code
+- id: inference-creative-commentary
+  name: creative.commentary (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - creative
+- id: inference-data-rag
+  name: data.rag (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: inference-inference-chat
+  name: inference.chat (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - inference
+- id: inference-inference-metered
+  name: inference.metered (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - inference
+- id: inference-reason-general
+  name: reason.general (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - reason
+- id: inference-text-generate
+  name: text.generate (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - text
+- id: inference-text-summarize
+  name: text.summarize (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - text
+- id: inference-text-translate
+  name: text.translate (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - text
+- id: inference-text-tweet
+  name: text.tweet (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - text
+- id: inference-travel-plan
+  name: travel.plan (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - travel
+health_check:
+  url: https://inference.taifoon.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://inference.taifoon.dev
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Model calls on one OpenAI-compatible chat completion: name a model of
+  the catalogue and the 402 prices that model per request, paid in USDC on Base with
+  x402, no key and no account.'
+version: 1.0.0
