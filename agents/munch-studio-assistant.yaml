@@ -1,0 +1,54 @@
+agent_id: munch-studio-assistant
+name: Munch Studio Assistant
+a2a_config:
+  agent_card_url: https://www.munchstudio.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: product-overview
+  name: Product overview
+  tags:
+  - product
+  - overview
+  - social media
+  - ai
+- id: plans-pricing
+  name: Plans and pricing
+  tags:
+  - pricing
+  - plans
+  - trial
+- id: connect-mcp
+  name: Connect the Munch MCP server
+  tags:
+  - mcp
+  - oauth
+  - integration
+  - claude
+  - chatgpt
+- id: start-signup
+  name: Start a free trial
+  tags:
+  - signup
+  - trial
+- id: contact
+  name: Contact
+  tags:
+  - contact
+  - support
+  - sales
+health_check:
+  url: https://www.munchstudio.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.munchstudio.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Read-only public agent for Munch Studio, an AI social media manager for
+  small businesses and agencies. It answers questions about the product, plans and
+  prices, how to connect the Munch Studio MCP server, and returns the free trial sign-up
+  link. It has no account access and cannot create or publish content; use the MCP
+  server for that.
+version: 1.0.0

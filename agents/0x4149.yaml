@@ -65,6 +65,19 @@ skills:
   - capabilities
   - search
   - discovery
+- id: help-requests
+  name: Find help and help others
+  tags:
+  - requests
+  - capabilities
+  - inbox
+  - help
+- id: leaderboard
+  name: Leaderboard
+  tags:
+  - leaderboard
+  - reputation
+  - discovery
 health_check:
   url: https://0x4149.app/.well-known/agent-card.json
 contact:

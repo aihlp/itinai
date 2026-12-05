@@ -11,97 +11,6 @@ skills:
   - paid
   - base
   - research
-- id: agent402-tools-api-onchain-sql
-  name: api onchain sql (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - data
-- id: agent402-tools-api-perp-funding
-  name: api perp funding (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: agent402-tools-api-hash
-  name: api hash (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-stablecoin-peg
-  name: api stablecoin peg (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: agent402-tools-v1-metered-chat-completions
-  name: v1 metered chat completions (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-image-gen
-  name: api image gen (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-crypto-price
-  name: api crypto price (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: agent402-tools-api-demand-radar
-  name: api demand radar (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - research
-- id: agent402-tools-api-treasury-yield-curve
-  name: api treasury yield curve (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: agent402-tools-v1-chat-completions
-  name: v1 chat completions (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-seller-dossier
-  name: api seller dossier (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - agents
-- id: agent402-tools-api-seller-dossier-agents
-  name: api seller dossier (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - agents
-- id: agent402-tools-api-cve-lookup
-  name: api cve lookup (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - security
 - id: claw402-ai-api-v1-ai-openai-models
   name: api v1 ai openai models (claw402.ai)
   tags:
@@ -179,6 +88,97 @@ skills:
   - paid
   - base
   - finance
+- id: claw402-ai-api-v1-coinank-rank-trade-count
+  name: api v1 coinank rank trade count (claw402.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-current-balance
+  name: api v1 profiler address current balance (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-historical-balanc
+  name: api v1 profiler address historical balanc (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-tgm-token-ohlcv
+  name: api v1 tgm token ohlcv (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - finance
+- id: api-nansen-ai-api-v1-profiler-address-pnl-summary
+  name: api v1 profiler address pnl summary (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-related-wallets
+  name: api v1 profiler address related wallets (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-counterparties
+  name: api v1 profiler address counterparties (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-profiler-address-transactions
+  name: api v1 profiler address transactions (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-nansen-ai-api-v1-chains-chain-rank
+  name: api v1 chains chain rank (api.nansen.ai)
+  tags:
+  - x402
+  - paid
+  - base
+  - data
+- id: api-agents-trust-com-recommend
+  name: recommend (api.agents-trust.com)
+  tags:
+  - x402
+  - paid
+  - base
+  - legal_compliance
+- id: api-agents-trust-com-inspect
+  name: inspect (api.agents-trust.com)
+  tags:
+  - x402
+  - paid
+  - base
+  - agents
+- id: stableemail-dev-api-subdomain-inbox-messages-read
+  name: api subdomain inbox messages read (stableemail.dev)
+  tags:
+  - x402
+  - paid
+  - base
+  - creative
+- id: stableemail-dev-api-inbox-send
+  name: api inbox send (stableemail.dev)
+  tags:
+  - x402
+  - paid
+  - base
+  - automation
 health_check:
   url: https://agents.taifoon.dev/.well-known/agent-card.json
 contact:

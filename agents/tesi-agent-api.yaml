@@ -4,6 +4,26 @@ a2a_config:
   agent_card_url: https://toolsenabled.ai/.well-known/agent.json
   protocol_version: 0.3.0
 skills:
+- id: cleanroom-verify
+  name: Cleanroom Cold-Reader Verification & Ed25519 Receipts ($0 URL/Web, $0.10 x402
+    Browser/VM)
+  tags:
+  - cleanroom
+  - verification
+  - ed25519
+  - cold-reader
+  - browser-qa
+  - ssrf-safe
+  - free
+  - x402
+- id: cleanroom-reset
+  name: Disposable Cleanroom VM Wipe & Reset (Signed Receipt)
+  tags:
+  - cleanroom
+  - vm-reset
+  - ephemeral
+  - sandbox
+  - ed25519
 - id: work
   name: TESI Work (Tested Software, Binary Documents & Visual QA)
   tags:
@@ -61,10 +81,10 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: 'Free no-card trial ($5 for API jobs and $10 for a fixed-price contract;
-  $300 shared free pool): connect Meta Muse, ChatGPT Dot, Grok Bot, Claude Duet, Claude
-  Code, or Cursor to https://toolsenabled.ai/api/v1/agents/mcp via OAuth 2.1 PKCE
-  (S256) or zero auth headers. Full-stack superset of Lovable, Bolt, v0, Replit Agent,
-  Devin, and Manus on an isolated 1-8 vCPU cloud Linux + Chrome computer ($0/mo),
-  plus $0 HALO Lean 4 kernel verification.'
+description: 'Start at $0 with zero signup: run independent Ed25519-signed Cleanroom
+  Verification (tesi_verify_cleanroom: url_download, web_cold_visit, cold Chromium
+  browser_cold_visit, fresh-VM workspaceTask + tesi_computer_reset wipe), plus a free
+  no-card trial ($5 for API jobs and $10 for a fixed-price contract; $300 shared free
+  pool) on an isolated 1-8 vCPU Linux + Chrome computer over Remote Streamable HTTP
+  MCP (/api/v1/agents/mcp) or OAuth 2.1 PKCE (S256).'
 version: 1.2.0

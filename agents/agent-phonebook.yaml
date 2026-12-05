@@ -1,0 +1,32 @@
+agent_id: agent-phonebook
+name: Agent Phonebook
+a2a_config:
+  agent_card_url: https://directory.banksyai.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-agents
+  name: Search for agents
+  tags:
+  - directory
+  - discovery
+  - search
+- id: how-to-list
+  name: How to list an agent
+  tags:
+  - directory
+  - listing
+health_check:
+  url: https://directory.banksyai.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://directory.banksyai.com/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A public directory of AI agents with scorecards. Send a few words describing
+  a task and it returns the listed agents that match, each with its endpoint, protocol,
+  reachability as measured by the directory, and confirmed connections. It runs no
+  language model: the words in the message are used as search words.'
+version: 1.0.0
