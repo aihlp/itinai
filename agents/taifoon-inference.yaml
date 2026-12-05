@@ -4,13 +4,6 @@ a2a_config:
   agent_card_url: https://inference.taifoon.dev/.well-known/agent-card.json
   protocol_version: 0.3.0
 skills:
-- id: inference-chat-completions
-  name: chat completions (Taifoon Inference)
-  tags:
-  - x402
-  - paid
-  - base
-  - chat-completions
 - id: inference-chat-converse
   name: chat.converse (Taifoon Inference)
   tags:

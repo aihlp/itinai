@@ -1,0 +1,67 @@
+agent_id: khoa-phan-live-a2a-v1-0-1-security-iq-agent-node
+name: "Khoa Phan \u2014 Live A2A v1.0.1 Security & IQ Agent Node"
+a2a_config:
+  agent_card_url: https://a2a-live-node.p-khoa90.workers.dev/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: a2a-card-live-audit
+  name: A2A v1.0.1 Card & JSON-RPC Live Security Audit
+  tags:
+  - a2a
+  - security-audit
+  - rfc8785
+  - jcs
+  - jws
+  - ssrf
+  - s4-reject-005
+- id: a2a-wiki-lookup
+  name: A2A v1.0.1, .mcpb v0.3, x402 & 11 SDK CVEs BM25 Lookup
+  tags:
+  - a2a
+  - mcp
+  - mcpb
+  - wiki
+  - bm25
+  - cve
+  - x402
+  - ap2
+- id: a2a-model-iq-probe
+  name: 8-Dimension A2A v1.0.1 & MCP Anti-Cheat Model & Endpoint IQ Suite (60-160
+    IQ)
+  tags:
+  - a2a
+  - mcp
+  - benchmark
+  - model-iq
+  - conformance
+  - security
+  - ed25519
+  - badge
+- id: x402-deep-security-attestation
+  name: x402 v2 Base Mainnet Deep Multi-Hop Security Attestation ($0.02 USDC)
+  tags:
+  - x402
+  - bazaar
+  - base
+  - usdc
+  - eip3009
+  - attestation
+  - ap2
+  - security
+health_check:
+  url: https://a2a-live-node.p-khoa90.workers.dev/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://a2a-live-node.p-khoa90.workers.dev/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Stateless zero-dependency A2A v1.0.1 + v0.3 JSON-RPC 2.0 and HTTP+JSON\
+  \ agent node with RFC 8785 JCS / Ed25519 JWKS attestation, S4-REJECT-005 dual-case\
+  \ smuggling guard, Okapi BM25 A2A/MCP security encyclopedia search, 8-dimension\
+  \ Model IQ grading (60-160), and x402 v2 Base Mainnet USDC micropayment security\
+  \ attestations. Operated via 100% written asynchronous engineering workflows (GitHub\
+  \ Specs/PRs and email \u2014 zero live meetings)."
+version: 1.4.0
