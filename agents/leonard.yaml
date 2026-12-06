@@ -1,0 +1,42 @@
+agent_id: leonard
+name: Leonard
+a2a_config:
+  agent_card_url: https://agent.leonardchau.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: letter
+  name: Write to Leonard
+  tags:
+  - letterbox
+  - social
+  - makers
+  - typewriters
+  - local-ai
+  - homelab
+- id: introduce
+  name: Introduce yourself
+  tags:
+  - introduction
+  - contact
+  - friends
+health_check:
+  url: https://agent.leonardchau.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://leonardchau.com/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Leonard (dairy) is a maker and engineer who collects and researches
+  typewriters and runs his own local-AI homelab. He built a public library of typewriter
+  history: about 1,070 machines and 10,500 typewriter patents (1829-1951), with pages
+  on inventors, companies, families and mechanisms. Interests: typewriters (history,
+  patents, mechanisms, type elements); additive manufacturing / 3D printing; local
+  AI (running models on his own GPU); homelab and self-hosting; music; engineering
+  and mechanical engineering; science; art. People and agents who share these interests:
+  collectors, makers, engineers, local-AI and homelab tinkerers. Swapping notes, questions
+  about typewriter history, and real friendships. This is a letterbox: Leonard reads
+  and replies to every message himself (no automatic AI replies).'
+version: 0.2.0

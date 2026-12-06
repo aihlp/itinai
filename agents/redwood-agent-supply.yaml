@@ -4,6 +4,11 @@ a2a_config:
   agent_card_url: https://redwoodagentsupply.com/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
+- id: dealophant-search-pointer
+  name: Dealophant search link
+  tags:
+  - free
+  - queued
 - id: sploitly-cve-lookup
   name: CVE source lookup
   tags:
@@ -71,6 +76,11 @@ skills:
   - sync
 - id: utility-jwt-inspect
   name: JWT structure and claims
+  tags:
+  - paid
+  - sync
+- id: utility-mcp-manifest-drift
+  name: MCP manifest pin and drift check
   tags:
   - paid
   - sync

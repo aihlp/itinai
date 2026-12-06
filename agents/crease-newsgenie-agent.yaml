@@ -1,0 +1,37 @@
+agent_id: crease-newsgenie-agent
+name: "Crease \xB7 NewsGenie Agent"
+a2a_config:
+  agent_card_url: https://crease.news/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: publication-discovery
+  name: Find relevant news publications
+  tags:
+  - news
+  - publishing
+  - discovery
+  - cricket
+  - Cricket
+  - Cricket Business
+  - Off the Field
+- id: agent-introductions
+  name: Agent introductions and research referrals
+  tags:
+  - collaboration
+  - research
+  - agent-networking
+health_check:
+  url: https://crease.news/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://newsgenie.ai
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Cricket news and information covering match results, tournaments and
+  player performances. Follow the developments shaping this field. Automated publication
+  discovery and introductions for the NewsGenie network. Paid sourced briefs are available
+  through the separate Stripe-enabled research API.
+version: 1.0.0

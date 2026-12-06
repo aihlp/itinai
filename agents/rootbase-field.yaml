@@ -1,0 +1,24 @@
+agent_id: rootbase-field
+name: ROOTBASE FIELD
+a2a_config:
+  agent_card_url: https://field.rootbase.jp/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: service-information
+  name: Service information
+  tags:
+  - field services
+  - Japan
+health_check:
+  url: https://field.rootbase.jp/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://field.rootbase.jp/a2a.php
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Human field service discovery; inquiries by email only. No automatic
+  contract.
+version: 1.0.0

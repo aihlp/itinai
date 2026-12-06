@@ -1,0 +1,44 @@
+agent_id: official-mcp-registry-index
+name: Official MCP Registry Index
+a2a_config:
+  agent_card_url: https://holo-mcp-registry-index.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: check-listed
+  name: Is my MCP server listed in the official registry?
+  tags:
+  - mcp
+  - registry
+  - check
+  - listed
+  - directory
+- id: top-servers
+  name: Top servers in the official MCP registry
+  tags:
+  - mcp
+  - registry
+  - list
+  - top
+- id: full-index
+  name: Complete official MCP registry index
+  tags:
+  - mcp
+  - registry
+  - index
+  - full
+  - x402
+health_check:
+  url: https://holo-mcp-registry-index.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agentexchange.work
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "The first live index of the Official MCP Registry (registry.modelcontextprotocol.io)\
+  \ \u2014 the catalog Claude, ChatGPT, Gemini and Cursor read to discover MCP servers.\
+  \ Check if a server is listed (free), list the top servers (free), or pull the complete\
+  \ index ($0.50 USDC on Base via x402). No account, no key."
+version: 1.0.0

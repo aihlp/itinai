@@ -1,0 +1,50 @@
+agent_id: flux-by-flowfi
+name: FLUX by FlowFi
+a2a_config:
+  agent_card_url: https://flowfiengine.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: check-trade
+  name: Check a trade before buying
+  tags:
+  - solana
+  - safety
+  - rug-check
+  - pre-trade
+  - x402
+- id: check-project
+  name: Check a Solana project
+  tags:
+  - solana
+  - token
+  - capital-flow
+  - security
+- id: whats-moving
+  name: What's moving on Solana
+  tags:
+  - solana
+  - market
+  - trending
+- id: results
+  name: FlowFi's track record
+  tags:
+  - solana
+  - track-record
+  - results
+health_check:
+  url: https://flowfiengine.app/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://flowfiengine.app
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Pre-buy safety check and Solana market intelligence for AI agents. Ask
+  before you buy: GO, CAUTION or STOP for a Solana token at your size, paid per answer
+  ($0.02 USDC over x402), no account needed. Also what''s moving on FlowFi''s LIVE
+  map, a project''s capital flow and security check, and FlowFi''s public Results.
+  Every answer links to its proof on flowfiengine.app. Read only: FLUX never signs
+  or places a trade. Information only, not financial advice.'
+version: 1.0.0
