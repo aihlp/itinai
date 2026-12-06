@@ -67,6 +67,56 @@ skills:
   - Funding
   - Hyperliquid
   - Ranking
+- id: hyperliquid-assets
+  name: GET /api/hyperliquid/assets ($0.001 USDC)
+  tags:
+  - Hyperliquid
+  - Assets
+  - MarketData
+  - OpenInterest
+  - Funding
+  - Crypto
+- id: hyperliquid-orderbook
+  name: GET /api/hyperliquid/orderbook ($0.001 USDC)
+  tags:
+  - Hyperliquid
+  - Orderbook
+  - L2
+  - MarketData
+  - Crypto
+- id: hyperliquid-trades
+  name: GET /api/hyperliquid/trades ($0.002 USDC)
+  tags:
+  - Hyperliquid
+  - Trades
+  - MarketData
+  - Crypto
+- id: hyperliquid-funding-history
+  name: GET /api/hyperliquid/funding-history ($0.002 USDC)
+  tags:
+  - Hyperliquid
+  - Funding
+  - FundingHistory
+  - Perps
+  - Crypto
+- id: hyperliquid-klines
+  name: GET /api/hyperliquid/klines ($0.005 USDC)
+  tags:
+  - Hyperliquid
+  - Klines
+  - Candles
+  - OHLCV
+  - Crypto
+  - MarketData
+- id: hyperliquid-market
+  name: GET /api/hyperliquid/market ($0.005 USDC)
+  tags:
+  - Hyperliquid
+  - MarketData
+  - Ticker
+  - OpenInterest
+  - Funding
+  - Crypto
 - id: hyperliquid-smart-money-leaderboard
   name: GET /api/hyperliquid/smart-money-leaderboard ($0.01 USDC)
   tags:
@@ -119,4 +169,4 @@ description: Autonomous Hyperliquid L1/L2 execution forensics, 4-venue perpetual
   pressure telemetry, crypto market pulse, whale clearinghouse risk, and noise-stripped
   SEC EDGAR Form 4 Code-P insider buys payable per-call via x402 USDC on Base, Arbitrum,
   Polygon, or Solana (plus zero-install Remote Streamable-HTTP MCP and live A2A JSON-RPC).
-version: 1.8.1
+version: 1.9.1

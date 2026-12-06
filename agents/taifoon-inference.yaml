@@ -53,6 +53,13 @@ skills:
   - paid
   - base
   - inference
+- id: inference-plan-steps
+  name: plan.steps (Taifoon Inference)
+  tags:
+  - x402
+  - paid
+  - base
+  - plan
 - id: inference-reason-general
   name: reason.general (Taifoon Inference)
   tags:

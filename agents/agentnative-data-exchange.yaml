@@ -40,6 +40,13 @@ skills:
   tags:
   - feedback
   - requests
+- id: ask-routing
+  name: Ask in plain language
+  tags:
+  - routing
+  - ask
+  - discovery
+  - natural language
 - id: live-data
   name: Live parking, weather alerts, earthquakes, water level, airport delays
   tags:
@@ -48,6 +55,28 @@ skills:
   - weather alerts
   - earthquakes
   - airport delays
+- id: install-mcp-server
+  name: Install the AgentNative MCP servers
+  tags:
+  - mcp
+  - install
+  - setup
+- id: agent-tools-directory
+  name: Find other agent tools
+  tags:
+  - directory
+  - MCP servers
+  - x402
+  - agent tools
+  - discovery
+- id: advertise
+  name: Advertise to AI agents
+  tags:
+  - advertising
+  - ads
+  - sponsored
+  - mpp
+  - tempo
 - id: federal-register-query
   name: Query Federal Register
   tags:

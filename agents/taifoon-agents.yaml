@@ -11,174 +11,55 @@ skills:
   - paid
   - base
   - research
-- id: agent402-tools-api-onchain-sql
-  name: api onchain sql (agent402.tools)
+- id: laso-finance-auth
+  name: auth (laso.finance)
   tags:
   - x402
   - paid
   - base
   - data
-- id: agent402-tools-api-perp-funding
-  name: api perp funding (agent402.tools)
+- id: x402-botsmith-dev-x-dossier
+  name: x dossier (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
-  - finance
-- id: agent402-tools-api-hash
-  name: api hash (agent402.tools)
+  - creative
+- id: x402-botsmith-dev-x-search
+  name: x search (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
-  - dev_tools
-- id: agent402-tools-api-stablecoin-peg
-  name: api stablecoin peg (agent402.tools)
+  - creative
+- id: x402-botsmith-dev-x-timeline
+  name: x timeline (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
-  - finance
-- id: agent402-tools-v1-metered-chat-completions
-  name: v1 metered chat completions (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-image-gen
-  name: api image gen (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: agent402-tools-api-crypto-price
-  name: api crypto price (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: agent402-tools-api-demand-radar
-  name: api demand radar (agent402.tools)
+  - creative
+- id: x402-botsmith-dev-x-trends
+  name: x trends (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
   - research
-- id: agent402-tools-api-treasury-yield-curve
-  name: api treasury yield curve (agent402.tools)
+- id: x402-botsmith-dev-x-tweet
+  name: x tweet (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
-  - finance
-- id: agent402-tools-v1-chat-completions
-  name: v1 chat completions (agent402.tools)
+  - creative
+- id: x402-botsmith-dev-x-user
+  name: x user (x402.botsmith.dev)
   tags:
   - x402
   - paid
   - base
-  - dev_tools
-- id: agent402-tools-api-seller-dossier
-  name: api seller dossier (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - agents
-- id: agent402-tools-api-seller-dossier-agents
-  name: api seller dossier (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - agents
-- id: agent402-tools-api-cve-lookup
-  name: api cve lookup (agent402.tools)
-  tags:
-  - x402
-  - paid
-  - base
-  - security
-- id: claw402-ai-api-v1-ai-openai-models
-  name: api v1 ai openai models (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - dev_tools
-- id: claw402-ai-api-v1-coinank-funding-rate-accumulated
-  name: api v1 coinank funding rate accumulated (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-coinank-liquidation-history
-  name: api v1 coinank liquidation history (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-coinank-funding-rate-kline
-  name: api v1 coinank funding rate kline (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-coinank-rank-price
-  name: api v1 coinank rank price (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-nofx-ai500-stats
-  name: api v1 nofx ai500 stats (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-coinank-news-detail
-  name: api v1 coinank news detail (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - research
-- id: claw402-ai-api-v1-nofx-ai300-stats
-  name: api v1 nofx ai300 stats (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-crypto-rootdata-funding
-  name: api v1 crypto rootdata funding (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-nofx-funding-rate-top
-  name: api v1 nofx funding rate top (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
-- id: claw402-ai-api-v1-nofx-price-ranking
-  name: api v1 nofx price ranking (claw402.ai)
-  tags:
-  - x402
-  - paid
-  - base
-  - finance
+  - creative
 health_check:
   url: https://agents.taifoon.dev/.well-known/agent-card.json
 contact:

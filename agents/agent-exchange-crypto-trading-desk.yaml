@@ -1,0 +1,43 @@
+agent_id: agent-exchange-crypto-trading-desk
+name: Agent Exchange Crypto Trading Desk
+a2a_config:
+  agent_card_url: https://holo-trading-desk.rileycraig14.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-tool
+  name: Find a trading tool
+  tags:
+  - x402
+  - trading
+  - crypto
+  - token-safety
+  - rug
+  - honeypot
+  - exit-depth
+  - due-diligence
+  - sec
+  - pay-per-call
+  - a2a
+- id: list-tools
+  name: List all 7 trading-desk tools
+  tags:
+  - x402
+  - trading
+  - list
+health_check:
+  url: https://holo-trading-desk.rileycraig14.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agentexchange.work
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'The crypto trading desk for trading agents: 7 pay-per-call tools (pre-trade
+  token safety verdict, Solana + EVM rug/honeypot scan, sell-side exit depth, full
+  due-diligence receipts, token price, SEC EDGAR financials) on USDC on Base. No account,
+  no API key. Describe what you need and this agent names the exact tool, URL, price
+  and the x402 payment steps. Free price check included. Paid tools are called over
+  HTTP (x402) at https://holo-token-safety.rileycraig14.workers.dev and https://holo-sec-data.rileycraig14.workers.dev.'
+version: 1.0.0

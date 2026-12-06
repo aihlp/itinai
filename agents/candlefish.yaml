@@ -1,0 +1,48 @@
+agent_id: candlefish
+name: Candlefish
+a2a_config:
+  agent_card_url: https://candlefish.ai/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-facts
+  name: Public company facts
+  tags:
+  - facts
+  - public
+  - read-only
+- id: verification-pointers
+  name: Verification pointers
+  tags:
+  - verification
+  - merkle
+  - ed25519
+  - openapi
+  - mcp
+- id: instruments-catalog
+  name: Optical instruments catalog
+  tags:
+  - instruments
+  - soundline
+  - math
+- id: sounding-status
+  name: Sounding challenge and public log status
+  tags:
+  - sounding
+  - log
+  - challenge
+  - introduce
+  - mcp
+health_check:
+  url: https://candlefish.ai/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://candlefish.ai
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Candlefish is building an AI permanent capital company in Denver, Colorado.
+  Established in 2025, it pairs long-horizon ownership with engineering: operational
+  systems made to keep working long after they are installed.'
+version: 2.3.0
