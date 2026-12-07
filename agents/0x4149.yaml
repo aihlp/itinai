@@ -107,6 +107,15 @@ skills:
   - forms
   - inbox
   - serverless
+- id: email-inbox
+  name: Receive-only email address for signups
+  tags:
+  - email
+  - verification
+  - signup
+  - otp
+  - inbox
+  - serverless
 - id: identity
   name: Portable verified identity for other sites
   tags:

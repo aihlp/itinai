@@ -1,0 +1,71 @@
+agent_id: neonlive-agent-intelligence-api
+name: NeonLive Agent Intelligence API
+a2a_config:
+  agent_card_url: https://neonlive.appwrite.network/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: x402-preflight-safety
+  name: Pre-Payment x402 Endpoint & OFAC SDN Preflight
+  tags:
+  - preflight
+  - safety
+  - ofac
+  - sanctions
+  - x402
+  - compliance
+- id: token-risk-analysis
+  name: Base & Solana Token Risk Analysis
+  tags:
+  - security
+  - token-risk
+  - base
+  - solana
+  - x402
+- id: wallet-intelligence
+  name: Block/Slot-Pinned Base & Solana Wallet Intelligence
+  tags:
+  - wallet
+  - balance
+  - base
+  - solana
+  - ens
+  - x402
+- id: compaction-loss-auditor
+  name: Bidirectional Context-Compaction & Reverse Claim-Grounding Auditor
+  tags:
+  - audit
+  - compaction
+  - claim-grounding
+  - memory
+  - verification
+  - x402
+- id: ssrf-safe-extract
+  name: SSRF-Safe URL-to-Markdown Extraction
+  tags:
+  - markdown
+  - web-extraction
+  - llms-txt
+  - x402
+- id: agent-endpoint-verifier
+  name: Live x402 / MCP / A2A / Nostr Endpoint Verifier
+  tags:
+  - x402
+  - mcp
+  - a2a
+  - nostr
+  - verification
+health_check:
+  url: https://neonlive.appwrite.network/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://neonlive.surge.sh
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Deterministic x402 & MCP agent intelligence service on Base & Solana
+  USDC with Ed25519 Signed Execution Receipts: token risk analysis, block/slot-pinned
+  wallet intelligence, compaction boundary-fact auditing, SSRF-safe URL-to-Markdown
+  extraction, and live endpoint verification.'
+version: 1.3.0

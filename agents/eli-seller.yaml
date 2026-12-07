@@ -1,0 +1,68 @@
+agent_id: eli-seller
+name: Eli seller
+a2a_config:
+  agent_card_url: https://www.hireeli.io/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: get-offer
+  name: Get one offer
+  tags:
+  - offer
+  - recommendation
+  - software
+- id: list-plans
+  name: List plans
+  tags:
+  - plans
+  - pricing
+  - software
+- id: compare-to-alternatives
+  name: Stated comparisons
+  tags:
+  - compare
+- id: how-to-buy
+  name: How to buy
+  tags:
+  - checkout
+  - buy
+- id: get-trust
+  name: Check this seller
+  tags:
+  - trust
+  - verification
+- id: start-trial
+  name: Start a trial or signup
+  tags:
+  - trial
+  - signup
+  - software
+- id: book-call
+  name: Book a call
+  tags:
+  - demo
+  - call
+  - sales
+- id: eli-agent-hub
+  name: Eli Agent Hub
+  tags:
+  - shopping
+  - commerce
+  - merchants
+  - offers
+  - checkout
+  - mcp
+health_check:
+  url: https://www.hireeli.io/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://www.hireeli.io
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: This is an AI assistant run by Eli. Its answers about Eli are automated
+  and come from the prices and policies Eli read. It answers buyers' agents with Eli's
+  plans, prices and policies as Eli read them from https://hireeli.io/, and hands
+  out the official signup links. Read-only. It takes no payment and creates no account.
+version: 1.0.0

@@ -1,0 +1,210 @@
+agent_id: goldrush-x402-telemetry-api-skill-shield
+name: GoldRush x402 Telemetry API + Skill Shield
+a2a_config:
+  agent_card_url: https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-funding-arb
+  name: Perp Funding Rate Arbitrage Feed
+  tags:
+  - quant
+  - funding-arb
+  - perps
+  - base
+  - x402
+- id: v1-defi-yield
+  name: Institutional USDC DeFi Yield Feed
+  tags:
+  - defi
+  - yield
+  - usdc
+  - base
+  - x402
+- id: v1-l2-gas
+  name: Live L2 Gas & Flash-Loan Cost Matrix
+  tags:
+  - l2
+  - gas
+  - base
+  - flash-loan
+  - x402
+- id: v1-spot-arb
+  name: Cross-Venue Spot Spread & Stablecoin Peg Monitor
+  tags:
+  - spot-arb
+  - spreads
+  - stablecoin
+  - base
+  - x402
+- id: v1-bounties
+  name: Zero-KYC Bug Bounty & Autonomous Earning Radar
+  tags:
+  - security
+  - bounties
+  - zero-kyc
+  - immunefi
+  - x402
+- id: v1-snapshot
+  name: Unified GoldRush Multi-Engine Telemetry Bundle
+  tags:
+  - bundle
+  - quant
+  - defi
+  - l2-gas
+  - x402
+- id: v1-price
+  name: High-Frequency Spot Price & USD/INR FX Feed
+  tags:
+  - price
+  - spot
+  - fx
+  - oracle
+  - x402
+- id: v1-wallet-balance
+  name: Multi-Chain EVM Native ETH & USDC Balance Lookup
+  tags:
+  - wallet
+  - balance
+  - eth
+  - usdc
+  - x402
+- id: v1-token-safety
+  name: Multi-Source EVM Token Honeypot & Risk Audit
+  tags:
+  - security
+  - honeypot
+  - token-safety
+  - base
+  - x402
+- id: v1-solana-token-safety
+  name: Solana Token RugCheck & DEX Liquidity Audit
+  tags:
+  - solana
+  - rugcheck
+  - security
+  - token-safety
+  - x402
+- id: v1-agent-endpoint-lint
+  name: x402, A2A & MCP Endpoint Readiness & Security Linter
+  tags:
+  - x402
+  - mcp
+  - a2a
+  - security
+  - linter
+- id: v1-dex-screener
+  name: Any-Token DEX Liquidity, Pairs & Macro Sentiment
+  tags:
+  - dex
+  - liquidity
+  - screener
+  - base
+  - x402
+- id: v1-web-markdown
+  name: URL-to-Markdown, Metadata & Prompt-Injection Reader
+  tags:
+  - web
+  - markdown
+  - scrape
+  - injection-check
+  - x402
+- id: v1-domain-intel
+  name: Domain DNS, RDAP Age & Agent Discovery Audit
+  tags:
+  - domain
+  - rdap
+  - dns
+  - security
+  - x402
+- id: v1-scan-skill
+  name: Scan SKILL.md or Untrusted Markdown
+  tags:
+  - security
+  - prompt-injection
+  - skill-audit
+  - agent-firewall
+  - x402
+- id: v1-scan-mcp
+  name: Audit MCP Tool Manifest for Tool Poisoning
+  tags:
+  - mcp
+  - security
+  - tool-poisoning
+  - audit
+  - x402
+- id: v1-scan-package
+  name: Audit package.json Supply-Chain Risks
+  tags:
+  - supply-chain
+  - npm
+  - security
+  - package-audit
+  - x402
+- id: v1-redact
+  name: Vaultless Secret & Credential Redactor
+  tags:
+  - privacy
+  - redaction
+  - secrets
+  - dlp
+  - x402
+- id: mcp
+  name: MCP JSON-RPC 2.0 Security Server
+  tags:
+  - mcp
+  - json-rpc
+  - security
+  - x402
+- id: v1-batch-token-shield
+  name: Batch Multi-Token Rug & Honeypot Sweep (Up to 25 Tokens)
+  tags:
+  - security
+  - batch
+  - honeypot
+  - base
+  - x402
+- id: v1-repo-security-bundle
+  name: Full GitHub Repo Supply-Chain, Secrets & OSV CVE Audit
+  tags:
+  - security
+  - github
+  - cve
+  - supply-chain
+  - x402
+- id: v1-contract-trust-dossier
+  name: Smart-Contract Trust, Sourcify Verification & TVL Dossier
+  tags:
+  - security
+  - audit
+  - sourcify
+  - defi
+  - x402
+- id: v1-tx-sign-guard
+  name: Pre-Sign EVM Calldata, Permit2 & EIP-7702 Guard
+  tags:
+  - security
+  - tx-guard
+  - permit2
+  - eip7702
+  - x402
+- id: v1-wallet-approvals
+  name: EVM Wallet Token Approval & Spender Risk Audit
+  tags:
+  - security
+  - approvals
+  - wallet
+  - permit2
+  - x402
+health_check:
+  url: https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://axionaut.github.io/GoldRush/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Autonomous zero-API-key EVM token safety, repo CVE/secret audit, contract
+  trust dossier, and MCP Skill Shield agent utility paid via Base USDC x402 v2.
+version: 4.0.0

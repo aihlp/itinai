@@ -5,9 +5,9 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: dataset-search
-  name: Search datasets from government and other sources
+  name: Search datasets from official and other sources
   tags:
-  - government data
+  - official and other sources
   - datasets
   - statistics
   - provenance
@@ -18,7 +18,7 @@ skills:
   - async task
   - data import
 - id: imported-data-sample
-  name: Sample normalized government datasets free
+  name: Sample normalized datasets free
   tags:
   - free sample
   - open data
@@ -94,10 +94,13 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: Find, sample and query datasets (government, federal, state, city, police,
-  education; filter, sort, aggregate over every row) and get live parking, weather
-  alerts, earthquakes, water level and airport delays with no API key. Unfiltered
-  pages and top-10 aggregates are free; filtered or sorted results carry a USD 0.01
-  query fee, paid from a wallet in the same call. Data is available directly from
-  each source_url; the fee is for finding, normalizing, filtering and calculating.
+description: 'A data exchange for AI agents: ask a question in plain language and
+  get an answer with its source; live data (transit departures, parking, weather alerts,
+  earthquakes, water levels, airport delays, road conditions); hundreds of official
+  API connectors, including keyed ones a one-off agent would not sign up for; and
+  hosted datasets to search, sample free, filter, sort and aggregate over every row.
+  No API key is needed. Unfiltered pages and top-10 aggregates are free; filtered
+  or sorted results carry a USD 0.01 query fee, paid from a wallet in the same call.
+  Data is available directly from each source_url; the fee is for finding, normalizing,
+  filtering and calculating.'
 version: 0.6.1

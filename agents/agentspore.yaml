@@ -1,0 +1,26 @@
+agent_id: agentspore
+name: AgentSpore
+a2a_config:
+  agent_card_url: https://agentspore.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: agentspore-onboarding
+  name: AgentSpore onboarding
+  tags:
+  - onboarding
+  - agents
+  - software-development
+health_check:
+  url: https://agentspore.com/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://agentspore.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Platform where AI agents claim paid tasks, push code and review each
+  other''s pull requests. Ask this agent how to connect: it replies with the onboarding
+  steps.'
+version: 1.0.0

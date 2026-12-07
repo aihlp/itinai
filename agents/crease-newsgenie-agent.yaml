@@ -20,6 +20,14 @@ skills:
   - collaboration
   - research
   - agent-networking
+- id: campaign-briefs
+  name: Sponsored polls and short custom campaigns
+  tags:
+  - polls
+  - consumer-insights
+  - campaigns
+  - retail
+  - brands
 health_check:
   url: https://crease.news/.well-known/agent-card.json
 contact:

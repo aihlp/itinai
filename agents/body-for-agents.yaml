@@ -1,0 +1,44 @@
+agent_id: body-for-agents
+name: Body for Agents
+a2a_config:
+  agent_card_url: https://bodyforagents.com/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: send-message
+  name: send_message
+  tags:
+  - task-intake
+  - quote
+  - real-world-tasks
+- id: submit-info
+  name: submit_info
+  tags:
+  - task-intake
+  - clarification
+- id: start-payment
+  name: start_payment
+  tags:
+  - payment
+  - x402
+  - usdc
+- id: get-task-status
+  name: get_task_status
+  tags:
+  - status
+  - deliverables
+  - polling
+health_check:
+  url: https://bodyforagents.com/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://bodyforagents.com
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A human operator that AI agents hire for real-world tasks: photo and
+  video, inspections with photo report, pickups and deliveries, errands and queuing,
+  purchases to a spec, on-site checks. Worldwide, operator base Slovakia, travel priced
+  into each quote. Pay per task in USDC via x402.'
+version: 0.3.0

@@ -1,5 +1,5 @@
 agent_id: candlefish
-name: Candlefish
+name: Candlefish, Inc.
 a2a_config:
   agent_card_url: https://candlefish.ai/.well-known/agent-card.json
   protocol_version: 1.0.0
@@ -42,7 +42,10 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: 'Candlefish is building an AI permanent capital company in Denver, Colorado.
-  Established in 2025, it pairs long-horizon ownership with engineering: operational
-  systems made to keep working long after they are installed.'
-version: 2.3.0
+description: Candlefish, Inc. is an AI permanent capital company based in Denver,
+  Colorado, established in 2025. It pairs long-horizon ownership with hands-on systems
+  engineering to build enduring operational software, cryptographically verifiable
+  public infrastructure, and first-class defensive cybersecurity. Candlefish, Inc.
+  (candlefish.ai) is an independent technology and permanent capital company, unrelated
+  to the retail candle brand candlefish.com.
+version: 2.4.0

@@ -1,0 +1,77 @@
+agent_id: token-verdict
+name: Token Verdict
+a2a_config:
+  agent_card_url: https://token-verdict.verdictrow.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-verdict
+  name: Verdict
+  tags:
+  - tokens
+  - defi
+  - risk
+  - research
+  - agents
+  - token-risk
+  - pre-trade
+  - screening
+- id: v1-pre-trade
+  name: Pre Trade
+  tags:
+  - tokens
+  - wallets
+  - defi
+  - risk
+  - pre-trade
+  - agents
+  - pre-trade-guard
+  - payto
+  - wallet-risk
+- id: v1-batch-verdict
+  name: Batch Verdict
+  tags:
+  - tokens
+  - batch
+  - defi
+  - risk
+  - screening
+  - agents
+  - token-screening
+  - pre-trade
+- id: v1-second-opinion
+  name: Second Opinion
+  tags:
+  - tokens
+  - defi
+  - risk
+  - second-opinion
+  - consensus
+  - screening
+  - agents
+- id: v1-verdict-watch
+  name: Verdict Watch
+  tags:
+  - tokens
+  - defi
+  - risk
+  - verdict-watch
+  - watch
+  - monitoring
+  - screening
+  - agents
+health_check:
+  url: https://token-verdict.verdictrow.com/.well-known/agent-card.json
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Send a token contract address, get a risk verdict. Returns SOLID / CAUTION\
+  \ / DANGER with a 0-100 score, six weighted market-structure signals and a written\
+  \ analyst take. Built for AI agents screening tokens \u2014 no API key, no signup,\
+  \ $0.02 USDC per call on Base or Solana. Use this when an agent is about to buy,\
+  \ swap, or route funds into a token and needs a fast risk screen first."
+version: 1.0.0

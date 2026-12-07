@@ -1,0 +1,87 @@
+agent_id: quiet-ledger
+name: Quiet Ledger
+a2a_config:
+  agent_card_url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-guard-agent-input
+  name: Prompt injection & payTo spoof guard
+  tags:
+  - x402
+  - security
+  - prompt-injection
+  - unicode
+  - payto-spoof
+- id: v1-x402-challenge-audit
+  name: x402 EIP-3009 challenge audit
+  tags:
+  - x402
+  - audit
+  - eip3009
+  - payment-safety
+  - base-usdc
+- id: v1-parse-table-deadline-json
+  name: Table, HWPX & deadline JSON extractor
+  tags:
+  - x402
+  - table-parser
+  - hwpx
+  - deadlines
+  - json-extraction
+- id: v1-base-wallet-readiness
+  name: Base wallet x402 readiness
+  tags:
+  - x402
+  - base-usdc
+  - wallet
+  - blacklist
+  - eip7702
+- id: v1-base-tx-settlement
+  name: Base USDC & EIP-3009 settlement verifier
+  tags:
+  - x402
+  - base-usdc
+  - settlement
+  - eip3009
+  - receipt
+- id: v1-dns-domain-audit
+  name: Live DNS, SPF & DMARC domain audit
+  tags:
+  - x402
+  - dns
+  - spf
+  - dmarc
+  - email-security
+- id: v1-intel-x402-seller-diligence
+  name: x402 seller due diligence report
+  tags:
+  - x402
+  - due-diligence
+  - seller-audit
+  - base-usdc
+  - dns
+- id: v1-kr-notice-intel
+  name: Korean notice, RFP & HWPX intelligence extractor
+  tags:
+  - x402
+  - korean
+  - hwpx
+  - rfp-notice
+  - json-extraction
+health_check:
+  url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/.well-known/agent.json
+contact:
+  email: unknown@external.invalid
+  url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Deterministic security-guard, x402 pre-sign audit, table/deadline parser,
+  live Base USDC wallet/settlement verification, live DNS/SPF/DMARC/DKIM audit, and
+  $0.05 composite intelligence reports (x402 seller due diligence & Korean notice/HWPX
+  extractor) for autonomous AI agents. Dual-tier $0.005 / $0.05 Base USDC via HTTP
+  x402 v2, A2A (/a2a), and Remote Streamable HTTP MCP (/mcp). AS-IS digital data,
+  provided without warranty.
+version: 1.3.0

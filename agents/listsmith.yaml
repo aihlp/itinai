@@ -1,0 +1,47 @@
+agent_id: listsmith
+name: ListSmith
+a2a_config:
+  agent_card_url: https://list-smith.verdictrow.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-grade
+  name: Grade
+  tags:
+  - x402
+  - bazaar
+  - grading
+  - validation
+  - discovery
+  - agents
+  - manifest
+  - preflight
+  - listing-grade
+- id: v1-fix
+  name: Fix
+  tags:
+  - x402
+  - bazaar
+  - repair
+  - schema
+  - discovery
+  - agents
+  - manifest
+  - listing-repair
+  - schema-fix
+health_check:
+  url: https://list-smith.verdictrow.com/.well-known/agent-card.json
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Listing grades and repairs for x402 services. /v1/grade ($0.03) itemizes\
+  \ what is broken in a route's Bazaar discovery metadata \u2014 hollow schemas, failed\
+  \ SDK validation, over-500-char descriptions, wrong asset addresses. /v1/fix ($0.10)\
+  \ returns a repaired, validator-passed discovery package inferred from one real\
+  \ sample output. Use this when you operate an x402 route and need it discoverable,\
+  \ valid, and honestly described."
+version: 1.0.0

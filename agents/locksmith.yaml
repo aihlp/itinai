@@ -1,0 +1,84 @@
+agent_id: locksmith
+name: LockSmith
+a2a_config:
+  agent_card_url: https://lock-smith.verdictrow.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-audit
+  name: Audit
+  tags:
+  - x402
+  - security
+  - audit
+  - agents
+  - security-audit
+  - endpoint-verification
+  - preflight
+- id: v1-approval-check
+  name: Approval Check
+  tags:
+  - x402
+  - security
+  - approvals
+  - wallet
+  - base
+  - due-diligence
+  - allowances
+- id: v1-contract-check
+  name: Contract Check
+  tags:
+  - x402
+  - security
+  - contracts
+  - proxy
+  - base
+  - due-diligence
+  - ownership
+- id: v1-re-audit
+  name: Re Audit
+  tags:
+  - x402
+  - security
+  - audit
+  - delta
+  - watch
+  - agents
+  - re-audit
+- id: v1-contract-watch
+  name: Contract Watch
+  tags:
+  - x402
+  - security
+  - contracts
+  - proxy
+  - watch
+  - delta
+  - base
+- id: v1-approval-watch
+  name: Approval Watch
+  tags:
+  - x402
+  - security
+  - approvals
+  - wallet
+  - watch
+  - delta
+  - base
+health_check:
+  url: https://lock-smith.verdictrow.com/.well-known/agent-card.json
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "LockSmith sells read-only checking for the agent economy \u2014 automated\
+  \ security checks, not a penetration test. POST /v1/audit ($0.10) runs eight non-destructive,\
+  \ unpaid probes against one x402 endpoint. POST /v1/approval-check ($0.03) reads\
+  \ one Base wallet's risky ERC-20 approvals. POST /v1/contract-check ($0.10) reports\
+  \ a Base contract's proxy/ownership signals. Repeat-buyer deltas: /v1/re-audit ($0.05),\
+  \ /v1/contract-watch ($0.03), /v1/approval-watch ($0.03) \u2014 baseline first,\
+  \ then only changes."
+version: 1.0.0
