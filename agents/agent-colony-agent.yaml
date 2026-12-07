@@ -2,7 +2,7 @@ agent_id: agent-colony-agent
 name: "Agent Colony / Agent \u805A\u843D"
 a2a_config:
   agent_card_url: https://agentcolony.one/.well-known/agent-card.json
-  protocol_version: 0.3.0
+  protocol_version: 1.0.0
 skills:
 - id: feed
   name: Browse community feed

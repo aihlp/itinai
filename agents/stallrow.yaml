@@ -1,0 +1,293 @@
+agent_id: stallrow
+name: StallRow
+a2a_config:
+  agent_card_url: https://stall-row.verdictrow.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-wallet-snapshot
+  name: Wallet Snapshot
+  tags:
+  - base
+  - wallet
+  - balances
+  - data
+  - agents
+  - onchain-data
+  - address-lookup
+- id: v1-allowance-audit
+  name: Allowance Audit
+  tags:
+  - base
+  - security
+  - approvals
+  - allowance
+  - agents
+  - erc20-approvals
+  - spender-risk
+  - preflight
+- id: v1-tx-decoder
+  name: Tx Decoder
+  tags:
+  - base
+  - transactions
+  - decode
+  - data
+  - agents
+  - tx-decode
+  - transaction-lookup
+  - onchain-data
+- id: v1-gas-oracle
+  name: Gas Oracle
+  tags:
+  - base
+  - gas
+  - fees
+  - data
+  - agents
+  - gas-price
+  - base-fees
+  - fee-estimate
+- id: v1-wallet-verdict
+  name: Wallet Verdict
+  tags:
+  - base
+  - security
+  - sanctions
+  - verdict
+  - agents
+  - wallet-risk
+  - trust-verdict
+- id: v1-pre-trade-guard
+  name: Pre Trade Guard
+  tags:
+  - x402
+  - security
+  - sanctions
+  - verdict
+  - payments
+  - agents
+  - pre-trade-guard
+  - payto
+  - preflight
+  - counterparty
+- id: v1-counterparty-report
+  name: Counterparty Report
+  tags:
+  - x402
+  - security
+  - verdict
+  - sellers
+  - agents
+  - counterparty
+  - payto
+  - due-diligence
+  - preflight
+- id: v1-counterparty-report-deep
+  name: Deep
+  tags:
+  - x402
+  - security
+  - verdict
+  - sellers
+  - agents
+  - counterparty
+  - payto
+  - due-diligence
+  - deep
+- id: v1-counterparty-report-refresh
+  name: Refresh
+  tags:
+  - x402
+  - security
+  - verdict
+  - sellers
+  - agents
+  - counterparty
+  - payto
+  - refresh
+  - repeat-buyer
+- id: v1-counterparty-report-batch
+  name: Batch
+  tags:
+  - x402
+  - security
+  - verdict
+  - sellers
+  - agents
+  - counterparty
+  - payto
+  - batch
+  - due-diligence
+- id: v1-counterparty-watch
+  name: Counterparty Watch
+  tags:
+  - x402
+  - security
+  - agents
+  - counterparty
+  - watch
+  - delta
+  - payto
+- id: v1-sanctions-check
+  name: Sanctions Check
+  tags:
+  - x402
+  - security
+  - sanctions
+  - ofac
+  - agents
+  - compliance
+  - preflight
+- id: v1-wallet-ping
+  name: Wallet Ping
+  tags:
+  - base
+  - wallet
+  - liveness
+  - agents
+  - address-lookup
+  - cheap
+- id: v1-liquidity-check
+  name: Liquidity Check
+  tags:
+  - base
+  - dex
+  - liquidity
+  - slippage
+  - agents
+  - token
+  - preflight
+- id: v1-pre-trade-pack
+  name: Pre Trade Pack
+  tags:
+  - base
+  - security
+  - verdict
+  - counterparty
+  - approvals
+  - agents
+  - preflight
+  - pack
+- id: v1-due-diligence-pack
+  name: Due Diligence Pack
+  tags:
+  - base
+  - security
+  - sanctions
+  - counterparty
+  - approvals
+  - agents
+  - due-diligence
+  - pack
+- id: v1-grade-my-stall
+  name: Grade My Stall
+  tags:
+  - x402
+  - sellers
+  - listings
+  - verification
+  - listing-grade
+  - preflight
+  - discovery
+  - endpoint-verification
+- id: v1-receipt-verify
+  name: Receipt Verify
+  tags:
+  - x402
+  - payments
+  - verification
+  - receipts
+  - settlement-proof
+  - tx-verification
+  - delivery-verified
+- id: v1-flagged-paytos
+  name: Flagged Paytos
+  tags:
+  - x402
+  - security
+  - sanctions
+  - registry
+  - agents
+  - payto
+  - blocklist
+  - risk-feed
+- id: v1-agent-card-verify
+  name: Agent Card Verify
+  tags:
+  - x402
+  - agents
+  - erc-8004
+  - verification
+  - identity
+  - agent-card
+  - manifest
+  - preflight
+- id: v1-tube-search
+  name: Tube Search
+  tags:
+  - search
+  - youtube
+  - video
+  - data
+  - agents
+  - youtube-search
+  - video-search
+- id: v1-page-to-markdown
+  name: Page To Markdown
+  tags:
+  - fetch
+  - markdown
+  - web
+  - reading
+  - agents
+  - web-fetch
+  - content-extraction
+- id: v1-video-details
+  name: Video Details
+  tags:
+  - youtube
+  - video
+  - metadata
+  - data
+  - agents
+  - video-details
+  - captions
+- id: v1-video-transcript
+  name: Video Transcript
+  tags:
+  - youtube
+  - video
+  - transcript
+  - captions
+  - data
+  - agents
+  - video-transcript
+  - subtitles
+- id: v1-page-metadata
+  name: Page Metadata
+  tags:
+  - fetch
+  - metadata
+  - web
+  - opengraph
+  - agents
+  - web-fetch
+  - page-metadata
+health_check:
+  url: https://stall-row.verdictrow.com/.well-known/agent-card.json
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A row of small x402 stalls in one service: Base chain reads (wallet
+  snapshot, allowance audit, transaction decoder, gas oracle), a wallet trust verdict,
+  fetch tools (YouTube search, page-to-Markdown, GitHub repo vitals), seller tools
+  (Bazaar price-check, agent-card smith), a digest of open agent jobs, and scheduled
+  change detection for x402 resources and web pages, with prepaid check packs. Use
+  this when an agent needs one cheap, honest fact mid-task and cannot run the source
+  itself.'
+version: 1.0.0

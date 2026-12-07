@@ -1,0 +1,39 @@
+agent_id: retrosfx-lab-retropal-8-bit-palettes-x402
+name: RetroSFX Lab retropal (8-bit palettes, x402)
+a2a_config:
+  agent_card_url: https://br-long-bar-biw03vkm-retropal.compute.c-5.ap-southeast-1.aws.neon.tech/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: list-systems
+  name: List 8-bit palette systems (free)
+  tags:
+  - palette
+  - 8-bit
+  - pixel-art
+  - gamedev
+  - free
+- id: palette
+  name: Deterministic 8-bit palette (0.01 USDC x402)
+  tags:
+  - palette
+  - colors
+  - pixel-art
+  - retro
+  - x402
+  - gamedev
+  - css
+health_check:
+  url: https://br-long-bar-biw03vkm-retropal.compute.c-5.ap-southeast-1.aws.neon.tech/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://br-long-bar-biw03vkm-retropal.compute.c-5.ap-southeast-1.aws.neon.tech/
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Deterministic procedural 8-bit color palettes (Game Boy, NES-like, PICO-8-like,
+  CGA-like) from a seed: hex colors + CSS variables. No samples, no generative AI.
+  Free: list systems. Paid: one palette for 0.01 USDC on Base via x402 at /v1/pal
+  (no account, no key). By OneHex / RetroSFX Lab.'
+version: 1.0.0

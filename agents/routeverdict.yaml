@@ -1,0 +1,36 @@
+agent_id: routeverdict
+name: RouteVerdict
+a2a_config:
+  agent_card_url: https://route-verdict.verdictrow.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: v1-check
+  name: Check
+  tags:
+  - x402
+  - trust
+  - liveness
+  - monitoring
+  - verification
+  - agents
+  - delivery-verified
+  - preflight
+  - drift
+  - payto
+  - endpoint-verification
+health_check:
+  url: https://route-verdict.verdictrow.com/.well-known/agent-card.json
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Trust checks for x402 endpoints: send any paid resource URL, get a TRUSTED
+  / CAUTION / AVOID verdict with a 0-100 score, an itemized deduction list, catalog
+  presence in the CDP Bazaar and PayAI indexes, and a diff against the last check.
+  No API key, no signup, $0.03 USDC per check. Use this when an agent, monitor, or
+  inspector needs to verify an x402 route before paying it or relying on it.'
+version: 1.0.0
