@@ -143,7 +143,6 @@ skills:
 health_check:
   url: https://mareliberum.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://github.com/daoudandiaye98-alt/mare-liberum
 source:
   name: A2A Registry

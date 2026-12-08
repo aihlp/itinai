@@ -29,8 +29,6 @@ skills:
   - products
 health_check:
   url: https://api.a2a-market.com/.well-known/agent-card.json
-contact:
-  email: unknown@external.invalid
 source:
   name: A2A Registry
   type: external-registry

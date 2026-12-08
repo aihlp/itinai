@@ -42,7 +42,6 @@ skills:
 health_check:
   url: https://www.aitrainingpay.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.aitrainingpay.com/about
 source:
   name: A2A Registry

@@ -90,7 +90,6 @@ skills:
 health_check:
   url: https://api.shipbastion.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://api.shipbastion.com
 source:
   name: A2A Registry

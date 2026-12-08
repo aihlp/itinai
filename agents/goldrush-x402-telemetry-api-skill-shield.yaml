@@ -198,7 +198,6 @@ skills:
 health_check:
   url: https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://axionaut.github.io/GoldRush/
 source:
   name: A2A Registry

@@ -16,7 +16,6 @@ skills:
 health_check:
   url: https://vouchspec.plyrium.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://vouchspec.plyrium.com
 source:
   name: A2A Registry

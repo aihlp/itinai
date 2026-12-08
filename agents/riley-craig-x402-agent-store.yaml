@@ -149,7 +149,6 @@ skills:
 health_check:
   url: https://x402-agent-store.rileycraig14.workers.dev/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://agentexchange.work
 source:
   name: A2A Registry

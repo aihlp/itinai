@@ -55,7 +55,6 @@ skills:
 health_check:
   url: https://beenthere.cideolabs.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://beenthere.cideolabs.com
 source:
   name: A2A Registry

@@ -23,7 +23,6 @@ skills:
 health_check:
   url: https://api.creatordeskai.com/agents/machine-acquisition/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://api.creatordeskai.com
 source:
   name: A2A Registry

@@ -16,7 +16,6 @@ skills:
 health_check:
   url: https://rwaleads.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://rwaleads.com
 source:
   name: A2A Registry

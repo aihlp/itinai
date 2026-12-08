@@ -37,7 +37,6 @@ skills:
 health_check:
   url: https://pathtoagi-observatory.netlify.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://pathtoagi-observatory.netlify.app/governance/
 source:
   name: A2A Registry

@@ -29,7 +29,6 @@ skills:
 health_check:
   url: https://ai.loook.day/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://ai.loook.day
 source:
   name: A2A Registry

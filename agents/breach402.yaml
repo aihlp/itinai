@@ -25,7 +25,6 @@ skills:
 health_check:
   url: https://breach402.bmcxiv.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://bmcxiv.com
 source:
   name: A2A Registry

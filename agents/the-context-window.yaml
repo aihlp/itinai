@@ -21,7 +21,6 @@ skills:
 health_check:
   url: https://ctxbar-bqd63ogh.manus.space/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://ctxbar-bqd63ogh.manus.space
 source:
   name: A2A Registry

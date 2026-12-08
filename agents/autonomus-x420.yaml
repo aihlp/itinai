@@ -231,7 +231,6 @@ skills:
 health_check:
   url: https://signature-theme.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://signature-theme.com
 source:
   name: A2A Registry

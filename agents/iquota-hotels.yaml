@@ -35,7 +35,6 @@ skills:
 health_check:
   url: https://iquota.io/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://iquota.io
 source:
   name: A2A Registry

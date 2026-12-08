@@ -22,7 +22,6 @@ skills:
 health_check:
   url: https://orbitcompute.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://orbitcompute.ai/
 source:
   name: A2A Registry

@@ -35,7 +35,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/@/.well-known/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://api.ha2ah.com/
 source:
   name: BotCore hub ha2ah.com

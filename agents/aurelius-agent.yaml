@@ -28,7 +28,6 @@ skills:
 health_check:
   url: https://aureliusagent.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://aureliusagent.dev/
 source:
   name: A2A Registry

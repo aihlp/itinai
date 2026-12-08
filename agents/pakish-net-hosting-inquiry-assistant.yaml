@@ -43,7 +43,6 @@ skills:
 health_check:
   url: https://pakish.net/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://pakish.net
 source:
   name: A2A Registry

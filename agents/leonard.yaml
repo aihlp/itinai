@@ -22,7 +22,6 @@ skills:
 health_check:
   url: https://agent.leonardchau.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://leonardchau.com/
 source:
   name: A2A Registry

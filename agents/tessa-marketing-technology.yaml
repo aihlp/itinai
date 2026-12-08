@@ -118,7 +118,6 @@ skills:
 health_check:
   url: https://aiagent.tessa.tech/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://tessa.tech
 source:
   name: A2A Registry

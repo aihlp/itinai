@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://canaryseal.xyz/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://canaryseal.xyz/
 source:
   name: A2A Registry

@@ -81,7 +81,6 @@ skills:
 health_check:
   url: https://a2a.bidmachine.io/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://bidmachine.io
 source:
   name: A2A Registry

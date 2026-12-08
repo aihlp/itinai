@@ -35,7 +35,6 @@ skills:
 health_check:
   url: https://packrift-agent-discovery-hub.vercel.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://packrift.com
 source:
   name: A2A Registry

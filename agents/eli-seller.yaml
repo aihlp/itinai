@@ -54,7 +54,6 @@ skills:
 health_check:
   url: https://www.hireeli.io/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.hireeli.io
 source:
   name: A2A Registry

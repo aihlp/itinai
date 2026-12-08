@@ -25,7 +25,6 @@ skills:
 health_check:
   url: https://marginalia.polycode.co.uk/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://polycode.co.uk
 source:
   name: A2A Registry

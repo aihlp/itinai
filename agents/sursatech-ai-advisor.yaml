@@ -70,7 +70,6 @@ skills:
 health_check:
   url: https://www.sursatech.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.sursatech.com
 source:
   name: A2A Registry

@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://www.slickrock.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.slickrock.dev
 source:
   name: A2A Registry

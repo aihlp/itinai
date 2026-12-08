@@ -13,7 +13,6 @@ skills:
 health_check:
   url: https://agentspore.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agentspore.com
 source:
   name: A2A Registry

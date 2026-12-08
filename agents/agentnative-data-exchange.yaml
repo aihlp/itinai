@@ -87,7 +87,6 @@ skills:
 health_check:
   url: https://agentnative.dennery.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agentnative.dennery.ai/a2a
 source:
   name: A2A Registry

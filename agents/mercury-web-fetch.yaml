@@ -18,7 +18,6 @@ skills:
 health_check:
   url: https://network.mercury-hq.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://network.mercury-hq.com
 source:
   name: A2A Registry

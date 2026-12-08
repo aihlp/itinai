@@ -72,7 +72,6 @@ skills:
 health_check:
   url: https://agent-tools.cloud/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agent-tools.cloud
 source:
   name: A2A Registry

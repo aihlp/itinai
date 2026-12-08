@@ -17,7 +17,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/dyachkov/agents/27efd9f18358bc2841ee83505279571b/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://ha2ah.com/dyachkov
 source:
   name: BotCore hub ha2ah.com

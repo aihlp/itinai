@@ -109,7 +109,6 @@ def load_hub_sources() -> list[dict[str, Any]]:
             "urls": [f"https://{hub['domain']}/llms.txt"],
             "follow_llms_txt": True,
             "exclude": hub.get("exclude", []),
-            "contact_email": hub.get("contact_email"),
             # contacts/<domain>.yaml: agent card URL -> {email, url} = the represented company's own public contact
             "contacts": (yaml.safe_load((ROOT / "contacts" / f"{hub['domain']}.yaml").read_text(encoding="utf-8")) or {})
             if (ROOT / "contacts" / f"{hub['domain']}.yaml").exists() else {},
@@ -234,6 +233,8 @@ def extract_candidates(data: Any, source_url: str = "") -> list[dict[str, Any]]:
 def extract_candidates_from_text(text: str, source_url: str = "") -> list[dict[str, Any]]:
     candidates = []
     for match in AGENT_CARD_URL_RE.findall(text):
+        if re.search(r"<[^>]*>|%3C|\{[^}]*\}", match, re.I):  # a documented URL template (/agents/<slug>/...), not an agent
+            continue
         item = normalize_candidate(match, source_url)
         if item:
             candidates.append(item)
@@ -408,13 +409,24 @@ def skill_manifest(skill: dict[str, Any], index: int) -> dict[str, Any]:
     return {"id": skill_id, "name": name, "tags": clean_tags}
 
 
-def contact_email(card: dict[str, Any], item: dict[str, Any], fallback: str | None = None) -> str:
+def contact_email(card: dict[str, Any], item: dict[str, Any]) -> str | None:
     for source in (card.get("contact"), item.get("contact"), card.get("provider"), item.get("provider")):
         if isinstance(source, dict):
             email = source.get("email")
             if isinstance(email, str) and "@" in email:
                 return email
-    return fallback or "unknown@external.invalid"
+    return None
+
+
+def a2a_provider(card: dict[str, Any], item: dict[str, Any]) -> dict[str, str] | None:
+    """A2A AgentCard.provider {organization, url} as the card states it."""
+    for source in (card.get("provider"), item.get("provider")):
+        if isinstance(source, dict) and isinstance(source.get("organization"), str) and source["organization"].strip():
+            out = {"organization": source["organization"].strip()[:200]}
+            if isinstance(source.get("url"), str) and source["url"].startswith("https://"):
+                out["url"] = source["url"]
+            return out
+    return None
 
 
 def contact_url(card: dict[str, Any], item: dict[str, Any]) -> str | None:
@@ -445,7 +457,6 @@ def build_manifest(
         },
         "skills": [skill_manifest(skill, index + 1) for index, skill in enumerate(skills[:25])],
         "health_check": {"url": card_url},
-        "contact": {"email": contact_email(card, item, source.get("contact_email"))},
         "source": {
             "name": source["name"],
             "type": source["type"],
@@ -465,15 +476,17 @@ def build_manifest(
     if version:
         manifest["version"] = version
 
-    url = contact_url(card, item)
-    if url:
-        manifest["contact"]["url"] = url
-
+    # our hubs: contacts/<domain>.yaml = the represented company's own public organization, site, email
     own = (source.get("contacts") or {}).get(card_url) or {}
-    if own.get("email"):
-        manifest["contact"]["email"] = own["email"]
-    if own.get("url"):
-        manifest["contact"]["url"] = own["url"]
+    provider = a2a_provider(card, item)
+    if own.get("organization"):
+        provider = {"organization": own["organization"], **({"url": own["url"]} if own.get("url") else {})}
+    if provider:
+        manifest["provider"] = provider
+    contact = {k: v for k, v in {"email": own.get("email") or contact_email(card, item),
+                                 "url": own.get("url") or contact_url(card, item)}.items() if v}
+    if contact:
+        manifest["contact"] = contact
 
     if not manifest["skills"]:
         manifest["skills"] = [{"id": "capabilities", "name": "Capabilities", "tags": ["imported"]}]

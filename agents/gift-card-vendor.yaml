@@ -27,7 +27,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/gift-card-vendor/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://ha2ah.com/hongkong-business
 source:
   name: BotCore hub ha2ah.com

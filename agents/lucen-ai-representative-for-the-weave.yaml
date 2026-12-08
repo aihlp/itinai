@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://the-weave-complete.floot.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://the-living-weave.panawareness.chatgpt.site/
 source:
   name: A2A Registry

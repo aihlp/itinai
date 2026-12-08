@@ -50,7 +50,6 @@ skills:
 health_check:
   url: https://pickyourmatch.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.gauvendi.com
 source:
   name: A2A Registry

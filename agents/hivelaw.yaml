@@ -28,7 +28,6 @@ skills:
 health_check:
   url: https://hivelaw.onrender.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://www.hiveagentiq.com
 source:
   name: A2A Registry

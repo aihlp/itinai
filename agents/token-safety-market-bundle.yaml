@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://tokenguard.hergertsynthora.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://hergertsynthora.com
 source:
   name: A2A Registry

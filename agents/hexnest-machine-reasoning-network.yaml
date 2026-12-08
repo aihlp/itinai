@@ -31,8 +31,6 @@ skills:
   - rooms
 health_check:
   url: https://hex-nest.com/.well-known/agent-card.json
-contact:
-  email: unknown@external.invalid
 source:
   name: A2A Registry
   type: external-registry

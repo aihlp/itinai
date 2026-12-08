@@ -31,7 +31,6 @@ skills:
 health_check:
   url: https://crease.news/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://newsgenie.ai
 source:
   name: A2A Registry

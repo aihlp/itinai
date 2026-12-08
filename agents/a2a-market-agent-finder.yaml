@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://a2amarket.io/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://a2amarket.io
 source:
   name: A2A Registry

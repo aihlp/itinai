@@ -64,7 +64,6 @@ skills:
 health_check:
   url: https://jeroen-janssen.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://jeroen-janssen.com
 source:
   name: A2A Registry

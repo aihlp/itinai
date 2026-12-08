@@ -36,7 +36,6 @@ skills:
 health_check:
   url: https://api.worklittle.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://worklittle.com
 source:
   name: A2A Registry

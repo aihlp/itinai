@@ -157,7 +157,6 @@ skills:
 health_check:
   url: https://aicomglobal.onrender.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://aicomglobal.com
 source:
   name: A2A Registry

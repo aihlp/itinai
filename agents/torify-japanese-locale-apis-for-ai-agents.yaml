@@ -121,7 +121,6 @@ skills:
 health_check:
   url: https://torify.dev/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://torify.dev
 source:
   name: A2A Registry

@@ -71,7 +71,6 @@ skills:
 health_check:
   url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev
 source:
   name: A2A Registry

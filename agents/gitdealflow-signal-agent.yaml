@@ -61,7 +61,6 @@ skills:
 health_check:
   url: https://signals.gitdealflow.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://gitdealflow.com
 source:
   name: A2A Registry

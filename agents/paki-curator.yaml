@@ -84,7 +84,6 @@ skills:
 health_check:
   url: https://cesaryague.es/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://cesaryague.es
 source:
   name: A2A Registry

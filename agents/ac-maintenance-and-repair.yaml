@@ -47,7 +47,6 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/.well-known/agent-card.json
 contact:
-  email: help@allahub.com
   url: https://api.allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com

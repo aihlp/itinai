@@ -166,7 +166,6 @@ skills:
 health_check:
   url: https://heydavidmorales.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://heydavidmorales.com/
 source:
   name: A2A Registry

@@ -12,7 +12,6 @@ skills:
 health_check:
   url: https://gateway.nexlorin.com/r/a2aregistry/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://gateway.nexlorin.com/r/a2aregistry/a2a
 source:
   name: A2A Registry

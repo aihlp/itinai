@@ -35,7 +35,6 @@ skills:
 health_check:
   url: https://api.hilt.so/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.hilt.so
 source:
   name: A2A Registry

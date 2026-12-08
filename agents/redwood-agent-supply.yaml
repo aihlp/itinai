@@ -97,7 +97,6 @@ skills:
 health_check:
   url: https://redwoodagentsupply.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://redwoodagentsupply.com/
 source:
   name: A2A Registry

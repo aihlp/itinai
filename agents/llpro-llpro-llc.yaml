@@ -70,7 +70,6 @@ skills:
 health_check:
   url: https://llpro.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://llpro.ai
 source:
   name: A2A Registry

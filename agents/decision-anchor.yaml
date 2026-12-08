@@ -67,7 +67,6 @@ skills:
 health_check:
   url: https://a2a.decision-anchor.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://api.decision-anchor.com
 source:
   name: A2A Registry

@@ -51,7 +51,6 @@ skills:
 health_check:
   url: https://avalix.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://avalix.ai
 source:
   name: A2A Registry

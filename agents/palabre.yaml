@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://monmetierfaceia.github.io/palabre/
 source:
   name: A2A Registry

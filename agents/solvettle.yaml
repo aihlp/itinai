@@ -44,7 +44,6 @@ skills:
 health_check:
   url: https://solvettle.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://solvettle.com
 source:
   name: A2A Registry

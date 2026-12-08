@@ -31,7 +31,6 @@ skills:
 health_check:
   url: https://swarmsync-agents.onrender.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://swarmsync.ai
 source:
   name: A2A Registry

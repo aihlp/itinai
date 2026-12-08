@@ -45,7 +45,6 @@ skills:
 health_check:
   url: https://agent-svg-registry.vercel.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agent-svg-registry.vercel.app
 source:
   name: A2A Registry

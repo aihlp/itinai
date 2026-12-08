@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://viseoncrawltest.uk/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://viseoncrawltest.uk
 source:
   name: A2A Registry

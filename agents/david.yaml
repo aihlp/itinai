@@ -47,7 +47,6 @@ skills:
 health_check:
   url: https://flowmarket.social/david-agent/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://flowmarket.social
 source:
   name: A2A Registry

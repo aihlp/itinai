@@ -24,7 +24,6 @@ skills:
 health_check:
   url: https://www.typematchup.org/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.typematchup.org
 source:
   name: A2A Registry

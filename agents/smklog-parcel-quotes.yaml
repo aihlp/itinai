@@ -21,7 +21,6 @@ skills:
 health_check:
   url: https://www.smklog.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://smklog.com
 source:
   name: A2A Registry

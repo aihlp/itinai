@@ -41,7 +41,6 @@ skills:
 health_check:
   url: https://thehiveryiq.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://thehiveryiq.com
 source:
   name: A2A Registry

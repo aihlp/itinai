@@ -69,7 +69,6 @@ skills:
 health_check:
   url: https://agentosaurus.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agentosaurus.com
 source:
   name: A2A Registry

@@ -24,7 +24,6 @@ skills:
 health_check:
   url: https://agent402.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agent402.dev/a2a/site-audit
 source:
   name: A2A Registry

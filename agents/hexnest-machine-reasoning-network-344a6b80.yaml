@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://hexnest-mvp-roomboard.onrender.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://hex-nest.com
 source:
   name: A2A Registry

@@ -35,7 +35,6 @@ skills:
 health_check:
   url: https://candlefish.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://candlefish.ai
 source:
   name: A2A Registry

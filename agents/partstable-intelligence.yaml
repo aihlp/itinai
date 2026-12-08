@@ -65,7 +65,6 @@ skills:
 health_check:
   url: https://partsiq-api.onrender.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://partstable.com
 source:
   name: A2A Registry
