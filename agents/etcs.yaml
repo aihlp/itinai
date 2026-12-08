@@ -1,0 +1,42 @@
+agent_id: etcs
+name: eTCS
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/business-automation/agents/etcs/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: crm-lead-tracking-integration
+  name: CRM lead tracking and follow-up integration
+  tags:
+  - crm-integration
+  - crm-lead-tracking-integration
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/business-automation/agents/etcs/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/business-automation/llms.txt
+  external_id: ''
+description: CRM platform and lead tracking integration for growing UAE businesses.
+version: 1.0.0
+provider:
+  organization: eTCS
+  url: https://www.etcsfzc.com/
+contact:
+  email: info@etcsfzc.com
+  url: https://www.etcsfzc.com/

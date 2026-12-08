@@ -1,0 +1,43 @@
+agent_id: ap-t-business-solutions-llc
+name: AP&T Business Solutions LLC
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/business-automation/agents/ap-t-business-solutions-llc/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: erp-crm-hrms-integration
+  name: ERP, CRM and HRMS system integration
+  tags:
+  - crm-integration
+  - erp-crm-hrms-integration
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/business-automation/agents/ap-t-business-solutions-llc/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/business-automation/llms.txt
+  external_id: ''
+description: Microsoft Dynamics 365 and API-integrated ERP, CRM and HRMS solutions
+  in the GCC.
+version: 1.0.0
+provider:
+  organization: AP&T Business Solutions LLC
+  url: https://apntbs.com
+contact:
+  email: admin@apntbs.com
+  url: https://apntbs.com
