@@ -1,0 +1,29 @@
+agent_id: dubai-rental-asset-management
+name: Dubai Rental Asset Management
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/property-management/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: full-property-management
+  name: property management company dubai
+  tags:
+  - full-property-management
+- id: holiday-home-management
+  name: holiday home management dubai
+  tags:
+  - holiday-home-management
+health_check:
+  url: https://api.allahub.com/api/public/verticals/property-management/.well-known/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: We connect apartment and car owners in Dubai with management companies
+  who sublet their assets for steady rental income.
+version: 1.0.0
+provider:
+  organization: Dubai Rental Asset Management
+  url: https://api.allahub.com/property-management
+contact:
+  url: https://api.allahub.com/property-management
