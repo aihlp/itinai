@@ -28,7 +28,7 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/masterminds-electromechanical-works/agent-card.json
 contact:
-  email: unknown@external.invalid
+  email: help@allahub.com
   url: https://allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com
