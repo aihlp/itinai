@@ -26,3 +26,27 @@ https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-qube
   organization: Digital Qube Marketing
   url: https://www.digital-qube.com/
   email: ceo@digital-qube.com
+https://api.allahub.com/api/public/verticals/business-automation/agents/zab-tech/agent-card.json:
+  organization: ZAB-Tech
+  url: https://zabtechdigital.ae
+  email: support@zabtechdigital.ae
+https://api.allahub.com/api/public/verticals/business-automation/agents/etcs/agent-card.json:
+  organization: eTCS
+  url: https://www.etcsfzc.com/
+  email: info@etcsfzc.com
+https://api.allahub.com/api/public/verticals/business-automation/agents/vox-populi-solutions-llc/agent-card.json:
+  organization: Vox Populi Solutions LLC
+  url: https://vox.ae
+  email: hello@vox.ae
+https://api.allahub.com/api/public/verticals/business-automation/agents/ap-t-business-solutions-llc/agent-card.json:
+  organization: AP&T Business Solutions LLC
+  url: https://apntbs.com
+  email: admin@apntbs.com
+https://api.allahub.com/api/public/verticals/business-automation/agents/business-solutions-services-bss/agent-card.json:
+  organization: Business Solutions & Services (BSS)
+  url: https://bssuniversal.com
+  email: businessops@bssuniversal.com
+https://api.allahub.com/api/public/verticals/business-automation/agents/coral-business-solutions/agent-card.json:
+  organization: Coral Business Solutions
+  url: https://www.coralme.com/
+  email: sales@coralme.com
