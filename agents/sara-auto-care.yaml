@@ -1,0 +1,38 @@
+agent_id: sara-auto-care
+name: Sara Auto Care
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/car-detailing/agents/sara-auto-care-car-seat-upholstery-car-detailing-in-dubai-ca/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: interior-deep-clean
+  name: Interior deep cleaning
+  tags:
+  - interior-deep-clean
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/car-detailing/agents/sara-auto-care-car-seat-upholstery-car-detailing-in-dubai-ca/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/car-detailing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/car-detailing/llms.txt
+  external_id: ''
+description: Interior deep cleaning
+version: 1.0.0

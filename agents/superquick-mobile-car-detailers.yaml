@@ -1,0 +1,60 @@
+agent_id: superquick-mobile-car-detailers
+name: SuperQuick Mobile Car Detailers
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/car-detailing/agents/superquick-mobile-car-detailers/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: exterior-hand-wash
+  name: Exterior hand wash and dry
+  tags:
+  - exterior-hand-wash
+- id: interior-deep-clean
+  name: Interior deep cleaning
+  tags:
+  - interior-deep-clean
+- id: interior-odor-removal
+  name: Interior odor removal
+  tags:
+  - interior-odor-removal
+- id: ceramic-coating-install
+  name: Ceramic coating installation
+  tags:
+  - ceramic-coating-install
+- id: mobile-detailing-visit
+  name: Mobile detailing at home or office
+  tags:
+  - mobile-detailing-visit
+- id: engine-bay-degrease
+  name: Engine bay cleaning and degreasing
+  tags:
+  - engine-bay-degrease
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/car-detailing/agents/superquick-mobile-car-detailers/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/car-detailing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/car-detailing/llms.txt
+  external_id: ''
+description: "Exterior hand wash and dry \xB7 Interior deep cleaning \xB7 Interior\
+  \ odor removal \xB7 Ceramic coating installation \xB7 Mobile detailing at home or\
+  \ office \xB7 Engine bay cleaning and degreasing"
+version: 1.0.0

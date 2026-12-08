@@ -1,0 +1,60 @@
+agent_id: car-detailing
+name: Car detailing
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/car-detailing/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: exterior-hand-wash
+  name: Exterior hand wash and dry
+  tags:
+  - exterior-hand-wash
+- id: exterior-wash-polish
+  name: Exterior wash with polish
+  tags:
+  - exterior-wash-polish
+- id: interior-deep-clean
+  name: Interior deep cleaning
+  tags:
+  - interior-deep-clean
+- id: interior-odor-removal
+  name: Interior odor removal
+  tags:
+  - interior-odor-removal
+- id: ceramic-coating-install
+  name: Ceramic coating installation
+  tags:
+  - ceramic-coating-install
+- id: ceramic-coating-premium
+  name: Premium ceramic coating package
+  tags:
+  - ceramic-coating-premium
+- id: mobile-detailing-visit
+  name: Mobile detailing at home or office
+  tags:
+  - mobile-detailing-visit
+- id: mobile-wash-doorstep
+  name: Doorstep mobile car wash
+  tags:
+  - mobile-wash-doorstep
+- id: engine-bay-degrease
+  name: Engine bay cleaning and degreasing
+  tags:
+  - engine-bay-degrease
+- id: engine-bay-wash-service
+  name: Engine bay dry wash
+  tags:
+  - engine-bay-wash-service
+health_check:
+  url: https://api.allahub.com/api/public/verticals/car-detailing/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.allahub.com/car-detailing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: 'Car owner in Dubai: A thorough exterior wash and polish; Deep interior
+  cleaning and odor removal; Ceramic or nano paint protection coating; Mobile detailing
+  that comes to home or office; Engine bay cleaning and degreasing.'
+version: 1.0.0

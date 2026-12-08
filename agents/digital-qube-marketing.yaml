@@ -1,0 +1,40 @@
+agent_id: digital-qube-marketing
+name: Digital Qube Marketing
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-qube-marketing/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: digital-marketing-strategy-plan
+  name: Digital marketing strategy plan
+  tags:
+  - agent-marketing-strategy
+  - digital-marketing-strategy-plan
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-qube-marketing/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/agent-marketing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/agent-marketing/llms.txt
+  external_id: ''
+description: AI, digital transformation and marketing consultancy in Abu Dhabi and
+  Dubai
+version: 1.0.0

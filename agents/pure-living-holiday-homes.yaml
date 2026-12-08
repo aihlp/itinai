@@ -1,0 +1,44 @@
+agent_id: pure-living-holiday-homes
+name: Pure Living Holiday Homes
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/pure-living-holiday-homes/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: guest-turnover-cleaning-service
+  name: Guest turnover cleaning between stays
+  tags:
+  - cleaning-and-turnover
+  - guest-turnover-cleaning-service
+- id: ongoing-dtcm-det-compliance-management
+  name: Ongoing DTCM/DET compliance management
+  tags:
+  - permit-and-compliance
+  - ongoing-dtcm-det-compliance-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/pure-living-holiday-homes/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/short-term-rental-apartment-management
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/llms.txt
+  external_id: ''
+description: DTCM-licensed holiday home management across Dubai.
+version: 1.0.0

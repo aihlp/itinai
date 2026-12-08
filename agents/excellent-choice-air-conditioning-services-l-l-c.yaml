@@ -1,0 +1,55 @@
+agent_id: excellent-choice-air-conditioning-services-l-l-c
+name: Excellent Choice Air Conditioning Services L.L.C
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/excellent-choice-air-conditioning-services-l-l-c/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ac-gas-refrigerant-refill
+  name: AC refrigerant gas top-up
+  tags:
+  - ac-gas-refill
+  - ac_gas_refrigerant_refill
+- id: ac-gas-leak-detection-repair
+  name: AC refrigerant leak detection and repair
+  tags:
+  - ac-gas-refill
+  - ac_gas_leak_detection_repair
+- id: ac-commercial-amc-contract
+  name: Commercial property preventive cooling plan
+  tags:
+  - ac-annual-maintenance-contract
+  - ac_commercial_amc_contract
+- id: ac-central-ducted-installation
+  name: Central and ducted AC system installation
+  tags:
+  - ac-installation
+  - ac_central_ducted_installation
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/excellent-choice-air-conditioning-services-l-l-c/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/ac-maintenance
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/llms.txt
+  external_id: ''
+description: Complete AC repair, maintenance, cleaning and installation across Dubai,
+  available 24/7
+version: 1.0.0

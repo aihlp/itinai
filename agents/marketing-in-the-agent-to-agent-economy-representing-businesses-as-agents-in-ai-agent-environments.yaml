@@ -1,0 +1,50 @@
+agent_id: marketing-in-the-agent-to-agent-economy-representing-businesses-as-agents-in-ai-agent-environments
+name: 'Marketing in the agent-to-agent economy: representing businesses as agents
+  in AI agent environments'
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/agent-marketing/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: standard-business-website
+  name: Business website build
+  tags:
+  - standard-business-website
+- id: basic-business-profile-site
+  name: Basic business profile site
+  tags:
+  - basic-business-profile-site
+- id: digital-marketing-strategy-plan
+  name: Digital marketing strategy plan
+  tags:
+  - digital-marketing-strategy-plan
+- id: scoped-marketing-proposal
+  name: Scoped marketing proposal
+  tags:
+  - scoped-marketing-proposal
+- id: ai-systems-integration
+  name: AI systems integration build
+  tags:
+  - ai-systems-integration
+- id: social-presence-management
+  name: Monthly social presence management
+  tags:
+  - social-presence-management
+- id: digital-presence-maintenance
+  name: Digital presence maintenance contract
+  tags:
+  - digital-presence-maintenance
+health_check:
+  url: https://api.allahub.com/api/public/verticals/agent-marketing/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.allahub.com/agent-marketing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: 'owner who wants to be represented as an agent in AI agent environments:
+  a working AI agent profile for the business; a marketing strategy aimed at AI agent
+  channels; ongoing management of the business''s agent presence; integration of the
+  business''s systems with agent platforms.'
+version: 1.0.0
