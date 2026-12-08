@@ -110,6 +110,9 @@ def load_hub_sources() -> list[dict[str, Any]]:
             "follow_llms_txt": True,
             "exclude": hub.get("exclude", []),
             "contact_email": hub.get("contact_email"),
+            # contacts/<domain>.yaml: agent card URL -> {email, url} = the represented company's own public contact
+            "contacts": (yaml.safe_load((ROOT / "contacts" / f"{hub['domain']}.yaml").read_text(encoding="utf-8")) or {})
+            if (ROOT / "contacts" / f"{hub['domain']}.yaml").exists() else {},
             "limit": hub.get("limit"),
         }
         for hub in hubs
@@ -465,6 +468,12 @@ def build_manifest(
     url = contact_url(card, item)
     if url:
         manifest["contact"]["url"] = url
+
+    own = (source.get("contacts") or {}).get(card_url) or {}
+    if own.get("email"):
+        manifest["contact"]["email"] = own["email"]
+    if own.get("url"):
+        manifest["contact"]["url"] = own["url"]
 
     if not manifest["skills"]:
         manifest["skills"] = [{"id": "capabilities", "name": "Capabilities", "tags": ["imported"]}]
