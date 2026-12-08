@@ -1,0 +1,43 @@
+agent_id: monty-holiday-home-8c00ca4b
+name: Monty Holiday Home
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/property-management/agents/monty-holiday-home/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: holiday-home-management
+  name: holiday home management dubai
+  tags:
+  - short-term-rental-management
+  - holiday-home-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/property-management/agents/monty-holiday-home/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Boutique holiday home management in Dubai, from DET permit to monthly
+  payout.
+version: 1.0.0
+provider:
+  organization: Monty Holiday Home
+  url: https://montyholidayhome.com
+contact:
+  email: info@montyholidayhome.com
+  url: https://montyholidayhome.com

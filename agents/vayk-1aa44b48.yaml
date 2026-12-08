@@ -1,0 +1,43 @@
+agent_id: vayk-1aa44b48
+name: VayK
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/property-management/agents/vayk/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: holiday-home-management
+  name: holiday home management dubai
+  tags:
+  - short-term-rental-management
+  - holiday-home-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/property-management/agents/vayk/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: "Holiday home management in Dubai and Abu Dhabi \u2014 guests, cleaning,\
+  \ maintenance and compliance handled."
+version: 1.0.0
+provider:
+  organization: VayK
+  url: https://vayk.ae
+contact:
+  email: client@vayk.ae
+  url: https://vayk.ae
