@@ -1,0 +1,45 @@
+agent_id: keys-please-holiday-homes-rental
+name: Keys Please Holiday Homes Rental
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/keys-please-holiday-homes-rental/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: scheduled-maintenance-inspection
+  name: Scheduled maintenance inspection
+  tags:
+  - maintenance-handling
+  - scheduled-maintenance-inspection
+- id: ongoing-dtcm-det-compliance-management
+  name: Ongoing DTCM/DET compliance management
+  tags:
+  - permit-and-compliance
+  - ongoing-dtcm-det-compliance-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/keys-please-holiday-homes-rental/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/short-term-rental-apartment-management
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/llms.txt
+  external_id: ''
+description: DET-licensed short-term rentals and holiday-home management in Dubai
+  since 2003.
+version: 1.0.0

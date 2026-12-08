@@ -1,0 +1,45 @@
+agent_id: vayk
+name: VayK
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/vayk/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: guest-reported-repair-callout
+  name: Repair callout for a guest-reported issue
+  tags:
+  - maintenance-handling
+  - guest-reported-repair-callout
+- id: dtcm-det-holiday-home-licence-registration
+  name: DTCM/DET holiday home licence registration
+  tags:
+  - permit-and-compliance
+  - dtcm-det-holiday-home-licence-registration
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/vayk/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/short-term-rental-apartment-management
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/llms.txt
+  external_id: ''
+description: Boutique holiday-home management in Dubai and Abu Dhabi, licensing to
+  payout.
+version: 1.0.0

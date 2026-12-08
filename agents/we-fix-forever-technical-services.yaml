@@ -1,0 +1,39 @@
+agent_id: we-fix-forever-technical-services
+name: We Fix Forever Technical Services
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/we-fix-forever-technical-services/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ac-split-unit-installation
+  name: Split AC unit installation
+  tags:
+  - ac-installation
+  - ac_split_unit_installation
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/we-fix-forever-technical-services/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/ac-maintenance
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/llms.txt
+  external_id: ''
+description: AC installation, coil cleaning and home maintenance services across Dubai
+version: 1.0.0

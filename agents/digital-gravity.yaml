@@ -1,0 +1,39 @@
+agent_id: digital-gravity
+name: Digital Gravity
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-gravity/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: standard-business-website
+  name: Business website build
+  tags:
+  - agent-profile-setup
+  - standard-business-website
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-gravity/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/agent-marketing
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/agent-marketing/llms.txt
+  external_id: ''
+description: Web design, development and digital marketing agency in Dubai
+version: 1.0.0

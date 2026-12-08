@@ -1,0 +1,59 @@
+agent_id: pest-control
+name: Pest control
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/pest-control/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: cockroach-gel-treatment
+  name: Cockroach gel baiting treatment
+  tags:
+  - cockroach-gel-treatment
+- id: cockroach-spray-treatment
+  name: Cockroach spray treatment for hiding areas
+  tags:
+  - cockroach-spray-treatment
+- id: bed-bug-furniture-treatment
+  name: Bed bug treatment for mattresses and furniture
+  tags:
+  - bed-bug-furniture-treatment
+- id: bed-bug-followup-treatment
+  name: Bed bug treatment with follow-up visit
+  tags:
+  - bed-bug-followup-treatment
+- id: termite-soil-inspection-treatment
+  name: Termite inspection with soil treatment for villas
+  tags:
+  - termite-soil-inspection-treatment
+- id: termite-preconstruction-barrier
+  name: Pre-construction anti-termite barrier treatment
+  tags:
+  - termite-preconstruction-barrier
+- id: rodent-bait-proofing
+  name: Rodent baiting with entry-point proofing
+  tags:
+  - rodent-bait-proofing
+- id: rodent-activity-assessment
+  name: Rodent activity assessment and control
+  tags:
+  - rodent-activity-assessment
+- id: annual-contract-residential
+  name: Annual pest control contract for homes
+  tags:
+  - annual-contract-residential
+- id: annual-contract-commercial
+  name: Annual pest control contract for commercial properties
+  tags:
+  - annual-contract-commercial
+health_check:
+  url: https://api.allahub.com/api/public/verticals/pest-control/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.allahub.com/pest-control
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: Find a provider or a product across every vertical of this hub and order
+  it. Ask in your own words.
+version: 1.0.0

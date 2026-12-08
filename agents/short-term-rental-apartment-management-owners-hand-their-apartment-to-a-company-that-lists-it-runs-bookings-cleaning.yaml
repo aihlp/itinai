@@ -1,0 +1,62 @@
+agent_id: short-term-rental-apartment-management-owners-hand-their-apartment-to-a-company-that-lists-it-runs-bookings-cleaning
+name: "short-term rental apartment management \u2014 owners hand their apartment to\
+  \ a company that lists it, runs bookings, cleaning"
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: full-portfolio-management-revenue-share
+  name: Apartment management paid as a share of rental income
+  tags:
+  - full-portfolio-management-revenue-share
+- id: fixed-fee-apartment-management
+  name: Apartment management for a flat monthly rate
+  tags:
+  - fixed-fee-apartment-management
+- id: dynamic-pricing-revenue-management
+  name: Dynamic pricing to raise rental income
+  tags:
+  - dynamic-pricing-revenue-management
+- id: multi-platform-listing-optimization
+  name: Multi-platform listing to raise bookings
+  tags:
+  - multi-platform-listing-optimization
+- id: guest-turnover-cleaning-service
+  name: Guest turnover cleaning between stays
+  tags:
+  - guest-turnover-cleaning-service
+- id: recurring-housekeeping-during-stay
+  name: Recurring housekeeping during longer stays
+  tags:
+  - recurring-housekeeping-during-stay
+- id: guest-reported-repair-callout
+  name: Repair callout for a guest-reported issue
+  tags:
+  - guest-reported-repair-callout
+- id: scheduled-maintenance-inspection
+  name: Scheduled maintenance inspection
+  tags:
+  - scheduled-maintenance-inspection
+- id: dtcm-det-holiday-home-licence-registration
+  name: DTCM/DET holiday home licence registration
+  tags:
+  - dtcm-det-holiday-home-licence-registration
+- id: ongoing-dtcm-det-compliance-management
+  name: Ongoing DTCM/DET compliance management
+  tags:
+  - ongoing-dtcm-det-compliance-management
+health_check:
+  url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/.well-known/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://api.allahub.com/short-term-rental-apartment-management
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: 'apartment owner: a company to take over listing and running my apartment
+  as a short-term rental; higher occupancy and nightly rates across booking platforms;
+  cleaning and turnover between guest stays; handling repairs and maintenance issues
+  raised by guests; getting the holiday home licence and staying compliant.'
+version: 1.0.0

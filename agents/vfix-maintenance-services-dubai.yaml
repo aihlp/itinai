@@ -1,0 +1,59 @@
+agent_id: vfix-maintenance-services-dubai
+name: VFIX Maintenance Services Dubai
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/vfix-maintenance-services-dubai/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ac-repair-diagnosis-fix
+  name: AC not-cooling diagnosis and repair
+  tags:
+  - ac-not-cooling
+  - ac_repair_diagnosis_fix
+- id: ac-emergency-repair-247
+  name: 24/7 emergency cooling breakdown response
+  tags:
+  - ac-not-cooling
+  - ac_emergency_repair_247
+- id: ac-coil-duct-deep-cleaning
+  name: AC and duct deep cleaning
+  tags:
+  - ac-deep-cleaning
+  - ac_coil_duct_deep_cleaning
+- id: ac-annual-maintenance-contract-per-unit
+  name: Annual AC maintenance contract per unit
+  tags:
+  - ac-annual-maintenance-contract
+  - ac_annual_maintenance_contract_per_unit
+- id: ac-commercial-amc-contract
+  name: Commercial property preventive cooling plan
+  tags:
+  - ac-annual-maintenance-contract
+  - ac_commercial_amc_contract
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/vfix-maintenance-services-dubai/agent-card.json
+contact:
+  email: unknown@external.invalid
+  url: https://allahub.com/ac-maintenance
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/ac-maintenance/llms.txt
+  external_id: ''
+description: AC repair, duct cleaning and maintenance contracts across Dubai
+version: 1.0.0
