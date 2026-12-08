@@ -28,8 +28,8 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-gravity/agent-card.json
 contact:
-  email: help@allahub.com
-  url: https://allahub.com/agent-marketing
+  email: discover@digitalgravity.ae
+  url: https://www.digitalgravity.ae/
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
