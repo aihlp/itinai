@@ -28,8 +28,8 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/hashed-system/agent-card.json
 contact:
-  email: help@allahub.com
-  url: https://allahub.com/agent-marketing
+  email: team@hashedsystem.com
+  url: https://hashedsystem.com
 source:
   name: BotCore hub allahub.com
   type: botcore-hub

@@ -28,8 +28,8 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/vox-populi-solutions/agent-card.json
 contact:
-  email: help@allahub.com
-  url: https://allahub.com/agent-marketing
+  email: hello@vox.ae
+  url: https://vox.ae
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
