@@ -24,7 +24,6 @@ skills:
 health_check:
   url: https://botcurve-mcp.shhrcgcs.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://botcurve-market.pages.dev/web/
 source:
   name: A2A Registry

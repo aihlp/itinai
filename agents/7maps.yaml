@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://7it.co.il/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://7it.co.il/
 source:
   name: A2A Registry

@@ -49,7 +49,6 @@ skills:
 health_check:
   url: https://leadproof.jessesay.chatgpt.site/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://leadproof.jessesay.chatgpt.site
 source:
   name: A2A Registry

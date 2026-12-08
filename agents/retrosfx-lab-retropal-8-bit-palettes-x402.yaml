@@ -25,7 +25,6 @@ skills:
 health_check:
   url: https://br-long-bar-biw03vkm-retropal.compute.c-5.ap-southeast-1.aws.neon.tech/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://br-long-bar-biw03vkm-retropal.compute.c-5.ap-southeast-1.aws.neon.tech/
 source:
   name: A2A Registry

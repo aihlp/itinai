@@ -31,7 +31,6 @@ skills:
 health_check:
   url: https://switch406.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://switch406.com
 source:
   name: A2A Registry

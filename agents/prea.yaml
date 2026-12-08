@@ -83,7 +83,6 @@ skills:
 health_check:
   url: https://prea-backend-f064af73127b.herokuapp.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://github.com/Hex-Evo/PREA
 source:
   name: A2A Registry

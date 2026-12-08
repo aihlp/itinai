@@ -4,7 +4,12 @@
   "title": "Itinai Agent Manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["agent_id", "name", "a2a_config", "skills"],
+  "required": [
+    "agent_id",
+    "name",
+    "a2a_config",
+    "skills"
+  ],
   "properties": {
     "agent_id": {
       "type": "string",
@@ -27,7 +32,10 @@
     "a2a_config": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["agent_card_url", "protocol_version"],
+      "required": [
+        "agent_card_url",
+        "protocol_version"
+      ],
       "properties": {
         "agent_card_url": {
           "type": "string",
@@ -40,13 +48,37 @@
         }
       }
     },
+    "provider": {
+      "description": "A2A AgentCard.provider: the organization that operates the agent",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "organization"
+      ],
+      "properties": {
+        "organization": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
     "skills": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "tags"],
+        "required": [
+          "id",
+          "name",
+          "tags"
+        ],
         "properties": {
           "id": {
             "type": "string",
@@ -81,7 +113,9 @@
         },
         "negotiation_protocol": {
           "type": "string",
-          "enum": ["ANP"]
+          "enum": [
+            "ANP"
+          ]
         },
         "negotiation_endpoint": {
           "type": "string",
@@ -90,8 +124,12 @@
         }
       },
       "dependentRequired": {
-        "negotiation_protocol": ["negotiation_endpoint"],
-        "negotiation_endpoint": ["negotiation_protocol"]
+        "negotiation_protocol": [
+          "negotiation_endpoint"
+        ],
+        "negotiation_endpoint": [
+          "negotiation_protocol"
+        ]
       }
     },
     "openclaw": {
@@ -122,12 +160,17 @@
           "format": "uri",
           "pattern": "^https://"
         }
-      }
+      },
+      "description": "Optional public contact of the operator; never invented"
     },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "type", "url"],
+      "required": [
+        "name",
+        "type",
+        "url"
+      ],
       "properties": {
         "name": {
           "type": "string",

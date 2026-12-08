@@ -41,7 +41,6 @@ skills:
 health_check:
   url: https://numbers.online/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://numbers.online
 source:
   name: A2A Registry

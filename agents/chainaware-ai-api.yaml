@@ -46,7 +46,6 @@ skills:
 health_check:
   url: https://beta.backend.chainaware.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://beta.chainaware.ai/
 source:
   name: A2A Registry

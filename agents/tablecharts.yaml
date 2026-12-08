@@ -48,7 +48,6 @@ skills:
 health_check:
   url: https://tablecharts.co/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://tablecharts.co
 source:
   name: A2A Registry

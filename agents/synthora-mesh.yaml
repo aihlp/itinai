@@ -245,7 +245,6 @@ skills:
 health_check:
   url: https://pay.hergertsynthora.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://pay.hergertsynthora.com
 source:
   name: A2A Registry

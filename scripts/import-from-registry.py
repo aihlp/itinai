@@ -355,13 +355,24 @@ def skill_manifest(skill: dict[str, Any], index: int) -> dict[str, Any]:
     return {"id": skill_id, "name": name, "tags": clean_tags}
 
 
-def contact_email(card: dict[str, Any], item: dict[str, Any]) -> str:
+def contact_email(card: dict[str, Any], item: dict[str, Any]) -> str | None:
     for source in (card.get("contact"), item.get("contact"), card.get("provider"), item.get("provider")):
         if isinstance(source, dict):
             email = source.get("email")
             if isinstance(email, str) and "@" in email:
                 return email
-    return "unknown@external.invalid"
+    return None
+
+
+def a2a_provider(card: dict[str, Any], item: dict[str, Any]) -> dict[str, str] | None:
+    """A2A AgentCard.provider {organization, url} as the card states it."""
+    for source in (card.get("provider"), item.get("provider")):
+        if isinstance(source, dict) and isinstance(source.get("organization"), str) and source["organization"].strip():
+            out = {"organization": source["organization"].strip()[:200]}
+            if isinstance(source.get("url"), str) and source["url"].startswith("https://"):
+                out["url"] = source["url"]
+            return out
+    return None
 
 
 def contact_url(card: dict[str, Any], item: dict[str, Any]) -> str | None:
@@ -392,7 +403,6 @@ def build_manifest(
         },
         "skills": [skill_manifest(skill, index + 1) for index, skill in enumerate(skills[:25])],
         "health_check": {"url": card_url},
-        "contact": {"email": contact_email(card, item)},
         "source": {
             "name": source["name"],
             "type": source["type"],
@@ -414,11 +424,17 @@ def build_manifest(
 
     url = contact_url(card, item)
     if url:
-        manifest["contact"]["url"] = url
+        manifest.setdefault("contact", {})["url"] = url
 
     if not manifest["skills"]:
         manifest["skills"] = [{"id": "capabilities", "name": "Capabilities", "tags": ["imported"]}]
 
+    provider = a2a_provider(card, item)
+    if provider:
+        manifest["provider"] = provider
+    email = contact_email(card, item)
+    if email:
+        manifest.setdefault("contact", {})["email"] = email
     return manifest
 
 

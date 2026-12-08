@@ -26,7 +26,6 @@ skills:
 health_check:
   url: https://jarvis-dashboard-rouge-three.vercel.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://jarvis-dashboard-rouge-three.vercel.app
 source:
   name: A2A Registry

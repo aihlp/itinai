@@ -49,7 +49,6 @@ skills:
 health_check:
   url: https://startitup.io/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://startitup.io
 source:
   name: A2A Registry

@@ -46,7 +46,6 @@ skills:
 health_check:
   url: https://relmcrm.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://relmcrm.com/
 source:
   name: A2A Registry

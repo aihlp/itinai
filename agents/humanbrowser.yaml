@@ -28,7 +28,6 @@ skills:
 health_check:
   url: https://agent.humanbrowser.cloud/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://humanbrowser.cloud
 source:
   name: A2A Registry

@@ -156,7 +156,6 @@ skills:
 health_check:
   url: https://edgeradar-x402.edgeradar-x402.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://edgeradar-desk.surge.sh/
 source:
   name: A2A Registry

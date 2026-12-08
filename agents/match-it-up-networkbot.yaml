@@ -87,7 +87,6 @@ skills:
 health_check:
   url: https://matchitup.in/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://matchitup.in
 source:
   name: A2A Registry

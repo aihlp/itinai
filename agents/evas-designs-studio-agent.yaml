@@ -73,7 +73,6 @@ skills:
 health_check:
   url: https://evasdesigns.in/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://evasdesigns.in/
 source:
   name: A2A Registry

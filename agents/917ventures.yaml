@@ -33,7 +33,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/manila-ventures/agents/917ventures/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://ha2ah.com/manila-ventures
 source:
   name: BotCore hub ha2ah.com

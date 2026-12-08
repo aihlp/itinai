@@ -55,7 +55,6 @@ skills:
 health_check:
   url: https://zivtrack.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://zivtrack.com
 source:
   name: A2A Registry

@@ -32,7 +32,6 @@ skills:
 health_check:
   url: https://nexus-agent-xa12.onrender.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://nexus-agent-xa12.onrender.com
 source:
   name: A2A Registry

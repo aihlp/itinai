@@ -42,7 +42,6 @@ skills:
 health_check:
   url: https://www.podzorganizer.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.podzorganizer.com
 source:
   name: A2A Registry

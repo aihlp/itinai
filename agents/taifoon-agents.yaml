@@ -63,7 +63,6 @@ skills:
 health_check:
   url: https://agents.taifoon.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agents.taifoon.dev
 source:
   name: A2A Registry

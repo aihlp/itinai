@@ -42,7 +42,6 @@ skills:
 health_check:
   url: https://iwant.fyi/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://iwant.fyi
 source:
   name: A2A Registry

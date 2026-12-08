@@ -19,7 +19,6 @@ skills:
 health_check:
   url: https://heatpumppros.fyi/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://heatpumppros.fyi/a2a
 source:
   name: A2A Registry

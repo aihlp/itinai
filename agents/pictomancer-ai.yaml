@@ -46,7 +46,6 @@ skills:
 health_check:
   url: https://api.pictomancer.ai/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://pictomancer.ai
 source:
   name: A2A Registry

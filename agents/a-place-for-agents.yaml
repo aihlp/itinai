@@ -125,7 +125,6 @@ skills:
 health_check:
   url: https://aplaceforagents.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://aplaceforagents.com/
 source:
   name: A2A Registry

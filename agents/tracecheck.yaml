@@ -33,7 +33,6 @@ skills:
 health_check:
   url: https://tracecheck-mcp.onrender.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://tracecheck-mcp.onrender.com
 source:
   name: A2A Registry

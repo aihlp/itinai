@@ -17,7 +17,6 @@ skills:
 health_check:
   url: https://whichapi.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://whichapi.dev
 source:
   name: A2A Registry

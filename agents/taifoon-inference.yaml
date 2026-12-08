@@ -105,7 +105,6 @@ skills:
 health_check:
   url: https://inference.taifoon.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://inference.taifoon.dev
 source:
   name: A2A Registry

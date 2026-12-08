@@ -30,7 +30,6 @@ skills:
 health_check:
   url: https://holo-mcp-registry-index.rileycraig14.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agentexchange.work
 source:
   name: A2A Registry

@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://api.webintel-api.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://api.sitecheck-api.workers.dev/
 source:
   name: A2A Registry

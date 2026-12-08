@@ -60,7 +60,6 @@ skills:
 health_check:
   url: https://kaderos.io/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://kaderos.io
 source:
   name: A2A Registry

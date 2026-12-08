@@ -40,7 +40,6 @@ skills:
 health_check:
   url: https://linsays.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://linsays.com
 source:
   name: A2A Registry

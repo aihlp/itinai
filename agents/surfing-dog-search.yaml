@@ -20,7 +20,6 @@ skills:
 health_check:
   url: https://surfingdog.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://surfingdog.ai
 source:
   name: A2A Registry

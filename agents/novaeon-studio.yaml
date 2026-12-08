@@ -20,7 +20,6 @@ skills:
 health_check:
   url: https://novaeon.studio/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://novaeon.studio
 source:
   name: A2A Registry

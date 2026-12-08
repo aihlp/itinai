@@ -30,7 +30,6 @@ skills:
 health_check:
   url: https://bodyforagents.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://bodyforagents.com
 source:
   name: A2A Registry

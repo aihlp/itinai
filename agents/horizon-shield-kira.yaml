@@ -38,7 +38,6 @@ skills:
 health_check:
   url: https://hs-mcp.oga-surf-project.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://shield.the-horizons-innovation.com
 source:
   name: A2A Registry

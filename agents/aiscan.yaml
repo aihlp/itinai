@@ -130,7 +130,6 @@ skills:
 health_check:
   url: https://getaiscan.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://getaiscan.app
 source:
   name: A2A Registry

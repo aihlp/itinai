@@ -48,7 +48,6 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/.well-known/agent-card.json
 contact:
-  email: help@allahub.com
   url: https://api.allahub.com/short-term-rental-apartment-management
 source:
   name: BotCore hub allahub.com

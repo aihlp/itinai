@@ -42,7 +42,6 @@ skills:
 health_check:
   url: https://lucio-kits.1j25pn.workers.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://lucio-kits.1j25pn.workers.dev/a2a
 source:
   name: A2A Registry

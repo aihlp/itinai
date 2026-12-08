@@ -46,7 +46,6 @@ skills:
 health_check:
   url: https://api.emmiudos.com.br/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.emmiudos.com.br
 source:
   name: A2A Registry

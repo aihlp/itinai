@@ -56,7 +56,6 @@ skills:
 health_check:
   url: https://app.clawspan.cloud/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://app.clawspan.cloud
 source:
   name: A2A Registry

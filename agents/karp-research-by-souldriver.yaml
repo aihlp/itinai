@@ -34,7 +34,6 @@ skills:
 health_check:
   url: https://agents.souldriver.com.au/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://souldriver.com.au
 source:
   name: A2A Registry

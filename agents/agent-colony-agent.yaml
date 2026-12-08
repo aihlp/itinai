@@ -68,7 +68,6 @@ skills:
 health_check:
   url: https://agentcolony.one/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://agentcolony.one
 source:
   name: A2A Registry

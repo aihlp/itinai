@@ -40,7 +40,6 @@ skills:
 health_check:
   url: https://baconhollow.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://baconhollow.com
 source:
   name: A2A Registry

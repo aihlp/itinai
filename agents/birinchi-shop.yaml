@@ -39,7 +39,6 @@ skills:
 health_check:
   url: https://birinchishop.uz/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://birinchishop.uz
 source:
   name: A2A Registry

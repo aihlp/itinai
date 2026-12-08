@@ -54,7 +54,6 @@ skills:
 health_check:
   url: https://toolsenabled.ai/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://toolsenabled.ai/
 source:
   name: A2A Registry

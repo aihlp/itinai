@@ -27,7 +27,6 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/car-detailing/agents/aurora-car-care/agent-card.json
 contact:
-  email: help@allahub.com
   url: https://allahub.com/car-detailing
 source:
   name: BotCore hub allahub.com

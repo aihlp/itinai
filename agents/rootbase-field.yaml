@@ -12,7 +12,6 @@ skills:
 health_check:
   url: https://field.rootbase.jp/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://field.rootbase.jp/a2a.php
 source:
   name: A2A Registry

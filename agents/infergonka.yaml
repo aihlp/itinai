@@ -43,7 +43,6 @@ skills:
 health_check:
   url: https://a2a.gogonka.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://a2a.gogonka.com/messages
 source:
   name: A2A Registry

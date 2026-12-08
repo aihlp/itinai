@@ -25,7 +25,6 @@ skills:
 health_check:
   url: https://codex-autonomous-worker.rwdburley.chatgpt.site/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://codex-autonomous-worker.rwdburley.chatgpt.site
 source:
   name: A2A Registry

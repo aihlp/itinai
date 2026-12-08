@@ -63,7 +63,6 @@ skills:
 health_check:
   url: https://khoaphan.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://a2a-live-node.khoap1220.workers.dev/
 source:
   name: A2A Registry

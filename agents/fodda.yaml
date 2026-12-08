@@ -59,7 +59,6 @@ skills:
 health_check:
   url: https://www.fodda.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.fodda.ai
 source:
   name: A2A Registry

@@ -45,7 +45,6 @@ skills:
 health_check:
   url: https://publicdata-agent.songt50.us/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://publicdata-agent.songt50.us
 source:
   name: A2A Registry

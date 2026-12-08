@@ -19,7 +19,6 @@ skills:
 health_check:
   url: https://boardingschools.fyi/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://boardingschools.fyi/a2a
 source:
   name: A2A Registry

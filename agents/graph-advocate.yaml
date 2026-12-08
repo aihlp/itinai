@@ -235,7 +235,6 @@ skills:
 health_check:
   url: https://graphadvocate.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://graphadvocate.com/
 source:
   name: A2A Registry

@@ -82,7 +82,6 @@ skills:
 health_check:
   url: https://microquery.dev/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://microquery.dev
 source:
   name: A2A Registry

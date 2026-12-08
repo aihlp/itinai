@@ -97,7 +97,6 @@ skills:
 health_check:
   url: https://api.babyblueviper.com/.well-known/agent.json
 contact:
-  email: unknown@external.invalid
   url: https://api.babyblueviper.com
 source:
   name: A2A Registry

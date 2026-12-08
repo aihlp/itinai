@@ -40,7 +40,6 @@ skills:
 health_check:
   url: https://agentsearch.luthersystems.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://luthersystems.com
 source:
   name: A2A Registry

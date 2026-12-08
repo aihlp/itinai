@@ -39,7 +39,6 @@ skills:
 health_check:
   url: https://www.munchstudio.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://www.munchstudio.com
 source:
   name: A2A Registry

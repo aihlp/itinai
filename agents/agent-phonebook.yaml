@@ -18,7 +18,6 @@ skills:
 health_check:
   url: https://directory.banksyai.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://directory.banksyai.com/
 source:
   name: A2A Registry

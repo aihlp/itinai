@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://api.solvela.ai/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://solvela.ai
 source:
   name: A2A Registry

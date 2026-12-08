@@ -31,7 +31,6 @@ skills:
 health_check:
   url: https://postalform.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://postalform.com
 source:
   name: A2A Registry

@@ -27,7 +27,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/manila-business/agents/sky-land-brokerage/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://ha2ah.com/manila-business
 source:
   name: BotCore hub ha2ah.com

@@ -34,7 +34,6 @@ skills:
 health_check:
   url: https://flowfiengine.app/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://flowfiengine.app
 source:
   name: A2A Registry

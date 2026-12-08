@@ -22,7 +22,6 @@ skills:
 health_check:
   url: https://api.allahub.com/api/public/verticals/@/.well-known/agent-card.json
 contact:
-  email: help@allahub.com
   url: https://api.allahub.com/
 source:
   name: BotCore hub allahub.com

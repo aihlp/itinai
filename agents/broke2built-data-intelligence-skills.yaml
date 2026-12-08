@@ -182,7 +182,6 @@ skills:
 health_check:
   url: https://api.broke2builtai.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://broke2builtai.com
 source:
   name: A2A Registry

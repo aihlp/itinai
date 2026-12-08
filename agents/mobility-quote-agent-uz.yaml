@@ -15,7 +15,6 @@ skills:
 health_check:
   url: https://cb534db777848547-212-47-77-33.serveousercontent.com/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://cb534db777848547-212-47-77-33.serveousercontent.com
 source:
   name: A2A Registry

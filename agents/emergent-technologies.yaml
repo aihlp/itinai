@@ -48,7 +48,6 @@ skills:
 health_check:
   url: https://emergent.is/.well-known/agent-card.json
 contact:
-  email: unknown@external.invalid
   url: https://emergent.is
 source:
   name: A2A Registry

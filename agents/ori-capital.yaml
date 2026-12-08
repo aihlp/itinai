@@ -33,7 +33,6 @@ skills:
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/hongkong-ventures/agents/ori-capital/agent-card.json
 contact:
-  email: hello@ha2ah.com
   url: https://ha2ah.com/hongkong-ventures
 source:
   name: BotCore hub ha2ah.com
