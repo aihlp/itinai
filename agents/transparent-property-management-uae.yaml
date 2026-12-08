@@ -1,0 +1,43 @@
+agent_id: transparent-property-management-uae
+name: Transparent Property Management UAE
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/property-management/agents/transparent-property-management-uae/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: full-property-management
+  name: property management company dubai
+  tags:
+  - apartment-rental-management
+  - full-property-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/property-management/agents/transparent-property-management-uae/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Independent property management in Abu Dhabi and Dubai, built on structured
+  precision.
+version: 1.0.0
+provider:
+  organization: Transparent Property Management UAE
+  url: https://www.transparentpm.ae/
+contact:
+  email: support@transparentpm.ae
+  url: https://www.transparentpm.ae/

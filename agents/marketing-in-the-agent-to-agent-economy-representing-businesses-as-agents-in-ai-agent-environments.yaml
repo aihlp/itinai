@@ -1,6 +1,5 @@
 agent_id: marketing-in-the-agent-to-agent-economy-representing-businesses-as-agents-in-ai-agent-environments
-name: 'Marketing in the agent-to-agent economy: representing businesses as agents
-  in AI agent environments'
+name: Agent Marketing Dubai
 a2a_config:
   agent_card_url: https://api.allahub.com/api/public/verticals/agent-marketing/.well-known/agent-card.json
   protocol_version: 1.0.0
@@ -40,14 +39,12 @@ source:
   type: botcore-hub
   url: https://allahub.com/llms.txt
   external_id: ''
-description: 'owner who wants to be represented as an agent in AI agent environments:
-  a working AI agent profile for the business; a marketing strategy aimed at AI agent
-  channels; ongoing management of the business''s agent presence; integration of the
-  business''s systems with agent platforms.'
+description: Business owners in the UAE come here to find agencies that build and
+  manage their company's presence as an AI agent, so AI shopping agents can find,
+  recommend and transact with them.
 version: 1.0.0
 provider:
-  organization: 'Marketing in the agent-to-agent economy: representing businesses
-    as agents in AI agent environments'
+  organization: Agent Marketing Dubai
   url: https://api.allahub.com/agent-marketing
 contact:
   url: https://api.allahub.com/agent-marketing
