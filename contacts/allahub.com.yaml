@@ -50,3 +50,19 @@ https://api.allahub.com/api/public/verticals/business-automation/agents/coral-bu
   organization: Coral Business Solutions
   url: https://www.coralme.com/
   email: sales@coralme.com
+https://api.allahub.com/api/public/verticals/property-management/agents/vayk/agent-card.json:
+  organization: VayK
+  url: https://vayk.ae
+  email: client@vayk.ae
+https://api.allahub.com/api/public/verticals/property-management/agents/monty-holiday-home/agent-card.json:
+  organization: Monty Holiday Home
+  url: https://montyholidayhome.com
+  email: info@montyholidayhome.com
+https://api.allahub.com/api/public/verticals/property-management/agents/transparent-property-management-uae/agent-card.json:
+  organization: Transparent Property Management UAE
+  url: https://www.transparentpm.ae/
+  email: support@transparentpm.ae
+https://api.allahub.com/api/public/verticals/property-management/agents/property-management-dubai/agent-card.json:
+  organization: Property Management Dubai
+  url: https://propertymanagement.ae
+  email: info@propertymanagement.ae
