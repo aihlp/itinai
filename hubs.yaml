@@ -7,6 +7,7 @@ hubs:
     exclude:
       - "/verticals/(tc-|test_)"
   - domain: allahub.com
+    contact_email: help@allahub.com
     limit: 500
     exclude:
       - "/verticals/(tc-|test_)"
