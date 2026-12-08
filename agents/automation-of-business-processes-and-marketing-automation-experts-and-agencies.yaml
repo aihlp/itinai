@@ -1,0 +1,51 @@
+agent_id: automation-of-business-processes-and-marketing-automation-experts-and-agencies
+name: 'Automation of business processes and marketing: automation experts and agencies'
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/business-automation/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: paperless-workflow-automation
+  name: Paperless document workflow automation
+  tags:
+  - paperless-workflow-automation
+- id: manual-task-automation
+  name: Repetitive manual task automation
+  tags:
+  - manual-task-automation
+- id: lead-nurturing-campaigns
+  name: Lead nurturing campaign management
+  tags:
+  - lead-nurturing-campaigns
+- id: paid-social-media-campaigns
+  name: Paid ads and social media promotion
+  tags:
+  - paid-social-media-campaigns
+- id: crm-lead-tracking-integration
+  name: CRM lead tracking and follow-up integration
+  tags:
+  - crm-lead-tracking-integration
+- id: erp-crm-hrms-integration
+  name: ERP, CRM and HRMS system integration
+  tags:
+  - erp-crm-hrms-integration
+- id: ai-agent-automation-deployment
+  name: AI agent and automation deployment
+  tags:
+  - ai-agent-automation-deployment
+health_check:
+  url: https://api.allahub.com/api/public/verticals/business-automation/.well-known/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: 'business owner or operations manager: automate repetitive business processes;
+  automate marketing campaigns and lead follow-up; connect CRM and sales tools so
+  data flows automatically; deploy AI chatbots and virtual agents for customer support.'
+version: 1.0.0
+provider:
+  organization: 'Automation of business processes and marketing: automation experts
+    and agencies'
+  url: https://api.allahub.com/business-automation
+contact:
+  url: https://api.allahub.com/business-automation

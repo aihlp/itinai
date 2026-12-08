@@ -1,0 +1,48 @@
+agent_id: business-solutions-services-bss
+name: Business Solutions & Services (BSS)
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/business-automation/agents/business-solutions-services-bss/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: manual-task-automation
+  name: Repetitive manual task automation
+  tags:
+  - process-automation
+  - manual-task-automation
+- id: ai-agent-automation-deployment
+  name: AI agent and automation deployment
+  tags:
+  - ai-chatbots
+  - ai-agent-automation-deployment
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/business-automation/agents/business-solutions-services-bss/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/business-automation/llms.txt
+  external_id: ''
+description: AI-driven automation and agentic workflows for enterprises in Saudi Arabia
+  and the Gulf.
+version: 1.0.0
+provider:
+  organization: Business Solutions & Services (BSS)
+  url: https://bssuniversal.com
+contact:
+  email: businessops@bssuniversal.com
+  url: https://bssuniversal.com
