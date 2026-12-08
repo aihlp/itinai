@@ -32,8 +32,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/keys-please-holiday-homes-rental/agent-card.json
-contact:
-  url: https://allahub.com/short-term-rental-apartment-management
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -42,3 +40,10 @@ source:
 description: DET-licensed short-term rentals and holiday-home management in Dubai
   since 2003.
 version: 1.0.0
+provider:
+  organization: "short-term rental apartment management \u2014 owners hand their apartment\
+    \ to a company that lists it, runs bookings, cleaning and maintenance to raise\
+    \ income and cut expenses"
+  url: https://allahub.com/short-term-rental-apartment-management
+contact:
+  url: https://allahub.com/short-term-rental-apartment-management

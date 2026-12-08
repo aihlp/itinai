@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/code-co/agent-card.json
-contact:
-  email: info@codeandco.ae
-  url: https://www.codeandco.ae/
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -37,3 +34,9 @@ source:
   external_id: ''
 description: Web design and digital marketing agency in Dubai
 version: 1.0.0
+provider:
+  organization: Code & Co
+  url: https://www.codeandco.ae/
+contact:
+  email: info@codeandco.ae
+  url: https://www.codeandco.ae/

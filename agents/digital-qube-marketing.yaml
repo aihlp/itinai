@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-qube-marketing/agent-card.json
-contact:
-  email: ceo@digital-qube.com
-  url: https://www.digital-qube.com/
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -38,3 +35,9 @@ source:
 description: AI, digital transformation and marketing consultancy in Abu Dhabi and
   Dubai
 version: 1.0.0
+provider:
+  organization: Digital Qube Marketing
+  url: https://www.digital-qube.com/
+contact:
+  email: ceo@digital-qube.com
+  url: https://www.digital-qube.com/

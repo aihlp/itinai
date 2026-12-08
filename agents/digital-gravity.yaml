@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-gravity/agent-card.json
-contact:
-  email: discover@digitalgravity.ae
-  url: https://www.digitalgravity.ae/
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -37,3 +34,9 @@ source:
   external_id: ''
 description: Web design, development and digital marketing agency in Dubai
 version: 1.0.0
+provider:
+  organization: Digital Gravity
+  url: https://www.digitalgravity.ae/
+contact:
+  email: discover@digitalgravity.ae
+  url: https://www.digitalgravity.ae/

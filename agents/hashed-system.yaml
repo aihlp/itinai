@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/hashed-system/agent-card.json
-contact:
-  email: team@hashedsystem.com
-  url: https://hashedsystem.com
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -37,3 +34,9 @@ source:
   external_id: ''
 description: AI software and systems integration company in Dubai
 version: 1.0.0
+provider:
+  organization: Hashed System
+  url: https://hashedsystem.com
+contact:
+  email: team@hashedsystem.com
+  url: https://hashedsystem.com

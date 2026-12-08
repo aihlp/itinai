@@ -47,8 +47,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/vfix-maintenance-services-dubai/agent-card.json
-contact:
-  url: https://allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -56,3 +54,8 @@ source:
   external_id: ''
 description: AC repair, duct cleaning and maintenance contracts across Dubai
 version: 1.0.0
+provider:
+  organization: AC maintenance and repair
+  url: https://allahub.com/ac-maintenance
+contact:
+  url: https://allahub.com/ac-maintenance

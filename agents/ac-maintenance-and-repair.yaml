@@ -46,8 +46,6 @@ skills:
   - ac_central_ducted_installation
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/.well-known/agent-card.json
-contact:
-  url: https://api.allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -57,3 +55,8 @@ description: 'Resident or office manager with an AC unit: Fix an AC that is not 
   Refill AC refrigerant gas; Deep clean the AC unit and ducts; Sign up for an annual
   AC maintenance contract; Install a new AC unit.'
 version: 1.0.0
+provider:
+  organization: AC maintenance and repair
+  url: https://api.allahub.com/ac-maintenance
+contact:
+  url: https://api.allahub.com/ac-maintenance

@@ -46,8 +46,6 @@ skills:
   - annual-contract-commercial
 health_check:
   url: https://api.allahub.com/api/public/verticals/pest-control/.well-known/agent-card.json
-contact:
-  url: https://api.allahub.com/pest-control
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -56,3 +54,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Pest control
+  url: https://api.allahub.com/pest-control
+contact:
+  url: https://api.allahub.com/pest-control
