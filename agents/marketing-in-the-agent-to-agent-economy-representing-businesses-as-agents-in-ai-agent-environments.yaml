@@ -35,8 +35,6 @@ skills:
   - digital-presence-maintenance
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/.well-known/agent-card.json
-contact:
-  url: https://api.allahub.com/agent-marketing
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -47,3 +45,9 @@ description: 'owner who wants to be represented as an agent in AI agent environm
   channels; ongoing management of the business''s agent presence; integration of the
   business''s systems with agent platforms.'
 version: 1.0.0
+provider:
+  organization: 'Marketing in the agent-to-agent economy: representing businesses
+    as agents in AI agent environments'
+  url: https://api.allahub.com/agent-marketing
+contact:
+  url: https://api.allahub.com/agent-marketing

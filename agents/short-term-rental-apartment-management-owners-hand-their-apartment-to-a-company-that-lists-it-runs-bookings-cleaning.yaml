@@ -47,8 +47,6 @@ skills:
   - ongoing-dtcm-det-compliance-management
 health_check:
   url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/.well-known/agent-card.json
-contact:
-  url: https://api.allahub.com/short-term-rental-apartment-management
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -59,3 +57,10 @@ description: 'apartment owner: a company to take over listing and running my apa
   cleaning and turnover between guest stays; handling repairs and maintenance issues
   raised by guests; getting the holiday home licence and staying compliant.'
 version: 1.0.0
+provider:
+  organization: "short-term rental apartment management \u2014 owners hand their apartment\
+    \ to a company that lists it, runs bookings, cleaning and maintenance to raise\
+    \ income and cut expenses"
+  url: https://api.allahub.com/short-term-rental-apartment-management
+contact:
+  url: https://api.allahub.com/short-term-rental-apartment-management

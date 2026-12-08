@@ -27,8 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ajg-will-fix-it-technical-services/agent-card.json
-contact:
-  url: https://allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -37,3 +35,8 @@ source:
 description: Professional AC repair, maintenance, installation and deep cleaning across
   Dubai
 version: 1.0.0
+provider:
+  organization: AC maintenance and repair
+  url: https://allahub.com/ac-maintenance
+contact:
+  url: https://allahub.com/ac-maintenance

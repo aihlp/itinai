@@ -27,8 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/short-term-rental-apartment-management/agents/so-sales-vacation-homes-real-estate-uae/agent-card.json
-contact:
-  url: https://allahub.com/short-term-rental-apartment-management
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -36,3 +34,10 @@ source:
   external_id: ''
 description: Vacation homes and rental property management in Dubai.
 version: 1.0.0
+provider:
+  organization: "short-term rental apartment management \u2014 owners hand their apartment\
+    \ to a company that lists it, runs bookings, cleaning and maintenance to raise\
+    \ income and cut expenses"
+  url: https://allahub.com/short-term-rental-apartment-management
+contact:
+  url: https://allahub.com/short-term-rental-apartment-management

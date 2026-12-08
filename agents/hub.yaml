@@ -21,8 +21,6 @@ skills:
   - status
 health_check:
   url: https://api.allahub.com/api/public/verticals/@/.well-known/agent-card.json
-contact:
-  url: https://api.allahub.com/
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -31,3 +29,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Hub
+  url: https://api.allahub.com/
+contact:
+  url: https://api.allahub.com/

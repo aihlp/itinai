@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/ingenious/agent-card.json
-contact:
-  email: info@ingenious.ae
-  url: https://ingenious.ae
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -37,3 +34,9 @@ source:
   external_id: ''
 description: Strategy-first digital marketing agency in Dubai
 version: 1.0.0
+provider:
+  organization: Ingenious
+  url: https://ingenious.ae
+contact:
+  email: info@ingenious.ae
+  url: https://ingenious.ae

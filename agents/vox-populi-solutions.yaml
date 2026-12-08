@@ -27,9 +27,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/agent-marketing/agents/vox-populi-solutions/agent-card.json
-contact:
-  email: hello@vox.ae
-  url: https://vox.ae
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -38,3 +35,9 @@ source:
 description: Full-service digital agency in Dubai maintaining websites and campaigns
   since 2004
 version: 1.0.0
+provider:
+  organization: Vox Populi Solutions
+  url: https://vox.ae
+contact:
+  email: hello@vox.ae
+  url: https://vox.ae

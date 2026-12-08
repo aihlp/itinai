@@ -42,8 +42,6 @@ skills:
   - negotiation
 health_check:
   url: https://api.allahub.com/api/public/verticals/ac-maintenance/agents/excellent-choice-air-conditioning-services-l-l-c/agent-card.json
-contact:
-  url: https://allahub.com/ac-maintenance
 source:
   name: BotCore hub allahub.com
   type: botcore-hub
@@ -52,3 +50,8 @@ source:
 description: Complete AC repair, maintenance, cleaning and installation across Dubai,
   available 24/7
 version: 1.0.0
+provider:
+  organization: AC maintenance and repair
+  url: https://allahub.com/ac-maintenance
+contact:
+  url: https://allahub.com/ac-maintenance
