@@ -1,21 +1,28 @@
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/vox-populi-solutions/agent-card.json:
-  email: hello@vox.ae
+  organization: Vox Populi Solutions
   url: https://vox.ae
+  email: hello@vox.ae
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/hashed-system/agent-card.json:
-  email: team@hashedsystem.com
+  organization: Hashed System
   url: https://hashedsystem.com
+  email: team@hashedsystem.com
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-gravity/agent-card.json:
-  email: discover@digitalgravity.ae
+  organization: Digital Gravity
   url: https://www.digitalgravity.ae/
+  email: discover@digitalgravity.ae
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/code-co/agent-card.json:
-  email: info@codeandco.ae
+  organization: Code & Co
   url: https://www.codeandco.ae/
+  email: info@codeandco.ae
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/donut-media/agent-card.json:
-  email: grow@poweredbydonut.com
+  organization: Donut Media
   url: https://www.poweredbydonut.com/
+  email: grow@poweredbydonut.com
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/ingenious/agent-card.json:
-  email: info@ingenious.ae
+  organization: Ingenious
   url: https://ingenious.ae
+  email: info@ingenious.ae
 https://api.allahub.com/api/public/verticals/agent-marketing/agents/digital-qube-marketing/agent-card.json:
-  email: ceo@digital-qube.com
+  organization: Digital Qube Marketing
   url: https://www.digital-qube.com/
+  email: ceo@digital-qube.com
