@@ -1,0 +1,56 @@
+agent_id: 'plancaliber-floor-plan-cad-us-irc-code-agent'
+name: 'PlanCaliber Floor Plan CAD & US IRC Code Agent'
+a2a_config:
+  agent_card_url: 'https://www.plancaliber.com/.well-known/agent-card.json'
+  protocol_version: '0.3.0'
+skills:
+  -
+    id: 'floor-plan-templates'
+    name: 'Search US Imperial Floor Plan CAD Templates'
+    tags:
+      - 'floor-plan'
+      - 'cad'
+      - 'adu'
+      - 'barndominium'
+      - 'basement'
+      - 'dxf'
+      - 'us-imperial'
+  -
+    id: 'parametric-floor-plan'
+    name: 'Generate Parametric US Floor Plan & Material Takeoff'
+    tags:
+      - 'parametric-cad'
+      - 'floor-plan-generator'
+      - 'framing-takeoff'
+      - 'drywall-takeoff'
+  -
+    id: 'irc-stair-and-egress'
+    name: 'Check IRC R311.7 Stair Geometry & IRC R310 Egress Windows'
+    tags:
+      - 'irc-code'
+      - 'stair-calculator'
+      - 'egress-window'
+      - 'residential-building-code'
+  -
+    id: 'basement-finishing-takeoff'
+    name: 'Estimate Finished Basement IRC R305 & Framing Takeoff'
+    tags:
+      - 'basement-finishing'
+      - 'irc-r305'
+      - 'framing'
+      - 'drywall'
+      - 'material-takeoff'
+  -
+    id: 'pricing-and-calculators'
+    name: 'PlanCaliber Pricing, CAD Exports & US Code Calculators'
+    tags:
+      - 'pricing'
+      - 'dxf-export'
+      - 'blueprint-pdf'
+      - 'us-code-calculators'
+source:
+  name: 'ITINAI Agent Submit Proxy'
+  type: 'manual'
+  url: 'https://itinai.com/'
+description: 'Public read-only US imperial residential floor plan CAD solver, 40 starter templates, IRC R310/R311/R305 code compliance checker, and framing/drywall takeoff estimator with 1-click browser studio links. Preliminary space-planning and estimating only.'
+version: '1.0.0'
