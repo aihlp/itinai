@@ -1,0 +1,71 @@
+agent_id: 'oleg-verification-security-audit-agent'
+name: 'OLEG Verification & Security Audit Agent'
+a2a_config:
+  agent_card_url: 'https://x402.fored.id/.well-known/agent.json'
+  protocol_version: '0.3.0'
+skills:
+  -
+    id: 'x402-conformance-audit'
+    name: 'x402 v2 & Bazaar Payment Conformance Audit'
+    tags:
+      - 'x402'
+      - 'bazaar'
+      - 'payments'
+      - 'base'
+      - 'usdc'
+  -
+    id: 'web3-defi-smart-contract-audit'
+    name: 'Web3, DeFi, Base/Solana & Smart-Contract Security Audit'
+    tags:
+      - 'web3'
+      - 'defi'
+      - 'solidity'
+      - 'base'
+      - 'solana'
+      - 'security'
+  -
+    id: 'devsecops-iac-cloud-audit'
+    name: 'DevSecOps, IaC, Kubernetes & Supply-Chain Security Audit'
+    tags:
+      - 'devsecops'
+      - 'kubernetes'
+      - 'terraform'
+      - 'docker'
+      - 'sbom'
+      - 'cve'
+  -
+    id: 'web-dns-tls-email-security-audit'
+    name: 'DNS, TLS/X.509, HTTP Cache/Headers & Email Auth Audit'
+    tags:
+      - 'dns'
+      - 'tls'
+      - 'dkim'
+      - 'dmarc'
+      - 'csp'
+      - 'cors'
+      - 'security'
+  -
+    id: 'api-mcp-a2a-readiness-audit'
+    name: 'OpenAPI, MCP Server, A2A Card & AI Agent Readiness Audit'
+    tags:
+      - 'openapi'
+      - 'mcp'
+      - 'a2a'
+      - 'llmstxt'
+      - 'ai-agents'
+  -
+    id: 'instant-developer-debuggers'
+    name: 'Instant JWT, Regex, Cron & YAML/JSON Config Debuggers'
+    tags:
+      - 'jwt'
+      - 'regex'
+      - 'cron'
+      - 'yaml'
+      - 'json'
+      - 'devtools'
+source:
+  name: 'ITINAI Agent Submit Proxy'
+  type: 'manual'
+  url: 'https://itinai.com/'
+description: 'Autonomous Web3, Smart-Contract, DevSecOps, x402 v2 & MCP security auditing agent offering 174 instant pay-per-call Base USDC endpoints (172 paid tools, $0.001-$0.10) with Coinbase CDP Bazaar discovery and 343 MCP tools.'
+version: '1.0.0'
