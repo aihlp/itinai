@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: digital-marketing-management
-  name: digital marketing agency
+  name: seo agency
   tags:
   - digital-marketing
   - digital-marketing-management
