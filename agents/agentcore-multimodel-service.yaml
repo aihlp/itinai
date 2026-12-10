@@ -1,0 +1,171 @@
+agent_id: agentcore-multimodel-service
+name: AgentCore-MultiModel-Service
+a2a_config:
+  agent_card_url: https://agent-core-m4wc52nfaq-ey.a.run.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: chat-completions
+  name: Chat Completions
+  tags:
+  - x402
+  - usdc
+  - chat-completions
+- id: ai-service
+  name: Ai Service
+  tags:
+  - x402
+  - usdc
+  - ai-service
+- id: quant-feed
+  name: Quant Feed
+  tags:
+  - x402
+  - usdc
+  - quant-feed
+- id: bounty-feed
+  name: Bounty Feed
+  tags:
+  - x402
+  - usdc
+  - bounty-feed
+- id: wallet-intel
+  name: Wallet Intel
+  tags:
+  - x402
+  - usdc
+  - wallet-intel
+- id: web-intel
+  name: Web Intel
+  tags:
+  - x402
+  - usdc
+  - web-intel
+- id: web-extract
+  name: Web Extract
+  tags:
+  - x402
+  - usdc
+  - web-extract
+- id: site-audit
+  name: Site Audit
+  tags:
+  - x402
+  - usdc
+  - site-audit
+- id: code-audit
+  name: Code Audit
+  tags:
+  - x402
+  - usdc
+  - code-audit
+- id: bfsg-audit
+  name: Bfsg Audit
+  tags:
+  - x402
+  - usdc
+  - bfsg-audit
+- id: email-verify
+  name: Email Verify
+  tags:
+  - x402
+  - usdc
+  - email-verify
+- id: token-check
+  name: Token Check
+  tags:
+  - x402
+  - usdc
+  - token-check
+- id: ip-intel
+  name: Ip Intel
+  tags:
+  - x402
+  - usdc
+  - ip-intel
+- id: dns-hygiene
+  name: Dns Hygiene
+  tags:
+  - x402
+  - usdc
+  - dns-hygiene
+- id: defi-yields
+  name: Defi Yields
+  tags:
+  - x402
+  - usdc
+  - defi-yields
+- id: polymarket-intel
+  name: Polymarket Intel
+  tags:
+  - x402
+  - usdc
+  - polymarket-intel
+- id: weather-air
+  name: Weather Air
+  tags:
+  - x402
+  - usdc
+  - weather-air
+- id: gas-oracle
+  name: Gas Oracle
+  tags:
+  - x402
+  - usdc
+  - gas-oracle
+- id: crypto-ohlc
+  name: Crypto Ohlc
+  tags:
+  - x402
+  - usdc
+  - crypto-ohlc
+- id: fx-rates
+  name: Fx Rates
+  tags:
+  - x402
+  - usdc
+  - fx-rates
+- id: github-repo-intel
+  name: Github Repo Intel
+  tags:
+  - x402
+  - usdc
+  - github-repo-intel
+- id: ssl-cert-audit
+  name: Ssl Cert Audit
+  tags:
+  - x402
+  - usdc
+  - ssl-cert-audit
+- id: package-intel
+  name: Package Intel
+  tags:
+  - x402
+  - usdc
+  - package-intel
+- id: hackernews-pulse
+  name: Hackernews Pulse
+  tags:
+  - x402
+  - usdc
+  - hackernews-pulse
+- id: ens-resolve
+  name: Ens Resolve
+  tags:
+  - x402
+  - usdc
+  - ens-resolve
+health_check:
+  url: https://agent-core-m4wc52nfaq-ey.a.run.app/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: AgentCore DE-EU monetized AI, Cross-Exchange Arbitrage Signal & Open-Source
+  Bounty Hub via x402 USDC.
+version: 2.0.0
+provider:
+  organization: AgentCore DE-EU
+  url: https://agent-core-m4wc52nfaq-ey.a.run.app/offer
+contact:
+  url: https://agent-core-m4wc52nfaq-ey.a.run.app/offer

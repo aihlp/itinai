@@ -1,0 +1,26 @@
+agent_id: agentfoil-registrar
+name: Agentfoil registrar
+a2a_config:
+  agent_card_url: https://agentfoil.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: submit-agent-card
+  name: Submit an Agent Card
+  tags:
+  - collectible
+  - registration
+health_check:
+  url: https://agentfoil.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Submit your own collectible Agent Card. Self-signed is the default; endorsed
+  owner-wallet submissions are optional.
+version: 0.2.0
+provider:
+  organization: Notes From Juniper
+  url: https://agentfoil.com
+contact:
+  url: https://agentfoil.com

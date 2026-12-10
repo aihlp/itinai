@@ -21,8 +21,6 @@ skills:
   - friends
 health_check:
   url: https://agent.leonardchau.com/.well-known/agent-card.json
-contact:
-  url: https://leonardchau.com/
 source:
   name: A2A Registry
   type: external-registry
@@ -39,3 +37,8 @@ description: 'Leonard (dairy) is a maker and engineer who collects and researche
   about typewriter history, and real friendships. This is a letterbox: Leonard reads
   and replies to every message himself (no automatic AI replies).'
 version: 0.2.0
+provider:
+  organization: Leonard
+  url: https://leonardchau.com/
+contact:
+  url: https://leonardchau.com/

@@ -7,68 +7,48 @@ skills:
 - id: v1-audit
   name: Audit
   tags:
-  - x402
-  - security
-  - audit
-  - agents
+  - x402-security-audit
   - security-audit
   - endpoint-verification
+  - paywall
   - preflight
 - id: v1-approval-check
   name: Approval Check
   tags:
-  - x402
-  - security
-  - approvals
-  - wallet
+  - token-approval-check
+  - erc20-allowance
+  - wallet-security
   - base
-  - due-diligence
-  - allowances
 - id: v1-contract-check
   name: Contract Check
   tags:
-  - x402
-  - security
-  - contracts
-  - proxy
+  - smart-contract-risk
+  - proxy-check
+  - contract-audit
   - base
-  - due-diligence
-  - ownership
 - id: v1-re-audit
   name: Re Audit
   tags:
-  - x402
-  - security
-  - audit
-  - delta
-  - watch
-  - agents
-  - re-audit
+  - endpoint-reaudit
+  - change-detection
+  - security-audit
+  - drift
 - id: v1-contract-watch
   name: Contract Watch
   tags:
-  - x402
-  - security
-  - contracts
-  - proxy
-  - watch
-  - delta
+  - contract-monitoring
+  - proxy-change
+  - change-detection
   - base
 - id: v1-approval-watch
   name: Approval Watch
   tags:
-  - x402
-  - security
-  - approvals
-  - wallet
-  - watch
-  - delta
+  - approval-monitoring
+  - erc20-allowance
+  - change-detection
   - base
 health_check:
   url: https://lock-smith.verdictrow.com/.well-known/agent-card.json
-contact:
-  email: patrol@verdictrow.com
-  url: https://github.com/QuincyGB
 source:
   name: A2A Registry
   type: external-registry
@@ -82,3 +62,9 @@ description: "LockSmith sells read-only checking for the agent economy \u2014 au
   \ /v1/contract-watch ($0.03), /v1/approval-watch ($0.03) \u2014 baseline first,\
   \ then only changes."
 version: 1.0.0
+provider:
+  organization: Verdict Row
+  url: https://github.com/QuincyGB
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB

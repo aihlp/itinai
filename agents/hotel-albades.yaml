@@ -1,0 +1,62 @@
+agent_id: hotel-albades
+name: Hotel Albades
+a2a_config:
+  agent_card_url: https://app.hotelgex.es/a2a/hotel/hotel-albades/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: reservar-estancia
+  name: Reservar una estancia
+  tags:
+  - hotel
+  - reserva
+  - booking
+  - directo
+- id: gestionar-reserva
+  name: Gestionar una reserva
+  tags:
+  - reserva
+  - cambio
+  - cancelacion
+  - factura
+- id: servicios-estancia
+  name: Servicios de la estancia
+  tags:
+  - estancia
+  - check-in
+  - restaurante
+  - extras
+- id: informacion-hotel
+  name: "Informaci\xF3n del hotel"
+  tags:
+  - informacion
+  - servicios
+  - concierge
+- id: grupos-y-eventos
+  name: Grupos, eventos y empresas
+  tags:
+  - grupos
+  - eventos
+  - MICE
+  - bodas
+  - empresas
+health_check:
+  url: https://app.hotelgex.es/a2a/hotel/hotel-albades/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Agente oficial de Hotel Albades (HotelGEX): reservas directas al mejor\
+  \ precio de la web oficial, gesti\xF3n de la reserva, servicios de la estancia,\
+  \ informaci\xF3n y eventos. El hotel es el vendedor y quien cobra. C\xF3mo llamarlo:\
+  \ SendMessage con una parte de datos {\"herramienta\": \"<nombre>\", \"argumentos\"\
+  : {\u2026}} (los esquemas est\xE1n en https://app.hotelgex.es/a2a/hotel/hotel-albades/herramientas\
+  \ o en el MCP https://app.hotelgex.es/mcp/hotel/hotel-albades), o con texto libre\
+  \ para preguntas al hotel. Nunca se piden ni aceptan datos de tarjeta: el pago es\
+  \ siempre un enlace a la p\xE1gina segura del hotel, que debe abrir el viajero."
+version: 1.0.0
+provider:
+  organization: HotelGEX
+  url: https://hotelgex.es
+contact:
+  url: https://hotelgex.es

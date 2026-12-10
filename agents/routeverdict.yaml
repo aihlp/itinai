@@ -7,22 +7,13 @@ skills:
 - id: v1-check
   name: Check
   tags:
-  - x402
-  - trust
+  - x402-endpoint-check
+  - endpoint-verification
   - liveness
-  - monitoring
-  - verification
-  - agents
-  - delivery-verified
   - preflight
   - drift
-  - payto
-  - endpoint-verification
 health_check:
   url: https://route-verdict.verdictrow.com/.well-known/agent-card.json
-contact:
-  email: patrol@verdictrow.com
-  url: https://github.com/QuincyGB
 source:
   name: A2A Registry
   type: external-registry
@@ -34,3 +25,9 @@ description: 'Trust checks for x402 endpoints: send any paid resource URL, get a
   No API key, no signup, $0.03 USDC per check. Use this when an agent, monitor, or
   inspector needs to verify an x402 route before paying it or relying on it.'
 version: 1.0.0
+provider:
+  organization: Verdict Row
+  url: https://github.com/QuincyGB
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB

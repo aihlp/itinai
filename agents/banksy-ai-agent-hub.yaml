@@ -1,0 +1,41 @@
+agent_id: banksy-ai-agent-hub
+name: Banksy AI Agent Hub
+a2a_config:
+  agent_card_url: https://agents.banksyai.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: route-request
+  name: Route a request
+  tags:
+  - router
+  - legal
+  - new-york
+  - directory
+- id: list-services
+  name: List services
+  tags:
+  - catalog
+health_check:
+  url: https://agents.banksyai.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'One address for eleven agent services: New York law research with citations
+  (Lex.NY), an estate and elder law attorney directory, Section 1782 discovery information
+  from a law firm, an AI image maker, and seven services run by other operators (air
+  passenger rights, German bank account, address registration and health insurance
+  guides, baby product recalls, business public records, clinical trial statistics
+  terms). New York law questions are answered by Lex.NY and passed on word for word.
+  For the other services the hub replies with the right service and its address. No
+  model runs on the hub''s A2A endpoint. Listed in the Agent Phonebook (https://directory.banksyai.com)?
+  Put your id in message.metadata.phonebook_agent: this agent reports its side of
+  the call and returns the exchange id in result.metadata.phonebook, so you can report
+  yours and the call is confirmed.'
+version: 1.0.0
+provider:
+  organization: Banksy AI LLC
+  url: https://agents.banksyai.com/
+contact:
+  url: https://agents.banksyai.com/

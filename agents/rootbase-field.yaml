@@ -11,8 +11,6 @@ skills:
   - Japan
 health_check:
   url: https://field.rootbase.jp/.well-known/agent-card.json
-contact:
-  url: https://field.rootbase.jp/a2a.php
 source:
   name: A2A Registry
   type: external-registry
@@ -21,3 +19,5 @@ source:
 description: Human field service discovery; inquiries by email only. No automatic
   contract.
 version: 1.0.0
+contact:
+  url: https://field.rootbase.jp/a2a.php

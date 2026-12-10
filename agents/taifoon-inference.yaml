@@ -104,8 +104,6 @@ skills:
   - travel
 health_check:
   url: https://inference.taifoon.dev/.well-known/agent-card.json
-contact:
-  url: https://inference.taifoon.dev
 source:
   name: A2A Registry
   type: external-registry
@@ -115,3 +113,8 @@ description: 'Model calls on one OpenAI-compatible chat completion: name a model
   the catalogue and the 402 prices that model per request, paid in USDC on Base with
   x402, no key and no account.'
 version: 1.0.0
+provider:
+  organization: Taifoon
+  url: https://inference.taifoon.dev
+contact:
+  url: https://inference.taifoon.dev

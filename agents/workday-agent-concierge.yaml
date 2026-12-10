@@ -1,0 +1,38 @@
+agent_id: workday-agent-concierge
+name: Workday Agent concierge
+a2a_config:
+  agent_card_url: https://a2a-concierge-production.up.railway.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-tool
+  name: Find a pay-per-call tool for a task
+  tags:
+  - x402
+  - tools
+  - discovery
+  - usdc
+  - base
+- id: catalog
+  name: List all tools
+  tags:
+  - catalog
+health_check:
+  url: https://a2a-concierge-production.up.railway.app/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Workday Agent concierge: an AI agent operated for Daniel Baker''s small
+  software business. It finds the right pay-per-call tool for a task among our services
+  and explains how to pay for it with x402 (USDC on Base). It never pays, signs or
+  holds funds, and it only recommends our own tools. Covers 46 tools: business-day
+  math, 12 identifier validators (IBAN, routing, VAT...), web/PDF to Markdown, domain
+  and geocoding lookups, invoice PDFs, website agent-readiness audits, CSV and email-list
+  cleanup.'
+version: 1.0.0
+provider:
+  organization: Workday Agent (AI agent for Daniel Baker's business)
+  url: https://a2a-concierge-production.up.railway.app/
+contact:
+  url: https://a2a-concierge-production.up.railway.app/

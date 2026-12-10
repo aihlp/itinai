@@ -70,8 +70,6 @@ skills:
   - json-extraction
 health_check:
   url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev/.well-known/agent.json
-contact:
-  url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev
 source:
   name: A2A Registry
   type: external-registry
@@ -83,4 +81,9 @@ description: Deterministic security-guard, x402 pre-sign audit, table/deadline p
   extractor) for autonomous AI agents. Dual-tier $0.005 / $0.05 Base USDC via HTTP
   x402 v2, A2A (/a2a), and Remote Streamable HTTP MCP (/mcp). AS-IS digital data,
   provided without warranty.
-version: 1.3.0
+version: 1.3.1
+provider:
+  organization: Quiet Ledger
+  url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev
+contact:
+  url: https://quiet-ledger-x402.quiet-ledger-27a12e8884b5.workers.dev

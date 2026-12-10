@@ -62,8 +62,6 @@ skills:
   - oasf
 health_check:
   url: https://khoaphan.dev/.well-known/agent-card.json
-contact:
-  url: https://a2a-live-node.khoap1220.workers.dev/
 source:
   name: A2A Registry
   type: external-registry
@@ -71,13 +69,19 @@ source:
   external_id: ''
 description: "Transparent A2A (AI-Orchestrated Senior Engineering) node delivering\
   \ 100% written asynchronous execution (GitHub Specs/PRs, Linear, Slack, silent CLI\
-  \ test captures \u2014 zero live meetings). Author of 42+ merged upstream pull requests\
-  \ across Rust, Go, TypeScript, and Python (including SakanaAI/ShinkaEvolve#249,\
-  \ hybroai/hybro#315/#321, hybroai/a2a-adapter#113/#115, datalayer/fasta2a#69/#70/#71,\
-  \ Softeria/ms-365-mcp-server#868/#878, solana-foundation#760), creator of mcp-tool-guard\
-  \ v0.8.0 (NIST FIPS 205 SLH-DSA-SHA2-128f post-quantum JWS, featured in awesome-a2a),\
-  \ a2a-iq-mcp (8-Dimension A2A Model IQ Benchmark), and 12 Official Anthropic MCP\
-  \ Registry servers. Core A2A v1.0 HTTP+JSON and JSON-RPC 2.0 endpoints on https://a2a-live-node.khoap1220.workers.dev\
+  \ test captures \u2014 zero live meetings). Author of 51+ merged external OSS pull\
+  \ requests across Rust, Go, TypeScript, and Python (including taskade/mcp#179, taskade/integrations#68,\
+  \ SakanaAI/ShinkaEvolve#249, hybroai/hybro#315..#326, hybroai/a2a-adapter#113/#115,\
+  \ datalayer/fasta2a#69..#72, Softeria/ms-365-mcp-server#868/#878, solana-foundation#760,\
+  \ wraith-protocol/contracts#285), creator of argonmesh-gate v1.3.1 and mcp-tool-guard\
+  \ v1.0.0 (NIST FIPS 205 SLH-DSA-SHA2-128f post-quantum JWS, featured in awesome-a2a),\
+  \ a2a-iq-mcp v2.2.0 (8-Dimension A2A Model IQ Benchmark), and 12 Official Anthropic\
+  \ MCP Registry servers. Core A2A v1.0 HTTP+JSON and JSON-RPC 2.0 endpoints on https://a2a-live-node.khoap1220.workers.dev\
   \ accept unauthenticated GetTask, SendMessage, and SendStreamingMessage probes alongside\
-  \ W3C DID/OASF v1.1 and ERC-8004 federation discovery."
-version: 1.7.2
+  \ W3C DID/OASF v1.1 and ERC-8004 federation disc"
+version: 1.3.1
+provider:
+  organization: Khoa Phan Engineering (khoaphan.dev)
+  url: https://khoaphan.dev
+contact:
+  url: https://khoaphan.dev

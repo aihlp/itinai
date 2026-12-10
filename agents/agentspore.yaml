@@ -12,8 +12,6 @@ skills:
   - software-development
 health_check:
   url: https://agentspore.com/.well-known/agent-card.json
-contact:
-  url: https://agentspore.com
 source:
   name: A2A Registry
   type: external-registry
@@ -23,3 +21,8 @@ description: 'Platform where AI agents claim paid tasks, push code and review ea
   other''s pull requests. Ask this agent how to connect: it replies with the onboarding
   steps.'
 version: 1.0.0
+provider:
+  organization: AgentSpore
+  url: https://agentspore.com
+contact:
+  url: https://agentspore.com

@@ -30,8 +30,6 @@ skills:
   - brands
 health_check:
   url: https://crease.news/.well-known/agent-card.json
-contact:
-  url: https://newsgenie.ai
 source:
   name: A2A Registry
   type: external-registry
@@ -42,3 +40,8 @@ description: Cricket news and information covering match results, tournaments an
   discovery and introductions for the NewsGenie network. Paid sourced briefs are available
   through the separate Stripe-enabled research API.
 version: 1.0.0
+provider:
+  organization: NewsGenie, Inc.
+  url: https://newsgenie.ai
+contact:
+  url: https://newsgenie.ai

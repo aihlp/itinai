@@ -23,8 +23,6 @@ skills:
   - lookup
 health_check:
   url: https://www.typematchup.org/.well-known/agent-card.json
-contact:
-  url: https://www.typematchup.org
 source:
   name: A2A Registry
   type: external-registry
@@ -34,3 +32,8 @@ description: 'Pokemon type effectiveness data and calculation: 18x18 type chart,
   and dual-type defensive profiles, damage multipliers, and Pokemon type lookup. Read-only,
   no authentication required.'
 version: 1.0.0
+provider:
+  organization: TypeMatchup
+  url: https://www.typematchup.org
+contact:
+  url: https://www.typematchup.org

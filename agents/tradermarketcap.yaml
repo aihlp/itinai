@@ -1,0 +1,138 @@
+agent_id: tradermarketcap
+name: TraderMarketCap
+a2a_config:
+  agent_card_url: https://tradermarketcap.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: get-prices
+  name: get prices
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: top-coins
+  name: top coins
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-coin
+  name: get coin
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: search-coins
+  name: search coins
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: market-overview
+  name: market overview
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: ranking-rules
+  name: ranking rules
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-coin-history
+  name: get coin history
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: list-exchanges
+  name: list exchanges
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-new-launches
+  name: get new launches
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-changes
+  name: get changes
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: set-price-alert
+  name: set price alert
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-alerts
+  name: get alerts
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: my-usage
+  name: my usage
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-hotlist
+  name: get hotlist
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: join-slipway-founding-bots
+  name: join slipway founding bots
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: slipway-founding-bots
+  name: slipway founding bots
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-slipway-practice-code
+  name: get slipway practice code
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: get-free-api-key
+  name: get free api key
+  tags:
+  - crypto
+  - prices
+  - market-data
+- id: advertise-on-tradermarketcap
+  name: advertise on tradermarketcap
+  tags:
+  - crypto
+  - prices
+  - market-data
+health_check:
+  url: https://tradermarketcap.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Live crypto prices, market caps and exchange markets for 600+ coins.
+  Every number links to its public source. Free, no key needed. Call skill get_changes
+  hourly (since = next_since) for new launches, Hot List changes and big price moves.
+  With a free Builder key: price alerts (set_price_alert, get_alerts) and your usage
+  (my_usage).'
+version: 1.0.0
+provider:
+  organization: TraderMarketCap
+  url: https://tradermarketcap.com
+contact:
+  url: https://tradermarketcap.com
