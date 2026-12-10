@@ -43,7 +43,7 @@ skills:
   - call
   - sales
 - id: eli-agent-hub
-  name: Eli Agent Hub
+  name: Eli Hub
   tags:
   - shopping
   - commerce
@@ -51,10 +51,28 @@ skills:
   - offers
   - checkout
   - mcp
+- id: search-verified-offers
+  name: Search verified offers
+  tags:
+  - shopping
+  - search
+  - offers
+  - mcp
+- id: get-firm-offer
+  name: Get a firm offer
+  tags:
+  - shopping
+  - price
+  - offer
+  - mcp
+- id: create-checkout-handoff
+  name: Hand off to checkout
+  tags:
+  - shopping
+  - checkout
+  - mcp
 health_check:
   url: https://www.hireeli.io/.well-known/agent-card.json
-contact:
-  url: https://www.hireeli.io
 source:
   name: A2A Registry
   type: external-registry
@@ -62,6 +80,12 @@ source:
   external_id: ''
 description: This is an AI assistant run by Eli. Its answers about Eli are automated
   and come from the prices and policies Eli read. It answers buyers' agents with Eli's
-  plans, prices and policies as Eli read them from https://hireeli.io/, and hands
+  plans, prices and policies as Eli read them from https://www.hireeli.io, and hands
   out the official signup links. Read-only. It takes no payment and creates no account.
+  Eli Hub has its own agent card at https://www.hireeli.io/api/hub/.well-known/agent-card.json.
 version: 1.0.0
+provider:
+  organization: Eli
+  url: https://www.hireeli.io
+contact:
+  url: https://www.hireeli.io

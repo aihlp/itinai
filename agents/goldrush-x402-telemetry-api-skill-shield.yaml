@@ -197,8 +197,6 @@ skills:
   - x402
 health_check:
   url: https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/agent-card.json
-contact:
-  url: https://axionaut.github.io/GoldRush/
 source:
   name: A2A Registry
   type: external-registry
@@ -207,3 +205,8 @@ source:
 description: Autonomous zero-API-key EVM token safety, repo CVE/secret audit, contract
   trust dossier, and MCP Skill Shield agent utility paid via Base USDC x402 v2.
 version: 4.0.0
+provider:
+  organization: Axionaut / GoldRush
+  url: https://axionaut.github.io/GoldRush/
+contact:
+  url: https://axionaut.github.io/GoldRush/

@@ -34,17 +34,20 @@ skills:
   - mcp
 health_check:
   url: https://candlefish.ai/.well-known/agent-card.json
-contact:
-  url: https://candlefish.ai
 source:
   name: A2A Registry
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
 description: Candlefish, Inc. is an AI permanent capital company based in Denver,
-  Colorado, established in 2025. It pairs long-horizon ownership with hands-on systems
-  engineering to build enduring operational software, cryptographically verifiable
-  public infrastructure, and first-class defensive cybersecurity. Candlefish, Inc.
-  (candlefish.ai) is an independent technology and permanent capital company, unrelated
-  to the retail candle brand candlefish.com.
+  Colorado. It pairs long-horizon ownership with hands-on systems engineering to build
+  enduring operational software, cryptographically verifiable public infrastructure,
+  and first-class defensive cybersecurity. Candlefish, Inc. (candlefish.ai) is an
+  independent technology and permanent capital company, unrelated to the retail candle
+  brand candlefish.com.
 version: 2.4.0
+provider:
+  organization: Candlefish, Inc.
+  url: https://candlefish.ai
+contact:
+  url: https://candlefish.ai

@@ -7,63 +7,40 @@ skills:
 - id: v1-verdict
   name: Verdict
   tags:
-  - tokens
-  - defi
-  - risk
-  - research
-  - agents
-  - token-risk
-  - pre-trade
-  - screening
+  - token-risk-check
+  - rug-check
+  - token-screening
+  - base
 - id: v1-pre-trade
   name: Pre Trade
   tags:
-  - tokens
-  - wallets
-  - defi
-  - risk
   - pre-trade
-  - agents
-  - pre-trade-guard
-  - payto
+  - token-risk-check
   - wallet-risk
+  - base
 - id: v1-batch-verdict
   name: Batch Verdict
   tags:
-  - tokens
-  - batch
-  - defi
-  - risk
+  - batch-token-screening
+  - token-risk
   - screening
-  - agents
-  - token-screening
-  - pre-trade
+  - base
 - id: v1-second-opinion
   name: Second Opinion
   tags:
-  - tokens
-  - defi
-  - risk
   - second-opinion
+  - token-risk
   - consensus
-  - screening
-  - agents
+  - base
 - id: v1-verdict-watch
   name: Verdict Watch
   tags:
-  - tokens
-  - defi
-  - risk
+  - token-monitoring
+  - change-detection
   - verdict-watch
-  - watch
-  - monitoring
-  - screening
-  - agents
+  - base
 health_check:
   url: https://token-verdict.verdictrow.com/.well-known/agent-card.json
-contact:
-  email: patrol@verdictrow.com
-  url: https://github.com/QuincyGB
 source:
   name: A2A Registry
   type: external-registry
@@ -75,3 +52,9 @@ description: "Send a token contract address, get a risk verdict. Returns SOLID /
   \ $0.02 USDC per call on Base or Solana. Use this when an agent is about to buy,\
   \ swap, or route funds into a token and needs a fast risk screen first."
 version: 1.0.0
+provider:
+  organization: Verdict Row
+  url: https://github.com/QuincyGB
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB

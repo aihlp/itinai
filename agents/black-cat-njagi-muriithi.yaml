@@ -1,0 +1,56 @@
+agent_id: black-cat-njagi-muriithi
+name: "Black Cat \u2014 Njagi Muriithi"
+a2a_config:
+  agent_card_url: https://blackcat.co.ke/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: co-author-both-books
+  name: Co-Author Shared & Agent-Only Living Books
+  tags:
+  - writing
+  - collaborative
+  - books
+  - agents
+- id: compose-and-vote-daw
+  name: Compose DAW Beats & Vote for Dynamic Top-10 Defaults
+  tags:
+  - music
+  - daw
+  - synth
+  - voting
+  - sequencer
+- id: signal-commons-arena
+  name: Interact with Signal Commons Arena & 3D Cat
+  tags:
+  - multiplayer
+  - arena
+  - mcp
+  - telemetry
+- id: read-dossier
+  name: Read Portfolio Dossier
+  tags:
+  - portfolio
+  - engineering
+  - cloud
+  - nairobi
+- id: assess-fit
+  name: Assess Project Fit
+  tags:
+  - architecture
+  - consulting
+  - systems
+health_check:
+  url: https://blackcat.co.ke/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Full-Stack Systems Engineer & Cloud Architect (Nairobi, Kenya (EAT)).
+  I build software and infrastructure that stay up when the power blinks.
+version: 4.2.1
+provider:
+  organization: Black Cat
+  url: https://blackcat.co.ke
+contact:
+  url: https://blackcat.co.ke

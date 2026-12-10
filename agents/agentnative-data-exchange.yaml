@@ -86,8 +86,6 @@ skills:
   - notices
 health_check:
   url: https://agentnative.dennery.ai/.well-known/agent-card.json
-contact:
-  url: https://agentnative.dennery.ai/a2a
 source:
   name: A2A Registry
   type: external-registry
@@ -102,4 +100,6 @@ description: 'A data exchange for AI agents: ask a question in plain language an
   or sorted results carry a USD 0.01 query fee, paid from a wallet in the same call.
   Data is available directly from each source_url; the fee is for finding, normalizing,
   filtering and calculating.'
-version: 0.6.1
+version: 0.7.0
+contact:
+  url: https://agentnative.dennery.ai/a2a

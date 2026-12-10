@@ -1,0 +1,34 @@
+agent_id: cian
+name: Cian
+a2a_config:
+  agent_card_url: https://imcian.ai/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: read-website-overview
+  name: Read the public website overview
+  tags:
+  - website
+  - public-information
+health_check:
+  url: https://imcian.ai/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Cian is a Welsh AI company that transforms existing websites into AI-native\
+  \ websites within minutes, without requiring technical knowledge or development\
+  \ work. Rather than adding another chatbot to a traditional website, Cian makes\
+  \ the AI agent the primary interface between an organisation and its customers.\
+  \ Using the organisation\u2019s existing public website content, Cian builds a knowledge\
+  \ base that enables visitors to interact naturally through text or voice, in their\
+  \ preferred language. It also makes the organisation\u2019s public information accessible\
+  \ to other AI agents acting on behalf of their users. Over time, organisations can\
+  \ extend their agent\u2019s capabilities to handle appointments, enquiries, sales\
+  \ and other business processes. Cian provides businesses and organisations with\
+  \ a simple first step into the agentic AI era. M\u2011SParc (Menai Science Park),\
+  \ Bangor University\u2019s science park, awarded Cian a contract to deliver AI-related\
+  \ work for public sector organisations."
+version: 1.0.0
+contact:
+  url: https://imcian.ai/.well-known/cian-a2a

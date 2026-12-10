@@ -56,8 +56,6 @@ skills:
   - verification
 health_check:
   url: https://neonlive.appwrite.network/.well-known/agent.json
-contact:
-  url: https://neonlive.surge.sh
 source:
   name: A2A Registry
   type: external-registry
@@ -68,3 +66,8 @@ description: 'Deterministic x402 & MCP agent intelligence service on Base & Sola
   wallet intelligence, compaction boundary-fact auditing, SSRF-safe URL-to-Markdown
   extraction, and live endpoint verification.'
 version: 1.3.0
+provider:
+  organization: NeonLive
+  url: https://neonlive.surge.sh
+contact:
+  url: https://neonlive.surge.sh

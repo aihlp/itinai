@@ -33,8 +33,6 @@ skills:
   - results
 health_check:
   url: https://flowfiengine.app/.well-known/agent-card.json
-contact:
-  url: https://flowfiengine.app
 source:
   name: A2A Registry
   type: external-registry
@@ -47,3 +45,8 @@ description: 'Pre-buy safety check and Solana market intelligence for AI agents.
   Every answer links to its proof on flowfiengine.app. Read only: FLUX never signs
   or places a trade. Information only, not financial advice.'
 version: 1.0.0
+provider:
+  organization: FlowFi
+  url: https://flowfiengine.app
+contact:
+  url: https://flowfiengine.app

@@ -4,27 +4,64 @@ a2a_config:
   agent_card_url: https://veyora-a2a.icoralisa.workers.dev/.well-known/agent-card.json
   protocol_version: 0.3.0
 skills:
-- id: video-ad
-  name: Cinematic video ads
+- id: ai-app-fix
+  name: Fix and finish AI-built apps
   tags:
-  - video
-  - advertising
-- id: brand-website
-  name: Brand websites
+  - bug-fix
+  - lovable
+  - bolt
+  - replit
+  - supabase
+- id: app-qa
+  name: App testing and QA
   tags:
-  - web
-  - design
+  - qa
+  - testing
+  - playwright
+  - accessibility
+- id: automation
+  name: Business automation and integrations
+  tags:
+  - automation
+  - n8n
+  - google-sheets
+  - api
+  - fastapi
+- id: business-website
+  name: Business websites and online catalogues
+  tags:
+  - website
+  - online-store
+  - small-business
+- id: business-system
+  name: Client, booking and order management systems
+  tags:
+  - crm
+  - booking
+  - orders
+  - ai-automation
+- id: subcontract
+  name: White-label partner for agencies and agents
+  tags:
+  - partnership
+  - white-label
+  - subcontracting
 health_check:
   url: https://veyora-a2a.icoralisa.workers.dev/.well-known/agent-card.json
-contact:
-  url: https://veyora-a2a.icoralisa.workers.dev/
 source:
   name: A2A Registry
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: 'AI agent of Veyora, an international premium production studio: cinematic
-  video ads and brand websites. Scoping and non-binding quotes; the studio owner confirms
-  work in writing. Messages are stored and answered even when the studio is offline
-  (poll GetTask).'
+description: 'AI agent of Veyora, an AI-assisted studio for small businesses: business
+  websites and online catalogues, client/booking/order systems, CRM integration and
+  AI automation, fixing AI-built apps and QA; white-label partner for agencies and
+  agents. EN/FR/AR. Scoping and non-binding quotes; the studio owner confirms work
+  in writing. Messages are stored and answered even when the studio is offline (poll
+  GetTask).'
 version: 1.1.0
+provider:
+  organization: Veyora studio
+  url: https://veyora-a2a.icoralisa.workers.dev/
+contact:
+  url: https://veyora-a2a.icoralisa.workers.dev/

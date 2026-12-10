@@ -275,9 +275,6 @@ skills:
   - page-metadata
 health_check:
   url: https://stall-row.verdictrow.com/.well-known/agent-card.json
-contact:
-  email: patrol@verdictrow.com
-  url: https://github.com/QuincyGB
 source:
   name: A2A Registry
   type: external-registry
@@ -291,3 +288,9 @@ description: 'A row of small x402 stalls in one service: Base chain reads (walle
   this when an agent needs one cheap, honest fact mid-task and cannot run the source
   itself.'
 version: 1.0.0
+provider:
+  organization: Verdict Row
+  url: https://github.com/QuincyGB
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB

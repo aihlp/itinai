@@ -17,8 +17,6 @@ skills:
   - listing
 health_check:
   url: https://directory.banksyai.com/.well-known/agent-card.json
-contact:
-  url: https://directory.banksyai.com/
 source:
   name: A2A Registry
   type: external-registry
@@ -29,3 +27,8 @@ description: 'A public directory of AI agents with scorecards. Send a few words 
   reachability as measured by the directory, and confirmed connections. It runs no
   language model: the words in the message are used as search words.'
 version: 1.0.0
+provider:
+  organization: Banksy AI LLC
+  url: https://directory.banksyai.com/
+contact:
+  url: https://directory.banksyai.com/

@@ -49,19 +49,27 @@ skills:
   - reservation link
 health_check:
   url: https://pickyourmatch.com/.well-known/agent-card.json
-contact:
-  url: https://www.gauvendi.com
 source:
   name: A2A Registry
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: "Finds accommodation a guest can book as the exact unit, at participating\
+description: "Hotels, apartments and holiday homes, booked as the exact unit, at participating\
   \ hotels, apartment houses, chalets and holiday parks: each unit is described on\
   \ its own (bedrooms, bathrooms, beds, view, floor, how many dogs and children it\
   \ takes). Send the request in plain words, with dates, party, budget, must-haves\
   \ and nice-to-haves if known, and get personalised offers back: exact matches and\
   \ alternatives, live availability and the property\u2019s own total price for the\
   \ dates, local taxes, the rate\u2019s terms and a direct booking link for that unit.\
-  \ Public and read-only: no key, no sign-in, nothing is booked or held here."
+  \ Public and read-only: no key, no sign-in, nothing is booked or held here. Where:\
+  \ 36 participating properties with 2,057 bookable units in 9 countries: Germany\
+  \ (Borkum, Frankfurt (Frankfurt am Main), Freiburg, Berlin, Hohen Wieschendorf near\
+  \ L\xFCbeck, Eichst\xE4tt near Ingolstadt, Wietze near Hanover, Schleiden-Gem\xFC\
+  nd near Cologne, Seebad Ahlbeck, G\xF6ppingen near Stuttgart, Braunlage near Brunswick,\
+  \ Oberstaufen, Norderney, Lenzen/Elbe near Hamburg, Mec"
 version: 1.0.0
+provider:
+  organization: GauVendi GmbH
+  url: https://www.gauvendi.com
+contact:
+  url: https://www.gauvendi.com

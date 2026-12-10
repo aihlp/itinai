@@ -1,0 +1,50 @@
+agent_id: eli-hub
+name: Eli Hub
+a2a_config:
+  agent_card_url: https://www.hireeli.io/api/hub/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: search-verified-offers
+  name: Search verified offers
+  tags:
+  - shopping
+  - commerce
+  - merchants
+  - offers
+  - checkout
+  - mcp
+- id: get-firm-offer
+  name: Get a firm offer
+  tags:
+  - shopping
+  - commerce
+  - merchants
+  - offers
+  - checkout
+  - mcp
+- id: create-checkout-handoff
+  name: Checkout handoff
+  tags:
+  - shopping
+  - commerce
+  - merchants
+  - offers
+  - checkout
+  - mcp
+health_check:
+  url: https://www.hireeli.io/api/hub/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'An AI shopping directory for agents: it searches every merchant listed
+  with Eli and routes to that merchant''s seller, which is an AI assistant run by
+  Eli. Read-only. It takes no payment and creates no account; the buyer finishes on
+  the merchant''s own site.'
+version: 1.1.0
+provider:
+  organization: Eli
+  url: https://www.hireeli.io
+contact:
+  url: https://www.hireeli.io

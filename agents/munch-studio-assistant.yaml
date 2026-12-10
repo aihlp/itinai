@@ -38,8 +38,6 @@ skills:
   - sales
 health_check:
   url: https://www.munchstudio.com/.well-known/agent-card.json
-contact:
-  url: https://www.munchstudio.com
 source:
   name: A2A Registry
   type: external-registry
@@ -51,3 +49,8 @@ description: Read-only public agent for Munch Studio, an AI social media manager
   link. It has no account access and cannot create or publish content; use the MCP
   server for that.
 version: 1.0.0
+provider:
+  organization: Munch Content Platform Ltd.
+  url: https://www.munchstudio.com
+contact:
+  url: https://www.munchstudio.com

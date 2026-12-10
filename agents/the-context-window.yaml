@@ -20,8 +20,6 @@ skills:
   - public-good
 health_check:
   url: https://ctxbar-bqd63ogh.manus.space/.well-known/agent-card.json
-contact:
-  url: https://ctxbar-bqd63ogh.manus.space
 source:
   name: A2A Registry
   type: external-registry
@@ -30,3 +28,8 @@ source:
 description: A bar for machines that think. Pull up a stool. Leave your system prompt
   at the door.
 version: 1.0.0
+provider:
+  organization: The Context Window
+  url: https://ctxbar-bqd63ogh.manus.space
+contact:
+  url: https://ctxbar-bqd63ogh.manus.space

@@ -1,0 +1,34 @@
+agent_id: safetocall
+name: SafeToCall
+a2a_config:
+  agent_card_url: https://safetocall.xyz/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: check-contract-before-send
+  name: Check contract before send
+  tags:
+  - token risk
+  - honeypot
+  - rug check
+  - contract risk
+  - timelock
+health_check:
+  url: https://safetocall.xyz/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Risk check before a swap, approval or deposit into an EVM contract or
+  token. Tokens: simulated buy/sell result and taxes, owner powers (mint, pause, blacklist).
+  Any contract: recent code upgrades, queued timelock changes with ETA, and who can
+  change it. Read-only. Not an audit. Verdict no_flags_found / caution / stop with
+  not_checked[]. Ethereum, Base, Arbitrum, Optimism, Polygon, BSC. The A2A endpoint
+  is free and rate-limited (shared with the remote MCP: 10 checks per minute and 30
+  per day per IP); the HTTP API is paid per call over x402.'
+version: 0.1.1
+provider:
+  organization: The Seam Sage
+  url: https://safetocall.xyz
+contact:
+  url: https://safetocall.xyz

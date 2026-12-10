@@ -1,0 +1,59 @@
+agent_id: johal-insurance-brokers-commercial-property-quotes
+name: "Johal Insurance Brokers \u2014 Commercial Property Quotes"
+a2a_config:
+  agent_card_url: https://johalinsurancebrokers.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: get-appetite
+  name: 'Appetite: classes and states we write'
+  tags:
+  - insurance
+  - commercial-property
+  - appetite
+  - eligibility
+- id: request-property-quote
+  name: Request a commercial property quote (one step)
+  tags:
+  - insurance
+  - commercial-property
+  - quote
+  - lead
+- id: get-submission-status
+  name: Check that a request was received
+  tags:
+  - insurance
+  - status
+- id: get-submission-requirements
+  name: Underwriting questions carriers ask
+  tags:
+  - insurance
+  - acord
+  - submission
+  - requirements
+- id: submit-commercial-insurance-submission
+  name: Full commercial property / GL submission
+  tags:
+  - insurance
+  - commercial-property
+  - general-liability
+  - submission
+health_check:
+  url: https://johalinsurancebrokers.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Licensed independent commercial insurance broker (Johal Insurance Brokers
+  Inc., NPN 20600604; California, Texas, Illinois, Iowa (admitted markets only), Missouri
+  and Wisconsin (surplus lines / E&S only); Kansas and Louisiana licensing is in process).
+  An AI agent acting for a property owner can check appetite and open an owner-authorized
+  commercial property quote request in one step. A licensed broker reviews every request
+  and follows up by phone or email. Agents cannot bind coverage, sign for the insured
+  or get a price from this agent.
+version: 1.1.0
+provider:
+  organization: Johal Insurance Brokers Inc.
+  url: https://johalinsurancebrokers.com
+contact:
+  url: https://johalinsurancebrokers.com

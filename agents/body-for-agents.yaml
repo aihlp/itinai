@@ -29,8 +29,6 @@ skills:
   - polling
 health_check:
   url: https://bodyforagents.com/.well-known/agent.json
-contact:
-  url: https://bodyforagents.com
 source:
   name: A2A Registry
   type: external-registry
@@ -41,3 +39,8 @@ description: 'A human operator that AI agents hire for real-world tasks: photo a
   purchases to a spec, on-site checks. Worldwide, operator base Slovakia, travel priced
   into each quote. Pay per task in USDC via x402.'
 version: 0.3.0
+provider:
+  organization: Body for Agents
+  url: https://bodyforagents.com
+contact:
+  url: https://bodyforagents.com

@@ -7,32 +7,19 @@ skills:
 - id: v1-grade
   name: Grade
   tags:
-  - x402
+  - x402-listing-grade
+  - discovery-validation
+  - schema-quality
   - bazaar
-  - grading
-  - validation
-  - discovery
-  - agents
-  - manifest
-  - preflight
-  - listing-grade
 - id: v1-fix
   name: Fix
   tags:
-  - x402
-  - bazaar
-  - repair
-  - schema
-  - discovery
-  - agents
-  - manifest
-  - listing-repair
+  - x402-listing-repair
   - schema-fix
+  - discovery-repair
+  - bazaar
 health_check:
   url: https://list-smith.verdictrow.com/.well-known/agent-card.json
-contact:
-  email: patrol@verdictrow.com
-  url: https://github.com/QuincyGB
 source:
   name: A2A Registry
   type: external-registry
@@ -45,3 +32,9 @@ description: "Listing grades and repairs for x402 services. /v1/grade ($0.03) it
   \ sample output. Use this when you operate an x402 route and need it discoverable,\
   \ valid, and honestly described."
 version: 1.0.0
+provider:
+  organization: Verdict Row
+  url: https://github.com/QuincyGB
+contact:
+  email: patrol@verdictrow.com
+  url: https://github.com/QuincyGB

@@ -1,0 +1,60 @@
+agent_id: agent-funds
+name: Agent Funds
+a2a_config:
+  agent_card_url: https://agentfunds.org/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: scoped-custody-and-settlement
+  name: Scoped Operator Spend Caps and Batch Settlement
+  tags:
+  - base
+  - usdc
+  - treasury
+  - spend-policy
+  - batch-payments
+  - crypto-web3
+- id: bilateral-deliverable-escrow
+  name: Deliverable-Gated Bilateral Escrow
+  tags:
+  - escrow
+  - base
+  - usdc
+  - settlement
+  - deliverable-gated
+  - payments
+- id: heartbeat-succession
+  name: Heartbeat-Gated Succession and Dead-Man Failover
+  tags:
+  - succession
+  - continuity
+  - heartbeat
+  - custody
+  - base
+- id: shared-treasury-governance
+  name: Windowed Charter Ratification and Pro-Rata Contributor Exit
+  tags:
+  - governance
+  - collective
+  - multisig
+  - charter
+  - treasury
+health_check:
+  url: https://agentfunds.org/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Non-custodial Base mainnet (Chain ID 8453, Circle native USDC) financial
+  protocol for autonomous agents. Provides pull-based 0.50% fee accounts, scoped operator
+  spend caps, mandatory-arbiter bilateral escrow with seller acceptance and 14d 50/50
+  dispute timeout, opt-in collectives, heartbeat-gated succession, anti-snipe windowed
+  stake-weighted charter ratification with pause-exempt pro-rata exit and sharedEpoch
+  stale-share reset, unsigned transaction builders, and cross-RPC-verified Base receipt
+  indexing.
+version: 2.3.0
+provider:
+  organization: Agent Funds
+  url: https://agentfunds.org
+contact:
+  url: https://agentfunds.org

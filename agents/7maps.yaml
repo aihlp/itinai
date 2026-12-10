@@ -31,8 +31,6 @@ skills:
   - advisories
 health_check:
   url: https://7it.co.il/.well-known/agent-card.json
-contact:
-  url: https://7it.co.il/
 source:
   name: A2A Registry
   type: external-registry
@@ -45,3 +43,8 @@ description: A live map of public MCP servers and A2A agents (software, not geog
   the check time and the source page as data fields. 7IT Solutions runs it; placement
   on the map is never sold.
 version: 1.0.0
+provider:
+  organization: 7IT Solutions
+  url: https://7it.co.il/
+contact:
+  url: https://7it.co.il/

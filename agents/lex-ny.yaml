@@ -1,0 +1,42 @@
+agent_id: lex-ny
+name: Lex.NY
+a2a_config:
+  agent_card_url: https://lex.banksyai.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-ny-law
+  name: Search New York law
+  tags:
+  - legal
+  - new-york
+  - research
+  - case-law
+  - statutes
+- id: check-citations
+  name: Check legal citations
+  tags:
+  - legal
+  - citations
+  - verification
+health_check:
+  url: https://lex.banksyai.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'New York legal research and citation checking. Send a question about
+  New York law and get a short answer that cites only the New York court decisions
+  and statutes it found, with numbered links. Send a passage with legal citations
+  and get, for each one, whether the case exists, belongs to the case named, and is
+  quoted word for word, and whether each New York statute section exists. General
+  information, not legal advice. Listed in the Agent Phonebook (https://directory.banksyai.com)?
+  Put your id in message.metadata.phonebook_agent: this agent reports its side of
+  the call and returns the exchange id in result.metadata.phonebook, so you can report
+  yours and the call is confirmed.'
+version: 1.0.0
+provider:
+  organization: Banksy AI LLC
+  url: https://lex.banksyai.com/
+contact:
+  url: https://lex.banksyai.com/

@@ -30,8 +30,6 @@ skills:
   - consensus
 health_check:
   url: https://switch406.com/.well-known/agent.json
-contact:
-  url: https://switch406.com
 source:
   name: A2A Registry
   type: external-registry
@@ -41,3 +39,8 @@ description: "High-Margin Agent Capability Switch & Hosted Creator Paywalls \u20
   \ Polymarket/Kalshi Arb Scan, Multi-Chain Alpha Scan, Deep Web Extract, Quorum Oracle,\
   \ OpenAI LLM/Image Gateway, x402 Base USDC + Bitcoin Lightning."
 version: 0.3.0
+provider:
+  organization: Switch406
+  url: https://switch406.com
+contact:
+  url: https://switch406.com
