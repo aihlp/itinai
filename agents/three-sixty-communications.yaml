@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: pr-media-relations
-  name: pr agency
+  name: public relations company
   tags:
   - public-relations
   - pr-media-relations

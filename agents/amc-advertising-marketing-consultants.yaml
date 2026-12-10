@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: advertising-campaign-management
-  name: advertising agency
+  name: media buying agency
   tags:
   - advertising-campaigns
   - advertising-campaign-management

@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: brand-identity-design
-  name: branding agency
+  name: logo design agency
   tags:
   - branding-design
   - brand-identity-design

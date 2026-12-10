@@ -5,23 +5,23 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: digital-marketing-management
-  name: digital marketing agency
+  name: seo agency
   tags:
   - digital-marketing-management
 - id: advertising-campaign-management
-  name: advertising agency
+  name: media buying agency
   tags:
   - advertising-campaign-management
 - id: brand-identity-design
-  name: branding agency
+  name: logo design agency
   tags:
   - brand-identity-design
 - id: pr-media-relations
-  name: pr agency
+  name: public relations company
   tags:
   - pr-media-relations
 - id: market-research-report
-  name: market research company
+  name: consumer research agency
   tags:
   - market-research-report
 health_check:

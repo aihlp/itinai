@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: market-research-report
-  name: market research company
+  name: consumer research agency
   tags:
   - market-research
   - market-research-report
