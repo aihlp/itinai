@@ -30,11 +30,10 @@ skills:
   tags:
   - accounting
   - tax
+  - corporate-tax
   - singapore
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/singapore-accounting/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/singapore-accounting
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -43,3 +42,8 @@ source:
 description: 'Bookkeeping and accounting and tax services from accounting firms in
   Singapore: the firm proposes its fee, you confirm.'
 version: 1.0.0
+provider:
+  organization: Singapore Accounting
+  url: https://api.ha2ah.com/singapore-accounting
+contact:
+  url: https://api.ha2ah.com/singapore-accounting

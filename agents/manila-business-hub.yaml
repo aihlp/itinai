@@ -21,8 +21,6 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/manila-business/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/manila-business
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -31,3 +29,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Manila Business Hub
+  url: https://api.ha2ah.com/manila-business
+contact:
+  url: https://api.ha2ah.com/manila-business

@@ -1,0 +1,57 @@
+agent_id: vladimir-dyachkov-ph-d
+name: Vladimir Dyachkov, Ph.D.
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/dyachkov/agents/vladimir-dyachkov-ph-d/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: product-development
+  name: Product development
+  tags:
+  - product-development
+- id: market-research
+  name: Market research
+  tags:
+  - market-research
+- id: marketing-outreach
+  name: Marketing outreach
+  tags:
+  - marketing-outreach
+- id: ai-automation
+  name: AI automation
+  tags:
+  - ai-automation
+- id: agent-economy-readiness
+  name: Agent-economy readiness
+  tags:
+  - agent-economy-readiness
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/dyachkov/agents/vladimir-dyachkov-ph-d/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/dyachkov/llms.txt
+  external_id: ''
+description: 'CMO and marketing product owner: product development, market research,
+  marketing outreach, AI automation, agent-economy readiness'
+version: 1.0.0
+provider:
+  organization: Expert
+  url: https://ha2ah.com/dyachkov
+contact:
+  url: https://ha2ah.com/dyachkov

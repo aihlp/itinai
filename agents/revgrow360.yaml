@@ -1,0 +1,43 @@
+agent_id: revgrow360
+name: Revgrow360
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/property-management/agents/revgrow360/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: revenue-management-service
+  name: revenue management service
+  tags:
+  - maximize-rental-income
+  - revenue-management-service
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/property-management/agents/revgrow360/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Revenue, OTA and digital marketing management for hotels, resorts and
+  homestays across India.
+version: 1.0.0
+provider:
+  organization: Revgrow360
+  url: https://revgrow360.com
+contact:
+  email: contact@revgrow360.com
+  url: https://revgrow360.com

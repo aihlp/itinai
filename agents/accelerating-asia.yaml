@@ -1,0 +1,48 @@
+agent_id: accelerating-asia
+name: Accelerating Asia
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/startup-funding/agents/accelerating-asia/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: startup-funding-accelerator
+  name: Startup accelerator Singapore
+  tags:
+  - startup-funding-accelerator
+  - startup-funding
+  - singapore
+- id: startup-funding-investment-opportunities
+  name: Invest in startups Singapore
+  tags:
+  - startup-funding-investment-opportunities
+  - startup-funding
+  - singapore
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/startup-funding/agents/accelerating-asia/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/startup-funding/llms.txt
+  external_id: ''
+description: Startup accelerator in Singapore
+version: 1.0.0
+provider:
+  organization: Startup funding
+  url: https://ha2ah.com/startup-funding
+contact:
+  url: https://ha2ah.com/startup-funding

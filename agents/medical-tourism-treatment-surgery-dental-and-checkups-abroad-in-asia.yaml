@@ -1,0 +1,70 @@
+agent_id: medical-tourism-treatment-surgery-dental-and-checkups-abroad-in-asia
+name: "Medical tourism \u2014 treatment, surgery, dental and checkups abroad in Asia"
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/medical-tourism/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: orthopedic-surgery-package
+  name: Orthopedic Surgery Package Abroad
+  tags:
+  - orthopedic-surgery-package
+- id: cardiac-surgery-package
+  name: Cardiac Surgery Package Abroad
+  tags:
+  - cardiac-surgery-package
+- id: general-surgery-package
+  name: General Surgery Package Abroad
+  tags:
+  - general-surgery-package
+- id: dental-implant-package
+  name: Dental Implant Package Abroad
+  tags:
+  - dental-implant-package
+- id: full-mouth-restoration-package
+  name: Full Mouth Restoration Package Abroad
+  tags:
+  - full-mouth-restoration-package
+- id: cosmetic-dentistry-package
+  name: Cosmetic Dentistry Package Abroad
+  tags:
+  - cosmetic-dentistry-package
+- id: executive-checkup-package
+  name: Executive Health Checkup Package
+  tags:
+  - executive-checkup-package
+- id: full-body-screening-package
+  name: Full Body Screening Package
+  tags:
+  - full-body-screening-package
+- id: cancer-screening-package
+  name: Cancer Screening Package Abroad
+  tags:
+  - cancer-screening-package
+- id: ivf-cycle-package
+  name: IVF Cycle Package Abroad
+  tags:
+  - ivf-cycle-package
+- id: egg-freezing-package
+  name: Egg Freezing Package Abroad
+  tags:
+  - egg-freezing-package
+- id: fertility-consultation-package
+  name: Fertility Treatment Package Abroad
+  tags:
+  - fertility-consultation-package
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/medical-tourism/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: Find a provider or a product across every vertical of this hub and order
+  it. Ask in your own words.
+version: 1.0.0
+provider:
+  organization: "Medical tourism \u2014 treatment, surgery, dental and checkups abroad\
+    \ in Asia"
+  url: https://api.ha2ah.com/medical-tourism
+contact:
+  url: https://api.ha2ah.com/medical-tourism

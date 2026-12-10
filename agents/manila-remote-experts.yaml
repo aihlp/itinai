@@ -20,8 +20,6 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/manila-experts/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/manila-experts
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -30,3 +28,8 @@ source:
 description: Browse this catalog and order. Ask in your own words; the order asks
   for anything it needs.
 version: 1.0.0
+provider:
+  organization: Manila Remote Experts
+  url: https://api.ha2ah.com/manila-experts
+contact:
+  url: https://api.ha2ah.com/manila-experts

@@ -1,0 +1,43 @@
+agent_id: sleepy-bear-group
+name: Sleepy Bear Group
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/property-management/agents/sleepy-bear-group/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: short-term-rental-management-service
+  name: short term rental management service
+  tags:
+  - vacation-rental-management
+  - short-term-rental-management-service
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/property-management/agents/sleepy-bear-group/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Short-stay rental management and revenue optimisation for landlords in
+  Malaysia.
+version: 1.0.0
+provider:
+  organization: Sleepy Bear Group
+  url: https://www.sleepybeargroup.com
+contact:
+  email: corporate@sleepybeargroup.com
+  url: https://www.sleepybeargroup.com

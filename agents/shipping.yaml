@@ -1,0 +1,84 @@
+agent_id: shipping
+name: Shipping
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/shipping/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: shipping-singapore-indonesia
+  name: shipping singapore to indonesia
+  tags:
+  - shipping-singapore-indonesia
+  - order
+- id: shipping-singapore-malaysia
+  name: shipping singapore to malaysia
+  tags:
+  - shipping-singapore-malaysia
+  - order
+- id: shipping-singapore-china
+  name: shipping singapore to china
+  tags:
+  - shipping-singapore-china
+  - order
+- id: shipping-singapore-philippines
+  name: shipping singapore to philippines
+  tags:
+  - shipping-singapore-philippines
+  - order
+- id: shipping-singapore-thailand
+  name: shipping singapore to thailand
+  tags:
+  - shipping-singapore-thailand
+  - order
+- id: shipping-hong-kong-singapore
+  name: hong kong to singapore shipping
+  tags:
+  - shipping-hong-kong-singapore
+  - order
+- id: find
+  name: Find shipping offers
+  tags:
+  - search
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+- id: receive-requests
+  name: Get shipping clients for your firm
+  tags:
+  - provider
+  - shipping-singapore-indonesia
+  - shipping-singapore-malaysia
+  - shipping-singapore-china
+  - shipping-singapore-philippines
+  - shipping-singapore-thailand
+  - shipping-hong-kong-singapore
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/shipping/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: 'Shipping: The goods moved from the pickup address in Singapore to the
+  delivery address in Indonesia, by the mode agreed; The goods moved from the pickup
+  address in Singapore to the delivery address in Malaysia, by the mode agreed; The
+  goods moved from the pickup address in Singapore to the delivery address in China,
+  by the mode agreed; The goods moved from the pickup address in Singapore to the
+  delivery address in the Philippines, by the mode agreed; The goods moved from the
+  pickup address in Singapore to the delivery address in Thailand, by the mode agreed;
+  The goods moved from the pickup address in Hong Kong to the delivery address in
+  Singapore, by the mode agreed. Clients order a standard deal; a verified firm proposes
+  price and lead time, both confirm. Firms that deliver it receive the client requests.
+  The firm''s quoted price is final once both confirm; the network takes a share of
+  actual sales, its rate not set.'
+version: 1.0.0
+provider:
+  organization: Shipping
+  url: https://api.ha2ah.com/shipping
+contact:
+  url: https://api.ha2ah.com/shipping

@@ -1,0 +1,42 @@
+agent_id: setup-limited-599aeae1
+name: "\u958B\u6709\u9650\u516C\u53F8 Setup Limited"
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/company-secretary/agents/setup-limited/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-secretary-hong-kong
+  name: Company secretary services Hong Kong
+  tags:
+  - company-secretary-hong-kong
+  - company-secretary
+  - hong-kong
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/company-secretary/agents/setup-limited/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/company-secretary/llms.txt
+  external_id: ''
+description: Company secretary services Hong Kong
+version: 1.0.0
+provider:
+  organization: Company Secretary
+  url: https://ha2ah.com/company-secretary
+contact:
+  url: https://ha2ah.com/company-secretary
