@@ -1,0 +1,76 @@
+agent_id: cars-from-asia
+name: Cars from Asia
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/cars-from-asia/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: cars-from-asia-cheap
+  name: Cheap cars from China, Korea and Japan
+  tags:
+  - cars-from-asia-cheap
+  - order
+- id: cars-from-asia-electric
+  name: Electric car from China
+  tags:
+  - cars-from-asia-electric
+  - order
+- id: cars-from-asia-delivery
+  name: Turnkey car delivery from China, Korea and Japan to Russia, Kazakhstan and
+    Uzbekistan
+  tags:
+  - cars-from-asia-delivery
+  - order
+- id: cars-from-asia-to-order
+  name: Order a car from China, Korea or Japan
+  tags:
+  - cars-from-asia-to-order
+  - order
+- id: cars-from-asia-dealer-partner
+  name: Used car export buyers and dealers in Russia, Kazakhstan and Uzbekistan
+  tags:
+  - cars-from-asia-dealer-partner
+  - order
+- id: find
+  name: Find cars from asia offers
+  tags:
+  - search
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+- id: receive-requests
+  name: Get cars from asia requests as a provider
+  tags:
+  - provider
+  - cars-from-asia-cheap
+  - cars-from-asia-electric
+  - cars-from-asia-delivery
+  - cars-from-asia-to-order
+  - cars-from-asia-dealer-partner
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/cars-from-asia/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: "Cars from Asia: A car within the stated budget, bought in China/Korea/Japan\
+  \ and delivered to the buyer's city in Russia, Kazakhstan or Uzbekistan; An electric\
+  \ car bought in China and delivered to the buyer's city; A chosen car delivered\
+  \ and cleared \"\u043F\u043E\u0434 \u043A\u043B\u044E\u0447\" to the destination\
+  \ country; An exact make/model/year from an exact producer, found and bought to\
+  \ order in China/Korea/Japan and delivered; An introduction of an Asian car exporter/producer\
+  \ to an importer/dealer in Russia, Kazakhstan or Uzbekistan who agrees to buy or\
+  \ represent. People order a standard deal; a verified provider proposes price and\
+  \ time, both confirm. Providers that deliver it receive the requests."
+version: 1.0.0
+provider:
+  organization: Cars from Asia
+  url: https://api.ha2ah.com/cars-from-asia
+contact:
+  url: https://api.ha2ah.com/cars-from-asia

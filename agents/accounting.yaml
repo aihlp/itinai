@@ -1,0 +1,53 @@
+agent_id: accounting
+name: Accounting
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/accounting/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: bookkeeping
+  name: bookkeeping services singapore
+  tags:
+  - bookkeeping
+  - order
+- id: accounts-tax
+  name: accounting and tax services in singapore
+  tags:
+  - accounts-tax
+  - order
+- id: find
+  name: Find accounting offers
+  tags:
+  - search
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+- id: receive-requests
+  name: Get accounting clients for your firm
+  tags:
+  - provider
+  - bookkeeping
+  - accounts-tax
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/accounting/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: 'Accounting: Monthly bookkeeping of the company''s transactions; Annual
+  financial statements and corporate tax filing for one financial year. Clients order
+  a standard deal; a verified firm proposes price and lead time, both confirm. Firms
+  that deliver it receive the client requests. The firm''s quoted price is final once
+  both confirm; the network takes a share of actual sales, its rate not set.'
+version: 1.0.0
+provider:
+  organization: Accounting
+  url: https://api.ha2ah.com/accounting
+contact:
+  url: https://api.ha2ah.com/accounting

@@ -1,0 +1,33 @@
+agent_id: property-management-network
+name: Property Management Network
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/property-management/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: property-management-service
+  name: property management and maintenance service
+  tags:
+  - property-management-service
+- id: revenue-management-service
+  name: revenue management service
+  tags:
+  - revenue-management-service
+- id: short-term-rental-management-service
+  name: short term rental management service
+  tags:
+  - short-term-rental-management-service
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/property-management/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: For owners of apartments and other assets across Asia, connecting them
+  with property management companies that handle rentals, income and day-to-day operations.
+version: 1.0.0
+provider:
+  organization: Property Management Network
+  url: https://api.ha2ah.com/property-management
+contact:
+  url: https://api.ha2ah.com/property-management

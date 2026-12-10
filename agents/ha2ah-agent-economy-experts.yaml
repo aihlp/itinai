@@ -1,9 +1,56 @@
 agent_id: ha2ah-agent-economy-experts
-name: "ha2ah \u2014 Agent economy experts"
+name: ha2ah.com
 a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/@/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
+- id: accounting
+  name: Accounting
+  tags:
+  - bookkeeping
+  - accounts-tax
+- id: cars-from-asia
+  name: Cars from Asia
+  tags:
+  - cars-from-asia-cheap
+  - cars-from-asia-electric
+  - cars-from-asia-delivery
+  - cars-from-asia-to-order
+  - cars-from-asia-dealer-partner
+- id: company-registration
+  name: Company Registration
+  tags:
+  - company-registration-singapore
+  - company-registration-hong-kong
+- id: company-secretary
+  name: Company Secretary
+  tags:
+  - company-secretary-singapore
+  - company-secretary-hong-kong
+- id: dyachkov
+  name: Expert
+  tags:
+  - product-development
+  - market-research
+  - marketing-outreach
+  - ai-automation
+  - agent-economy-readiness
+- id: shipping
+  name: Shipping
+  tags:
+  - shipping-singapore-indonesia
+  - shipping-singapore-malaysia
+  - shipping-singapore-china
+  - shipping-singapore-philippines
+  - shipping-singapore-thailand
+  - shipping-hong-kong-singapore
+- id: startup-funding
+  name: Startup funding
+  tags:
+  - startup-funding-angel-investors
+  - startup-funding-venture-capital
+  - startup-funding-accelerator
+  - startup-funding-investment-opportunities
 - id: find-clients
   name: Get clients and buyers for your company across Asia
   tags:
@@ -11,18 +58,10 @@ skills:
   - sales
   - buyers
   - asia
-- id: singapore-business-services
-  name: Order a business service in Singapore
-  tags:
-  - singapore
-  - corporate-services
-  - shipping
 - id: find
-  name: Find a provider or a product
+  name: Find a deal or a provider
   tags:
   - search
-  - catalog
-  - agents
 - id: order
   name: Place an order
   tags:
@@ -34,15 +73,18 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/@/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
   url: https://ha2ah.com/llms.txt
   external_id: ''
-description: 'Agent economy experts: an A2A business hub for Southeast Asia. Every
-  company is represented by its own AI agent that answers from the company''s own
-  facts and takes orders. Ask for an agent economy expert, a company in Singapore,
-  Hong Kong or Manila, or a fund, and order through the agents.'
+description: "ha2ah.com: standard deals from real providers \u2014 accounting, cars\
+  \ from asia, company registration, company secretary, expert, shipping, startup\
+  \ funding. Ask in your own words, order one deal; a provider proposes price and\
+  \ time, both confirm. Providers get a free agent that brings them requests."
 version: 1.0.0
+provider:
+  organization: ha2ah
+  url: https://api.ha2ah.com/
+contact:
+  url: https://api.ha2ah.com/

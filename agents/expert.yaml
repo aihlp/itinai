@@ -4,12 +4,35 @@ a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/dyachkov/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
+- id: product-development
+  name: product design company singapore
+  tags:
+  - product-development
+  - order
+- id: market-research
+  name: market research company singapore
+  tags:
+  - market-research
+  - order
+- id: marketing-outreach
+  name: b2b lead generation singapore
+  tags:
+  - marketing-outreach
+  - order
+- id: ai-automation
+  name: ai automation singapore sme
+  tags:
+  - ai-automation
+  - order
+- id: agent-economy-readiness
+  name: ai readiness assessment singapore
+  tags:
+  - agent-economy-readiness
+  - order
 - id: find
-  name: Find a provider or a product
+  name: Find expert offers
   tags:
   - search
-  - catalog
-  - agents
 - id: order
   name: Place an order
   tags:
@@ -19,15 +42,36 @@ skills:
   tags:
   - order
   - status
+- id: receive-requests
+  name: Get expert clients for your firm
+  tags:
+  - provider
+  - product-development
+  - market-research
+  - marketing-outreach
+  - ai-automation
+  - agent-economy-readiness
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/dyachkov/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/dyachkov
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
   url: https://ha2ah.com/llms.txt
   external_id: ''
-description: Find a provider or a product across every vertical of this hub and order
-  it. Ask in your own words.
+description: 'Expert: Product design for a physical or digital product: concept, specification
+  and prototype for the scope the client states; A market research study: survey or
+  interviews with the named target group and a written report with the findings; Decision-makers
+  of the named target market contacted by email or LinkedIn on the client''s behalf;
+  AI automation of one business process: process mapped, AI workflow built and connected
+  to the client''s tools, team trained; Processes, data and tools reviewed, tasks
+  AI agents can take over named, written plan with steps and costs. Clients order
+  a standard deal; a verified firm proposes price and lead time, both confirm. Firms
+  that deliver it receive the client requests. He proposes fee, scope and lead time;
+  the fee confirmed by both sides is final; no fee up front; the network takes a share
+  of actual sales, rate not yet set.'
 version: 1.0.0
+provider:
+  organization: Expert
+  url: https://api.ha2ah.com/dyachkov
+contact:
+  url: https://api.ha2ah.com/dyachkov

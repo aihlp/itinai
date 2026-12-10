@@ -1,0 +1,61 @@
+agent_id: home-renovation
+name: Home renovation
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/home-renovation/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: full-house-renovation
+  name: Full house renovation
+  tags:
+  - full-house-renovation
+- id: condo-full-renovation
+  name: Condo full renovation
+  tags:
+  - condo-full-renovation
+- id: pre-move-in-renovation
+  name: Pre-move-in renovation
+  tags:
+  - pre-move-in-renovation
+- id: kitchen-remodel
+  name: Kitchen remodel
+  tags:
+  - kitchen-remodel
+- id: bathroom-renovation
+  name: Bathroom renovation
+  tags:
+  - bathroom-renovation
+- id: kitchen-bathroom-combo-remodel
+  name: Kitchen and bathroom combo remodel
+  tags:
+  - kitchen-bathroom-combo-remodel
+- id: interior-painting
+  name: Interior painting
+  tags:
+  - interior-painting
+- id: condo-wall-finishing
+  name: Condo wall finishing
+  tags:
+  - condo-wall-finishing
+- id: electrical-rewiring-repair
+  name: Electrical rewiring repair
+  tags:
+  - electrical-rewiring-repair
+- id: plumbing-leak-repair
+  name: Plumbing leak repair
+  tags:
+  - plumbing-leak-repair
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/home-renovation/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: Find a provider or a product across every vertical of this hub and order
+  it. Ask in your own words.
+version: 1.0.0
+provider:
+  organization: Home renovation
+  url: https://api.ha2ah.com/home-renovation
+contact:
+  url: https://api.ha2ah.com/home-renovation

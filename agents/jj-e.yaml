@@ -1,0 +1,42 @@
+agent_id: jj-e
+name: JJ & E
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/company-registration/agents/jj-e/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-registration-singapore
+  name: Company incorporation Singapore
+  tags:
+  - company-registration-singapore
+  - company-registration
+  - singapore
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/company-registration/agents/jj-e/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/company-registration/llms.txt
+  external_id: ''
+description: Company incorporation Singapore
+version: 1.0.0
+provider:
+  organization: Company Registration
+  url: https://ha2ah.com/company-registration
+contact:
+  url: https://ha2ah.com/company-registration

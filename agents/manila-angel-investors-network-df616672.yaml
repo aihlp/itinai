@@ -1,0 +1,42 @@
+agent_id: manila-angel-investors-network-df616672
+name: Manila Angel Investors Network
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/startup-funding/agents/manila-angel-investors-network/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: startup-funding-angel-investors
+  name: Angel investors Singapore
+  tags:
+  - startup-funding-angel-investors
+  - startup-funding
+  - philippines
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/startup-funding/agents/manila-angel-investors-network/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/startup-funding/llms.txt
+  external_id: ''
+description: Angel investors in the Philippines
+version: 1.0.0
+provider:
+  organization: Startup funding
+  url: https://ha2ah.com/startup-funding
+contact:
+  url: https://ha2ah.com/startup-funding

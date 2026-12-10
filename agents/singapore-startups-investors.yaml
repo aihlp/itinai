@@ -4,6 +4,24 @@ a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/singapore-ventures/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
+- id: angel-investors-singapore
+  name: Angel investors Singapore
+  tags:
+  - investors
+  - angel
+  - fundraising
+- id: find-investors-singapore
+  name: How to find investors in Singapore
+  tags:
+  - investors
+  - venture-capital
+  - fundraising
+- id: deep-tech-investors-singapore
+  name: Deep tech investors Singapore
+  tags:
+  - investors
+  - deep-tech
+  - fundraising
 - id: find
   name: Find a provider or a product
   tags:
@@ -21,8 +39,6 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/singapore-ventures/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/singapore-ventures
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -31,3 +47,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Singapore Startups & Investors
+  url: https://api.ha2ah.com/singapore-ventures
+contact:
+  url: https://api.ha2ah.com/singapore-ventures

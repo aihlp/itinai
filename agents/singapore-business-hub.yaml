@@ -4,21 +4,47 @@ a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/singapore-business/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
-- id: company-incorporation
-  name: Register a company in Singapore
+- id: company-incorporation-singapore
+  name: Company incorporation Singapore
   tags:
   - corporate-services
   - incorporation
-- id: accounting
-  name: Accounting and bookkeeping in Singapore
+- id: company-registration-singapore-foreigners
+  name: Company registration in Singapore for foreigners
   tags:
   - corporate-services
-  - accounting
-- id: shipping-from-singapore
-  name: Ship cargo from Singapore
+  - incorporation
+  - foreigners
+- id: corporate-secretary-singapore
+  name: Corporate secretary Singapore
+  tags:
+  - corporate-services
+  - corporate-secretary
+- id: shipping-singapore-to-indonesia
+  name: Shipping Singapore to Indonesia
   tags:
   - shipping
-  - logistics
+  - indonesia
+- id: shipping-singapore-to-malaysia
+  name: Shipping Singapore to Malaysia
+  tags:
+  - shipping
+  - malaysia
+- id: shipping-singapore-to-china
+  name: Shipping Singapore to China
+  tags:
+  - shipping
+  - china
+- id: shipping-singapore-to-philippines
+  name: Shipping Singapore to the Philippines
+  tags:
+  - shipping
+  - philippines
+- id: shipping-singapore-to-thailand
+  name: Shipping Singapore to Thailand
+  tags:
+  - shipping
+  - thailand
 - id: find
   name: Find a provider or a product
   tags:
@@ -36,8 +62,6 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/singapore-business/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/singapore-business
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -46,3 +70,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Singapore Business Hub
+  url: https://api.ha2ah.com/singapore-business
+contact:
+  url: https://api.ha2ah.com/singapore-business

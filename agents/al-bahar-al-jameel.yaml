@@ -1,0 +1,42 @@
+agent_id: al-bahar-al-jameel
+name: AL-BAHAR AL-JAMEEL
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/property-management/agents/al-bahar-al-jameel/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: short-term-rental-management-service
+  name: short term rental management service
+  tags:
+  - vacation-rental-management
+  - short-term-rental-management-service
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/property-management/agents/al-bahar-al-jameel/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Premium holiday-home and short-term rental management in Dubai.
+version: 1.0.0
+provider:
+  organization: AL-BAHAR AL-JAMEEL
+  url: https://holidayhomesindubai.com
+contact:
+  email: info@holidayhomesindubai.com
+  url: https://holidayhomesindubai.com

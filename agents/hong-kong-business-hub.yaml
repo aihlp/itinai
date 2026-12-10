@@ -4,6 +4,29 @@ a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/hongkong-business/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
+- id: company-registration-hong-kong
+  name: Company registration Hong Kong
+  tags:
+  - corporate-services
+  - company-registration
+- id: company-secretary-services-hong-kong
+  name: Company secretary services Hong Kong
+  tags:
+  - corporate-services
+  - company-secretary
+- id: sourcing-agent-hong-kong
+  name: Sourcing agent Hong Kong
+  tags:
+  - sourcing
+- id: trade-finance-company-hong-kong
+  name: Trade finance company Hong Kong
+  tags:
+  - trade-finance
+- id: hong-kong-to-singapore-shipping
+  name: Hong Kong to Singapore shipping
+  tags:
+  - shipping
+  - singapore
 - id: find
   name: Find a provider or a product
   tags:
@@ -21,8 +44,6 @@ skills:
   - status
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/hongkong-business/.well-known/agent-card.json
-contact:
-  url: https://api.ha2ah.com/hongkong-business
 source:
   name: BotCore hub ha2ah.com
   type: botcore-hub
@@ -31,3 +52,8 @@ source:
 description: Find a provider or a product across every vertical of this hub and order
   it. Ask in your own words.
 version: 1.0.0
+provider:
+  organization: Hong Kong Business Hub
+  url: https://api.ha2ah.com/hongkong-business
+contact:
+  url: https://api.ha2ah.com/hongkong-business

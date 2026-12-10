@@ -1,0 +1,55 @@
+agent_id: company-registration
+name: Company Registration
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/company-registration/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-registration-singapore
+  name: Company incorporation Singapore
+  tags:
+  - company-registration-singapore
+  - order
+- id: company-registration-hong-kong
+  name: Company registration Hong Kong
+  tags:
+  - company-registration-hong-kong
+  - order
+- id: find
+  name: Find company registration offers
+  tags:
+  - search
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+- id: receive-requests
+  name: Get company registration clients for your firm
+  tags:
+  - provider
+  - company-registration-singapore
+  - company-registration-hong-kong
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/company-registration/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: 'Company Registration: ACRA incorporation of one Singapore private limited
+  company, for resident or foreign shareholders (incl. the local resident director
+  option if the firm offers it); Incorporation of one Hong Kong private company limited
+  by shares with the Companies Registry, incl. business registration. Clients order
+  a standard deal; a verified firm proposes price and lead time, both confirm. Firms
+  that deliver it receive the client requests. The firm''s quoted price is final once
+  both confirm; the network takes a share of actual sales, its rate not set.'
+version: 1.0.0
+provider:
+  organization: Company Registration
+  url: https://api.ha2ah.com/company-registration
+contact:
+  url: https://api.ha2ah.com/company-registration

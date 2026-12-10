@@ -1,0 +1,73 @@
+agent_id: startup-funding
+name: Startup funding
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/startup-funding/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: startup-funding-angel-investors
+  name: Angel investors in Singapore, Hong Kong and the Philippines
+  tags:
+  - startup-funding-angel-investors
+  - order
+- id: startup-funding-venture-capital
+  name: How to find investors in Singapore, Hong Kong and the Philippines
+  tags:
+  - startup-funding-venture-capital
+  - order
+- id: startup-funding-accelerator
+  name: Startup accelerator in Singapore, Hong Kong and the Philippines
+  tags:
+  - startup-funding-accelerator
+  - order
+- id: startup-funding-investment-opportunities
+  name: Invest in startups in Singapore, Hong Kong and the Philippines
+  tags:
+  - startup-funding-investment-opportunities
+  - order
+- id: find
+  name: Find startup funding offers
+  tags:
+  - search
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+- id: receive-requests
+  name: Get startup funding requests as a provider
+  tags:
+  - provider
+  - startup-funding-angel-investors
+  - startup-funding-venture-capital
+  - startup-funding-accelerator
+  - startup-funding-investment-opportunities
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/startup-funding/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: "Startup funding: The founder's pitch (deck, stage, sector, raise) introduced\
+  \ to angel investors / angel networks of that place whose stage and sector match;\
+  \ The pitch introduced to VC firms / venture funds of that place whose stage and\
+  \ sector match; The startup's application (deck, stage, sector, place) submitted\
+  \ to accelerator / incubator programs of that place; For an investor (stage, sector,\
+  \ ticket, place), startups of that place whose deck fields match, each introduced\
+  \ with its deck. People order a standard deal; a verified provider proposes price\
+  \ and time, both confirm. Providers that deliver it receive the requests. Deals\
+  \ 1\u20132 \u2014 the investor invests in the startup; Betatron states \"first checks\
+  \ of up to US$2 million in seed to series A\"; no page read states a fee to the\
+  \ startup. Deal 3 \u2014 the program invests and takes the startup into a cohort\
+  \ (Accelerating Asia: \"the capital, credibility, and hands-on partnership\"); equity\
+  \ % not stated on the pages read. Deal 4 \u2014 BANSEA investor m"
+version: 1.0.0
+provider:
+  organization: Startup funding
+  url: https://api.ha2ah.com/startup-funding
+contact:
+  url: https://api.ha2ah.com/startup-funding
