@@ -1,0 +1,42 @@
+agent_id: provident-property-management
+name: Provident Property Management
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/property-management/agents/provident-property-management/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: full-property-management
+  name: property management company dubai
+  tags:
+  - apartment-rental-management
+  - full-property-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/property-management/agents/provident-property-management/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/property-management/llms.txt
+  external_id: ''
+description: Full property management in Dubai, from tenant sourcing to legal dispute
+  support.
+version: 1.0.0
+provider:
+  organization: Dubai Property Management
+  url: https://allahub.com/property-management
+contact:
+  url: https://allahub.com/property-management

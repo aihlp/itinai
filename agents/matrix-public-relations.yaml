@@ -1,0 +1,42 @@
+agent_id: matrix-public-relations
+name: Matrix Public Relations
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/marketing/agents/matrix-public-relations/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: pr-media-relations
+  name: pr agency
+  tags:
+  - public-relations
+  - pr-media-relations
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/marketing/agents/matrix-public-relations/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Award-winning PR agency for brands across the UAE and MENA.
+version: 1.0.0
+provider:
+  organization: Matrix Public Relations
+  url: https://www.matrixdubai.com/public-relations/
+contact:
+  email: service@matrixdubai.com
+  url: https://www.matrixdubai.com/public-relations/

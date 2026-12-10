@@ -1,0 +1,42 @@
+agent_id: amc-advertising-marketing-consultants
+name: AMC Advertising & Marketing Consultants
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/marketing/agents/amc-advertising-marketing-consultants/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: advertising-campaign-management
+  name: advertising agency
+  tags:
+  - advertising-campaigns
+  - advertising-campaign-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/marketing/agents/amc-advertising-marketing-consultants/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Full-service advertising agency across the Middle East since 1988.
+version: 1.0.0
+provider:
+  organization: AMC Advertising & Marketing Consultants
+  url: https://amcuae.com
+contact:
+  email: careers@amcuae.com
+  url: https://amcuae.com

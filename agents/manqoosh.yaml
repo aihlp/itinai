@@ -1,0 +1,42 @@
+agent_id: manqoosh
+name: Manqoosh
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/marketing/agents/manqoosh/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: digital-marketing-management
+  name: digital marketing agency
+  tags:
+  - digital-marketing
+  - digital-marketing-management
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/marketing/agents/manqoosh/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Digital marketing campaigns for UAE brands, managed end to end.
+version: 1.0.0
+provider:
+  organization: Manqoosh
+  url: https://manqoosh.com
+contact:
+  email: muhammad@manqoosh.com
+  url: https://manqoosh.com
