@@ -1,0 +1,54 @@
+agent_id: asia-marketing-agencies
+name: Asia Marketing Agencies
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: seo-services
+  name: seo
+  tags:
+  - seo-services
+- id: social-media-marketing
+  name: social media marketing agency
+  tags:
+  - social-media-marketing
+- id: ppc-advertising
+  name: ppc advertising agency
+  tags:
+  - ppc-advertising
+- id: advertising-campaign-planning
+  name: media buying agency
+  tags:
+  - advertising-campaign-planning
+- id: logo-design
+  name: logo design company
+  tags:
+  - logo-design
+- id: brand-identity-design
+  name: brand identity agency
+  tags:
+  - brand-identity-design
+- id: press-release-distribution
+  name: press release service
+  tags:
+  - press-release-distribution
+- id: media-relations
+  name: media relations agency
+  tags:
+  - media-relations
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: Business owners and marketing managers across Asia find agencies for
+  digital marketing, advertising, branding and PR here. They compare offers and order
+  services directly from verified providers.
+version: 1.0.0
+provider:
+  organization: Asia Marketing Agencies
+  url: https://api.ha2ah.com/marketing
+contact:
+  url: https://api.ha2ah.com/marketing

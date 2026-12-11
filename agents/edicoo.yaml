@@ -1,0 +1,43 @@
+agent_id: edicoo
+name: Edicoo
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/edicoo/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: advertising-campaign-planning
+  name: media buying agency
+  tags:
+  - advertising-campaigns
+  - advertising-campaign-planning
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/edicoo/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Media, digital and influencer agency running media buying and campaign
+  planning across Iraq
+version: 1.0.0
+provider:
+  organization: Edicoo
+  url: https://edicoo.com
+contact:
+  email: info@edicoo.com
+  url: https://edicoo.com

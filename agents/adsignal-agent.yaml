@@ -1,0 +1,57 @@
+agent_id: adsignal-agent
+name: AdSignal Agent
+a2a_config:
+  agent_card_url: https://adsignal.dev/.well-known/agent.json
+  protocol_version: 1.0.0
+skills:
+- id: adsignal-quote
+  name: Adsignal Quote
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+- id: discover-ad-active-businesses
+  name: Discover Ad Active Businesses
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+- id: teardown-advertiser-funnel
+  name: Teardown Advertiser Funnel
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+- id: enrich-verified-decision-maker
+  name: Enrich Verified Decision Maker
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+- id: enrich-verified-us-mobile
+  name: Enrich Verified Us Mobile
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+- id: audit-local-rank-grid
+  name: Audit Local Rank Grid
+  tags:
+  - adsignal
+  - mcp
+  - pay-per-call
+health_check:
+  url: https://adsignal.dev/.well-known/agent.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Find local businesses actively spending money on ads right now, see what
+  their website is missing, and reach the owner.
+version: 1.0.0
+provider:
+  organization: Aussie-AI Ltd
+  url: https://adsignal.dev/
+contact:
+  url: https://adsignal.dev/

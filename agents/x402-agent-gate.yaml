@@ -1,0 +1,221 @@
+agent_id: x402-agent-gate
+name: x402-agent-gate
+a2a_config:
+  agent_card_url: https://x402-agent-gate.tychebe.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: verify-prompt-hygiene
+  name: verify_prompt_hygiene
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-package-batch
+  name: verify_package_batch
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-openapi-contract
+  name: verify_openapi_contract
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-pii-redact
+  name: verify_pii_redact
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-json-schema
+  name: verify_json_schema
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-rag-sanitize
+  name: verify_rag_sanitize
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-agent-rules
+  name: verify_agent_rules
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-dockerfile-cis
+  name: verify_dockerfile_cis
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-env-hygiene
+  name: verify_env_hygiene
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-helm-values
+  name: verify_helm_values
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-compose-cis
+  name: verify_compose_cis
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-k8s-manifest
+  name: verify_k8s_manifest
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-mcp-config
+  name: verify_mcp_config
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-llms-txt
+  name: verify_llms_txt
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-prompt-eval
+  name: verify_prompt_eval
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-supply-chain
+  name: verify_supply_chain
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-a2a-card
+  name: verify_a2a_card
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-ci-workflow
+  name: verify_ci_workflow
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-terraform-iac
+  name: verify_terraform_iac
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-robots-txt
+  name: verify_robots_txt
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-openapi-spec
+  name: verify_openapi_spec
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-signing-keys
+  name: verify_signing_keys
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-oauth-sessions
+  name: verify_oauth_sessions
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: verify-ci-registry
+  name: verify_ci_registry
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+- id: audit-rag-poisoning
+  name: audit_rag_poisoning
+  tags:
+  - security
+  - devsecops
+  - x402
+  - mcp
+  - ai-safety
+health_check:
+  url: https://x402-agent-gate.tychebe.workers.dev/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Zero-dependency deterministic AI-security & DevSecOps verification agent
+  (28 x402 Base Mainnet USDC endpoints + 29-tool Streamable HTTP MCP server).
+version: 0.26.0
+provider:
+  organization: Shipvet Labs
+  url: https://shipvet-hub.pages.dev/releases/
+contact:
+  url: https://shipvet-hub.pages.dev/releases/

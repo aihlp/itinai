@@ -1,0 +1,45 @@
+agent_id: shopgeo-agent
+name: ShopGEO Agent
+a2a_config:
+  agent_card_url: https://shopgeo.dev/.well-known/agent.json
+  protocol_version: 1.0.0
+skills:
+- id: shopgeo-quote
+  name: Shopgeo Quote
+  tags:
+  - shopgeo
+  - mcp
+  - pay-per-call
+- id: audit-chatgpt-shopping
+  name: Audit Chatgpt Shopping
+  tags:
+  - shopgeo
+  - mcp
+  - pay-per-call
+- id: audit-4engine-visibility
+  name: Audit 4Engine Visibility
+  tags:
+  - shopgeo
+  - mcp
+  - pay-per-call
+- id: run-category-brand-radar
+  name: Run Category Brand Radar
+  tags:
+  - shopgeo
+  - mcp
+  - pay-per-call
+health_check:
+  url: https://shopgeo.dev/.well-known/agent.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: See if ChatGPT, Google, Perplexity, and Gemini recommend your brand or
+  your competitors when shoppers ask what to buy.
+version: 1.0.0
+provider:
+  organization: Aussie-AI Ltd
+  url: https://shopgeo.dev/
+contact:
+  url: https://shopgeo.dev/

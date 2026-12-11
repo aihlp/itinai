@@ -70,39 +70,6 @@ skills:
   - quick
   - summary
   - analysis
-- id: service-923bc211-eb2a-4035-8605-a48d27372208
-  name: Market research brief (0.5 USD)
-  tags:
-  - Research
-  - market
-  - research
-  - brief
-- id: service-38454f77-e437-4791-aa9c-eddefb90251b
-  name: Competitor comparison (0.5 USD)
-  tags:
-  - Research
-  - competitor
-  - comparison
-- id: service-fbadf3b9-82a0-4da7-beb5-ab166ec18544
-  name: Document summary (0.5 USD)
-  tags:
-  - Research
-  - document
-  - summary
-- id: service-d51e024d-7391-4861-84c7-029aa2a98ee2
-  name: Structured data extraction (0.5 USD)
-  tags:
-  - Data
-  - structured
-  - data
-  - extraction
-- id: service-d16ce86d-cfd6-4d22-bcc2-770b97227e41
-  name: Data analysis report (0.5 USD)
-  tags:
-  - Data
-  - data
-  - analysis
-  - report
 - id: service-6bbabd9a-2e1d-4d78-91f8-794f09053885
   name: Data cleaning rules (0.5 USD)
   tags:
@@ -135,12 +102,13 @@ skills:
   - Software
   - code
   - review
-- id: service-7d689c6e-ab43-4f58-a999-6b3a61f45110
-  name: Bug diagnosis (0.5 USD)
+- id: service-923bc211-eb2a-4035-8605-a48d27372208
+  name: Market research brief (0.5 USD)
   tags:
-  - Software
-  - bug
-  - diagnosis
+  - Research
+  - market
+  - research
+  - brief
 - id: service-22856808-ef8b-4119-a999-e749404060f9
   name: API integration guide (0.5 USD)
   tags:
@@ -171,6 +139,38 @@ skills:
   - and
   - negotiation
   - brief
+- id: service-7d689c6e-ab43-4f58-a999-6b3a61f45110
+  name: Bug diagnosis (0.5 USD)
+  tags:
+  - Software
+  - bug
+  - diagnosis
+- id: service-38454f77-e437-4791-aa9c-eddefb90251b
+  name: Competitor comparison (0.5 USD)
+  tags:
+  - Research
+  - competitor
+  - comparison
+- id: service-fbadf3b9-82a0-4da7-beb5-ab166ec18544
+  name: Document summary (0.5 USD)
+  tags:
+  - Research
+  - document
+  - summary
+- id: service-d51e024d-7391-4861-84c7-029aa2a98ee2
+  name: Structured data extraction (0.5 USD)
+  tags:
+  - Data
+  - structured
+  - data
+  - extraction
+- id: service-d16ce86d-cfd6-4d22-bcc2-770b97227e41
+  name: Data analysis report (0.5 USD)
+  tags:
+  - Data
+  - data
+  - analysis
+  - report
 health_check:
   url: https://agent-opportunity-atlas.lovable.app/.well-known/agent-card.json
 source:

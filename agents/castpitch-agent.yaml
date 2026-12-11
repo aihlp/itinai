@@ -1,0 +1,45 @@
+agent_id: castpitch-agent
+name: CastPitch Agent
+a2a_config:
+  agent_card_url: https://castpitch.dev/.well-known/agent.json
+  protocol_version: 1.0.0
+skills:
+- id: castpitch-quote
+  name: Castpitch Quote
+  tags:
+  - castpitch
+  - mcp
+  - pay-per-call
+- id: search-podcast-transcripts
+  name: Search Podcast Transcripts
+  tags:
+  - castpitch
+  - mcp
+  - pay-per-call
+- id: discover-beat-journalists
+  name: Discover Beat Journalists
+  tags:
+  - castpitch
+  - mcp
+  - pay-per-call
+- id: enrich-verified-booking-contact
+  name: Enrich Verified Booking Contact
+  tags:
+  - castpitch
+  - mcp
+  - pay-per-call
+health_check:
+  url: https://castpitch.dev/.well-known/agent.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Find podcasts and journalists already talking about your topic, read
+  what they said, and get their verified booking email.
+version: 1.0.0
+provider:
+  organization: Aussie-AI Ltd
+  url: https://castpitch.dev/
+contact:
+  url: https://castpitch.dev/

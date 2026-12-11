@@ -1,0 +1,67 @@
+agent_id: dialo-cz
+name: Dialo.cz
+a2a_config:
+  agent_card_url: https://dialo.cz/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: ask
+  name: Ask in plain text
+  tags:
+  - phone
+  - lookup
+  - spam calls
+- id: lookup-number
+  name: Look up a phone number
+  tags:
+  - phone
+  - lookup
+  - reviews
+- id: get-reviews
+  name: Get reviews of a number
+  tags:
+  - phone
+  - lookup
+  - reviews
+- id: latest-reviews
+  name: Latest reviews
+  tags:
+  - phone
+  - lookup
+  - reviews
+- id: most-searched-numbers
+  name: Most searched numbers
+  tags:
+  - phone
+  - lookup
+  - reviews
+- id: list-places
+  name: List areas or carriers
+  tags:
+  - phone
+  - lookup
+  - reference data
+- id: list-place-numbers
+  name: Numbers of an area or carrier
+  tags:
+  - phone
+  - lookup
+  - reference data
+health_check:
+  url: https://dialo.cz/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "\"Who called me?\" for Czech (+420) phone numbers: number type, original\
+  \ carrier and area, the business a number belongs to, user reviews and verdicts\
+  \ (safe, annoying, dangerous), and the numbers people search right now. Read-only,\
+  \ no sign-in. Ask in plain text (\"Who called me from \u2026?\", \"latest reviews\"\
+  , \"most searched numbers\") or call a skill with a data part {\"skill\": \"lookup_number\"\
+  , \"arguments\": {...}}. Also an MCP server at https://dialo.cz/mcp."
+version: 1.0.0
+provider:
+  organization: Dialo.cz
+  url: https://dialo.cz
+contact:
+  url: https://dialo.cz

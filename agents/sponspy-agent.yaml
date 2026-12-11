@@ -1,0 +1,45 @@
+agent_id: sponspy-agent
+name: SponSpy Agent
+a2a_config:
+  agent_card_url: https://sponspy.com/.well-known/agent.json
+  protocol_version: 1.0.0
+skills:
+- id: sponspy-quote
+  name: Sponspy Quote
+  tags:
+  - sponspy
+  - mcp
+  - pay-per-call
+- id: discover-tiktok-shop-hooks
+  name: Discover Tiktok Shop Hooks
+  tags:
+  - sponspy
+  - mcp
+  - pay-per-call
+- id: audit-youtube-brand-sponsors
+  name: Audit Youtube Brand Sponsors
+  tags:
+  - sponspy
+  - mcp
+  - pay-per-call
+- id: enrich-verified-creator-email
+  name: Enrich Verified Creator Email
+  tags:
+  - sponspy
+  - mcp
+  - pay-per-call
+health_check:
+  url: https://sponspy.com/.well-known/agent.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: See which TikTok Shop videos and YouTube creators are actually selling
+  products in your niche, plus their verified contact email.
+version: 1.0.0
+provider:
+  organization: Aussie-AI Ltd
+  url: https://sponspy.com/
+contact:
+  url: https://sponspy.com/

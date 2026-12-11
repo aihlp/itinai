@@ -1,0 +1,106 @@
+agent_id: exspeedite-freight-tms-reference-agent
+name: EXSPEEDITE Freight & TMS Reference Agent
+a2a_config:
+  agent_card_url: https://exspeedite.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: exspeedite-ai-2026-voice-ocr-shield
+  name: 'EXSPEEDITE AI 2026: Voice OS Governance, Scale Ticket Unit Rating, Pre-Billing
+    Margin/Detention Shield & Carrier Fraud S'
+  tags:
+  - exspeedite-ai-2026
+  - voice-os
+  - webmcp
+  - scale-ticket-ocr
+  - dockage-protection
+  - quiet-board
+  - pre-billing-margin-shield
+  - detention-proof-packet
+  - carrier-fraud-shield
+  - spot-quote-ai
+  - make-a-report-ai
+  - ed25519-a2a
+- id: fmcsa-carrier-lookup
+  name: FMCSA SAFER Commercial Motor Carrier Lookup & 50-State Fleet Index
+  tags:
+  - fmcsa
+  - usdot
+  - mc-number
+  - motor-carrier
+  - fleet-capacity
+  - 50-state-index
+- id: edi-x12-freight-decoder
+  name: ANSI ASC X12 Freight EDI 204/990/214/210/997/322 Decoder
+  tags:
+  - edi
+  - x12
+  - edi-204
+  - edi-214
+  - edi-210
+  - edi-997
+  - edi-322
+- id: freight-margin-lfd-tco-calculators
+  name: Deterministic Freight Rating, LFD, Street-Turn, EDI VAN, Check-Call, Reefer
+    Margin, ELD/TMS TCO & Broker Margin Calculat
+  tags:
+  - intermodal
+  - drayage
+  - street-turn
+  - last-free-day
+  - edi-van-savings
+  - check-call-labor
+  - reefer-margin
+  - fuel-surcharge
+  - detention
+  - tco
+  - brokerage-margin
+  - freight-rating
+- id: tms-architecture-readiness-and-evaluation
+  name: EXSPEEDITE TMS Architecture, 6-Pillar Readiness Grader & Pre-Purchase Evaluation
+  tags:
+  - tms
+  - trucking-software
+  - freight-brokerage
+  - checkpoint
+  - pipeline
+  - samsara
+  - sage-intacct
+  - quickbooks
+  - tms-readiness
+- id: us-canada-cross-border-ifta-fx-gateways
+  name: "U.S.\u2013Canada Cross-Border FX Margin, IFTA km/Litre Conversion & 16-Gateway\
+    \ Lookup"
+  tags:
+  - canada-trucking
+  - cross-border
+  - ifta
+  - usd-cad-fx
+  - ace-aci
+  - pars-paps
+  - border-gateways
+health_check:
+  url: https://exspeedite.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Read-only public North America freight operations A2A v1.0 JSON-RPC
+  2.0 & MCP v1.5.0 agent (24 deterministic tools + 21+ natural-language A2A intents
+  + 6 reusable analyst prompts + 6 grounding resources + 52 client-side WebMCP browser
+  tools across 11 AI showcase pages + live NLWeb /ask over 277 Schema.org records
+  + 8 SHA-256 Open Agent Skills + Cloudflare Edge Accept: text/markdown), covering
+  12 shipped Oct-Dec 2026 EXSPEEDITE AI capabilities (Full-Duplex EXSPEEDITE Voice
+  OS across 836+ WebMCP TMS screens with 3-Lock opt-in & Tier 0-3 policy gates, Scale
+  Ticket Vision OCR & Unit-Weight Rating with Dockage Protection default ON, EXSPEEDITE
+  Quiet Board & GM Morning Brief, Pre-Billing Margin Shield & 1-Click Detention Proof
+  Packets, Carrier Self-Service Onboarding v2 & 0-100 AI Fraud Shield, CRM Spot Quote
+  AI & Cross-Branch Lane Quote Blast, Plain-English Make-a-Report AI with hard PII
+  block on Driver SSN/DOB, and Signed Ed25519 Partner A2A Agent Mesh), FMCSA SAFER
+  commercial carrier inte'
+version: 1.6.0
+provider:
+  organization: Exspeedite LLC
+  url: https://exspeedite.com/
+contact:
+  url: https://exspeedite.com/

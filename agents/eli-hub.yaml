@@ -22,6 +22,15 @@ skills:
   - offers
   - checkout
   - mcp
+- id: start-store-signup
+  name: Get a store onto Eli
+  tags:
+  - shopping
+  - commerce
+  - merchants
+  - offers
+  - checkout
+  - mcp
 - id: create-checkout-handoff
   name: Checkout handoff
   tags:
@@ -31,6 +40,12 @@ skills:
   - offers
   - checkout
   - mcp
+- id: read-agent-catalog
+  name: Read the agent catalog
+  tags:
+  - shopping
+  - catalog
+  - feeds
 health_check:
   url: https://www.hireeli.io/api/hub/.well-known/agent-card.json
 source:

@@ -1,0 +1,43 @@
+agent_id: square44
+name: Square44
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/square44/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: brand-identity-design
+  name: brand identity agency
+  tags:
+  - branding-design
+  - brand-identity-design
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/square44/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Strategic branding and design agency across 23 markets in Asia, the Middle
+  East and Africa
+version: 1.0.0
+provider:
+  organization: Square44
+  url: https://square44.com
+contact:
+  email: info@square44.com
+  url: https://square44.com
