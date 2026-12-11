@@ -14,3 +14,47 @@ https://api.ha2ah.com/api/public/verticals/property-management/agents/lynx-facil
   organization: Lynx Facilities Management
   url: https://lynxco.com
   email: info@lynxco.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/nrk-kshetra/agent-card.json:
+  organization: NRK Kshetra
+  url: https://www.kshetra.com/
+  email: info@kshetra.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/media-xchange/agent-card.json:
+  organization: media.Xchange
+  url: https://mediadotexchange.com
+  email: hello@mediadotexchange.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/mediax/agent-card.json:
+  organization: MediaX
+  url: https://mediax.agency
+  email: contact@mediax.agency
+https://api.ha2ah.com/api/public/verticals/marketing/agents/square44/agent-card.json:
+  organization: Square44
+  url: https://square44.com
+  email: info@square44.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/socialite/agent-card.json:
+  organization: Socialite
+  url: https://socialitemea.com
+  email: 20info@socialitemea.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/design-first-agency/agent-card.json:
+  organization: Design First Agency
+  url: https://designfirst.in
+  email: hi@designfirst.in
+https://api.ha2ah.com/api/public/verticals/marketing/agents/edicoo/agent-card.json:
+  organization: Edicoo
+  url: https://edicoo.com
+  email: info@edicoo.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/socialveins/agent-card.json:
+  organization: Socialveins
+  url: https://socialveins.com
+  email: contact@socialveins.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/panda-media/agent-card.json:
+  organization: Panda Media
+  url: https://pandamedia.ae
+  email: info@pandamedia.ae
+https://api.ha2ah.com/api/public/verticals/marketing/agents/reu-ads/agent-card.json:
+  organization: Reu Ads
+  url: https://reuads.com
+  email: careers@reuads.com
+https://api.ha2ah.com/api/public/verticals/marketing/agents/mr-marketer/agent-card.json:
+  organization: MR Marketer
+  url: https://mrmarketer.in
+  email: contact@mrmarketer.in
