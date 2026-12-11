@@ -1,0 +1,241 @@
+{
+  "a2aregistry": {
+    "https://api.ha2ah.com/api/public/verticals/accounting/.well-known/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-11T21:28:33+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/accounting/agents/3e-accounting-pte-ltd/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-11T21:28:33+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/company-secretary/agents/achieve-cpa-limited/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-11T21:28:33+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/bessie-chui/agent-card.json": {
+      "error": null,
+      "http": 201,
+      "id": "37a5c0d2-f86b-4e2d-a2ea-4d64ba6129a3",
+      "registered": "2026-12-08T08:45:59+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/china-huirong-financial-holdings-ltd/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-10T18:17:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/easy-logistics/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-08T15:58:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/elite-stage/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-08T15:58:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/hongkong-business/agents/express-exchange-hk/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-08T15:58:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/manila-business/agents/aim-accounting-services/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-10T18:17:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/manila-business/agents/cel-consolidators-freight-forwarders/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-10T18:17:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/manila-ventures/agents/917ventures/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-11T21:28:33+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/singapore-business/agents/dhl-express-service-point-priority-mail-raffles-place-dhl-pa/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-10T18:17:47+00:00"
+    },
+    "https://api.ha2ah.com/api/public/verticals/startup-funding/agents/accelerating-asia/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-11T21:28:33+00:00"
+    },
+    "https://ha2ah.com/.well-known/agent-card.json": {
+      "error": null,
+      "http": 201,
+      "id": "84775d5c-c1ec-4e4b-833d-98e0e28c15c4",
+      "registered": "2026-12-08T08:45:59+00:00"
+    }
+  },
+  "agents": 126,
+  "checked": "2026-12-11T21:29:55+00:00",
+  "domain": "ha2ah.com",
+  "gate": {
+    "@": {
+      "items": 64,
+      "own_skills": 8,
+      "ready": true
+    },
+    "accounting": {
+      "items": 15,
+      "own_skills": 3,
+      "ready": true
+    },
+    "airport-transfer": {
+      "items": 16,
+      "own_skills": 0,
+      "ready": false
+    },
+    "cars-from-asia": {
+      "items": 18,
+      "own_skills": 6,
+      "ready": true
+    },
+    "company-registration": {
+      "items": 15,
+      "own_skills": 3,
+      "ready": true
+    },
+    "company-secretary": {
+      "items": 15,
+      "own_skills": 3,
+      "ready": true
+    },
+    "dyachkov": {
+      "items": 18,
+      "own_skills": 6,
+      "ready": true
+    },
+    "home-renovation": {
+      "items": 23,
+      "own_skills": 10,
+      "ready": true
+    },
+    "hongkong-business": {
+      "items": 18,
+      "own_skills": 8,
+      "ready": true
+    },
+    "hongkong-experts": {
+      "items": 23,
+      "own_skills": 0,
+      "ready": false
+    },
+    "hongkong-ventures": {
+      "items": 12,
+      "own_skills": 3,
+      "ready": true
+    },
+    "manila-business": {
+      "items": 13,
+      "own_skills": 3,
+      "ready": true
+    },
+    "manila-experts": {
+      "items": 3,
+      "own_skills": 0,
+      "ready": false
+    },
+    "manila-ventures": {
+      "items": 13,
+      "own_skills": 2,
+      "ready": true
+    },
+    "marketing": {
+      "items": 8,
+      "own_skills": 8,
+      "ready": true
+    },
+    "medical-tourism": {
+      "items": 25,
+      "own_skills": 12,
+      "ready": true
+    },
+    "property-management": {
+      "items": 3,
+      "own_skills": 3,
+      "ready": true
+    },
+    "shipping": {
+      "items": 19,
+      "own_skills": 7,
+      "ready": true
+    },
+    "singapore-accounting": {
+      "items": 15,
+      "own_skills": 2,
+      "ready": true
+    },
+    "singapore-business": {
+      "items": 21,
+      "own_skills": 13,
+      "ready": true
+    },
+    "singapore-experts": {
+      "items": 26,
+      "own_skills": 3,
+      "ready": true
+    },
+    "singapore-ventures": {
+      "items": 16,
+      "own_skills": 5,
+      "ready": true
+    },
+    "startup-funding": {
+      "items": 17,
+      "own_skills": 5,
+      "ready": true
+    }
+  },
+  "hub_repo": {
+    "agents": 176,
+    "built": "2026-12-11T21:29:55+00:00",
+    "repo": "aihlp/ha2ah"
+  },
+  "huggingface": {
+    "http": 200,
+    "space": "vlruso/ha2ah-agents",
+    "updated": "2026-12-11T21:28:33+00:00"
+  },
+  "mcpregistry": {
+    "io.github.aihlp/ha2ah": true,
+    "io.github.aihlp/ha2ah-accounting": true,
+    "io.github.aihlp/ha2ah-cars-from-asia": true,
+    "io.github.aihlp/ha2ah-company-registration": true,
+    "io.github.aihlp/ha2ah-company-secretary": true,
+    "io.github.aihlp/ha2ah-dyachkov": true,
+    "io.github.aihlp/ha2ah-home-renovation": true,
+    "io.github.aihlp/ha2ah-hongkong-business": true,
+    "io.github.aihlp/ha2ah-hongkong-ventures": true,
+    "io.github.aihlp/ha2ah-manila-business": true,
+    "io.github.aihlp/ha2ah-manila-ventures": true,
+    "io.github.aihlp/ha2ah-marketing": true,
+    "io.github.aihlp/ha2ah-medical-tourism": true,
+    "io.github.aihlp/ha2ah-property-management": true,
+    "io.github.aihlp/ha2ah-shipping": true,
+    "io.github.aihlp/ha2ah-singapore-accounting": true,
+    "io.github.aihlp/ha2ah-singapore-business": true,
+    "io.github.aihlp/ha2ah-singapore-experts": true,
+    "io.github.aihlp/ha2ah-singapore-ventures": true,
+    "io.github.aihlp/ha2ah-startup-funding": true
+  },
+  "ready_agents": 176
+}
