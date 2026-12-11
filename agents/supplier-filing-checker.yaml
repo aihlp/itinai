@@ -1,0 +1,26 @@
+agent_id: supplier-filing-checker
+name: Supplier Filing Checker
+a2a_config:
+  agent_card_url: https://supplier-filing-checker-demo.richnutmeg2.chatgpt.site/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: supplier-filing-preview
+  name: Preview supplier filings
+  tags:
+  - companies-house
+  - uk
+  - filings
+  - demo
+health_check:
+  url: https://supplier-filing-checker-demo.richnutmeg2.chatgpt.site/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Preview Companies House filings for up to five UK suppliers since a\
+  \ chosen date. This free demo uses a dated snapshot and fictional examples. The\
+  \ \xA31 one-off browser checkout is simulated."
+version: 1.0.0
+contact:
+  url: https://supplier-filing-checker-demo.richnutmeg2.chatgpt.site/a2a

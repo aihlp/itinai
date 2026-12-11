@@ -1,0 +1,39 @@
+agent_id: health-vietnam-medical-knowledge-agent
+name: Health Vietnam Medical Knowledge Agent
+a2a_config:
+  agent_card_url: https://healthvietnam.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: medical-evidence-search
+  name: Medical Evidence Search
+  tags:
+  - medical
+  - healthcare
+  - search
+  - citations
+  - multilingual
+- id: clinical-calculators
+  name: Validated Clinical Health Calculators
+  tags:
+  - calculators
+  - clinical
+  - lab-tests
+  - bmi
+  - egfr
+  - cbc
+  - webmcp
+health_check:
+  url: https://healthvietnam.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Search for medical articles and receive canonical HTML citations across
+  8 languages (vi, en, zh, lo, km, my, th, id).
+version: 1.2.0
+provider:
+  organization: Health Vietnam
+  url: https://healthvietnam.com
+contact:
+  url: https://healthvietnam.com

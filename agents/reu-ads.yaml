@@ -1,0 +1,53 @@
+agent_id: reu-ads
+name: Reu Ads
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/reu-ads/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: seo-services
+  name: seo
+  tags:
+  - digital-marketing
+  - seo-services
+- id: social-media-marketing
+  name: social media marketing agency
+  tags:
+  - digital-marketing
+  - social-media-marketing
+- id: ppc-advertising
+  name: ppc advertising agency
+  tags:
+  - digital-marketing
+  - ppc-advertising
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/reu-ads/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Lead generation, SEO, PPC and social media marketing agency serving India
+  and the UAE
+version: 1.0.0
+provider:
+  organization: Reu Ads
+  url: https://reuads.com
+contact:
+  email: careers@reuads.com
+  url: https://reuads.com

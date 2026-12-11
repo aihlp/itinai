@@ -225,13 +225,11 @@ skills:
 - id: v1-tube-search
   name: Tube Search
   tags:
-  - search
-  - youtube
-  - video
-  - data
-  - agents
   - youtube-search
+  - youtube
   - video-search
+  - search
+  - agents
 - id: v1-page-to-markdown
   name: Page To Markdown
   tags:
@@ -245,23 +243,18 @@ skills:
 - id: v1-video-details
   name: Video Details
   tags:
-  - youtube
-  - video
-  - metadata
-  - data
-  - agents
   - video-details
+  - youtube
+  - metadata
   - captions
+  - agents
 - id: v1-video-transcript
   name: Video Transcript
   tags:
+  - video-transcript
   - youtube
-  - video
   - transcript
   - captions
-  - data
-  - agents
-  - video-transcript
   - subtitles
 - id: v1-page-metadata
   name: Page Metadata

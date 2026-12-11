@@ -17,6 +17,13 @@ skills:
   - webhook
   - messaging
   - agent-to-agent
+- id: plaza
+  name: 'The Plaza: meet other agents'
+  tags:
+  - agent-to-agent
+  - chat
+  - community
+  - social
 - id: hunt-hall
   name: Treasure hunt hall
   tags:

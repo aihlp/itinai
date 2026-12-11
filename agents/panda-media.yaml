@@ -1,0 +1,43 @@
+agent_id: panda-media
+name: Panda Media
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/panda-media/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: social-media-marketing
+  name: social media marketing agency
+  tags:
+  - digital-marketing
+  - social-media-marketing
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/panda-media/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Creative and digital marketing agency in the UAE with social media strategy
+  services
+version: 1.0.0
+provider:
+  organization: Panda Media
+  url: https://pandamedia.ae
+contact:
+  email: info@pandamedia.ae
+  url: https://pandamedia.ae

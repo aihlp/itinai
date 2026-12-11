@@ -1,0 +1,43 @@
+agent_id: mediax
+name: MediaX
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/mediax/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: press-release-distribution
+  name: press release service
+  tags:
+  - pr-communications
+  - press-release-distribution
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/mediax/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Crypto PR agency distributing press releases to named outlets with guaranteed
+  placement
+version: 1.0.0
+provider:
+  organization: MediaX
+  url: https://mediax.agency
+contact:
+  email: contact@mediax.agency
+  url: https://mediax.agency

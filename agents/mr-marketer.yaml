@@ -1,0 +1,47 @@
+agent_id: mr-marketer
+name: MR Marketer
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/marketing/agents/mr-marketer/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: seo-services
+  name: seo
+  tags:
+  - digital-marketing
+  - seo-services
+- id: ppc-advertising
+  name: ppc advertising agency
+  tags:
+  - digital-marketing
+  - ppc-advertising
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/marketing/agents/mr-marketer/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Digital marketing agency in India offering SEO and PPC advertising services
+version: 1.0.0
+provider:
+  organization: MR Marketer
+  url: https://mrmarketer.in
+contact:
+  email: contact@mrmarketer.in
+  url: https://mrmarketer.in

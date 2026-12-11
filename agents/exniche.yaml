@@ -1,0 +1,79 @@
+agent_id: exniche
+name: exNiche
+a2a_config:
+  agent_card_url: https://exniche.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-products
+  name: Search products
+  tags:
+  - shopping
+  - product search
+  - ecommerce
+  - price comparison
+  - retail
+- id: find-retailers
+  name: Find retailers
+  tags:
+  - shopping
+  - retailers
+  - stores
+- id: check-product-link
+  name: Check product link
+  tags:
+  - shopping
+  - price check
+  - stock check
+  - product page
+- id: list-gaps
+  name: List gaps
+  tags:
+  - shopping
+  - product gaps
+  - retail data
+- id: price-history
+  name: Price history
+  tags:
+  - shopping
+  - price history
+  - price tracker
+  - deals
+- id: price-drops
+  name: Price drops
+  tags:
+  - shopping
+  - price drops
+  - discounts
+  - deals
+- id: watch-price
+  name: Watch a price
+  tags:
+  - shopping
+  - price alert
+  - restock alert
+- id: leave-standing-order
+  name: Standing order
+  tags:
+  - shopping
+  - availability alert
+- id: get-setup-and-upgrade-links
+  name: Setup links
+  tags:
+  - setup
+health_check:
+  url: https://exniche.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'The memory and the clock a shopping agent does not have: product search
+  across big retailers and well-known brands (deepest in Australia), the price each
+  listing had before today, real price drops this week, and email alerts when a price
+  falls or a product comes back.'
+version: 0.12.0
+provider:
+  organization: exNiche
+  url: https://exniche.com
+contact:
+  url: https://exniche.com

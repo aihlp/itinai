@@ -1,0 +1,46 @@
+agent_id: the-future-studio-public-agent
+name: The Future Studio Public Agent
+a2a_config:
+  agent_card_url: https://thefuturestudio.online/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-site
+  name: Search The Future Studio Website
+  tags:
+  - search
+  - bilingual
+  - panama
+  - whatsapp-automation
+  - ai-receptionist
+  - geo-seo
+- id: get-site-context
+  name: Get Future Studio Site Context & Pricing
+  tags:
+  - company-facts
+  - pricing
+  - services
+  - safety-boundaries
+- id: book-audit-info
+  name: Get Consultation Booking & Audit Info
+  tags:
+  - booking
+  - consultation
+  - audit
+  - contact
+health_check:
+  url: https://thefuturestudio.online/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Read-only public A2A agent for The Future Studio (Panama and international).
+  Searches bilingual EN/ES pages, returns canonical company facts and verified starting
+  pricing, and shares verified consultation booking routes with human-handoff safety
+  boundaries.
+version: 1.0.0
+provider:
+  organization: The Future Studio
+  url: https://thefuturestudio.online/
+contact:
+  url: https://thefuturestudio.online/
