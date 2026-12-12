@@ -26,13 +26,6 @@ skills:
   - proxy-check
   - contract-audit
   - base
-- id: v1-re-audit
-  name: Re Audit
-  tags:
-  - endpoint-reaudit
-  - change-detection
-  - security-audit
-  - drift
 - id: v1-contract-watch
   name: Contract Watch
   tags:
@@ -58,9 +51,8 @@ description: "LockSmith sells read-only checking for the agent economy \u2014 au
   \ security checks, not a penetration test. POST /v1/audit ($0.10) runs eight non-destructive,\
   \ unpaid probes against one x402 endpoint. POST /v1/approval-check ($0.03) reads\
   \ one Base wallet's risky ERC-20 approvals. POST /v1/contract-check ($0.10) reports\
-  \ a Base contract's proxy/ownership signals. Repeat-buyer deltas: /v1/re-audit ($0.05),\
-  \ /v1/contract-watch ($0.03), /v1/approval-watch ($0.03) \u2014 baseline first,\
-  \ then only changes."
+  \ a Base contract's proxy/ownership signals. Repeat-buyer deltas: /v1/contract-watch\
+  \ ($0.03), /v1/approval-watch ($0.03) \u2014 baseline first, then only changes."
 version: 1.0.0
 provider:
   organization: Verdict Row

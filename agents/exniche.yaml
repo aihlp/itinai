@@ -71,7 +71,7 @@ description: 'The memory and the clock a shopping agent does not have: product s
   across big retailers and well-known brands (deepest in Australia), the price each
   listing had before today, real price drops this week, and email alerts when a price
   falls or a product comes back.'
-version: 0.12.0
+version: 0.13.0
 provider:
   organization: exNiche
   url: https://exniche.com

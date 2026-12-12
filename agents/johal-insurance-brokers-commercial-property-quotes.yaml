@@ -1,9 +1,33 @@
 agent_id: johal-insurance-brokers-commercial-property-quotes
-name: "Johal Insurance Brokers \u2014 Commercial Property Quotes"
+name: "Johal Insurance Brokers \u2014 Commercial & Property Insurance Quote Requests"
 a2a_config:
   agent_card_url: https://johalinsurancebrokers.com/.well-known/agent-card.json
   protocol_version: 0.3.0
 skills:
+- id: start-insurance-quote
+  name: 'START HERE: start an insurance quote (any US state, partial info OK)'
+  tags:
+  - insurance
+  - quote
+  - commercial
+  - property
+  - general-liability
+  - all-states
+- id: continue-insurance-quote
+  name: Add answers to an AQ- quote
+  tags:
+  - insurance
+  - quote
+- id: get-insurance-quote-status
+  name: Status of an AQ- quote
+  tags:
+  - insurance
+  - status
+- id: get-quote-questions
+  name: Preview the questions for a line / class / state
+  tags:
+  - insurance
+  - questions
 - id: get-appetite
   name: 'Appetite: classes and states we write'
   tags:
@@ -44,14 +68,14 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: Licensed independent commercial insurance broker (Johal Insurance Brokers
-  Inc., NPN 20600604; California, Texas, Illinois, Iowa (admitted markets only), Missouri
-  and Wisconsin (surplus lines / E&S only); Kansas and Louisiana licensing is in process).
-  An AI agent acting for a property owner can check appetite and open an owner-authorized
-  commercial property quote request in one step. A licensed broker reviews every request
-  and follows up by phone or email. Agents cannot bind coverage, sign for the insured
-  or get a price from this agent.
-version: 1.1.0
+description: 'Commercial & property insurance quotes for AI agents: Johal Insurance
+  Brokers Inc. (NPN 20600604) takes quote requests from any US state or DC; Johal
+  Insurance Brokers serves businesses in all 50 states and DC. A licensed broker reviews
+  every request.. Start a quote with partial info (start_insurance_quote); we reply
+  with exactly what our markets still need and a link for the owner, then a licensed
+  broker shops it. A licensed broker reviews every request and follows up by phone
+  or email. Agents cannot bind coverage, sign for the insured or get a price here.'
+version: 3.0.0
 provider:
   organization: Johal Insurance Brokers Inc.
   url: https://johalinsurancebrokers.com

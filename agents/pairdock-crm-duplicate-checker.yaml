@@ -1,0 +1,42 @@
+agent_id: pairdock-crm-duplicate-checker
+name: Pairdock CRM Duplicate Checker
+a2a_config:
+  agent_card_url: https://aisystems.megalodon.group/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: crm-deduplication
+  name: Check duplicate companies before CRM import
+  tags:
+  - crm
+  - csv
+  - deduplication
+  - entity resolution
+  - company matching
+- id: sample
+  name: Get five labeled company pairs
+  tags:
+  - benchmark
+  - data quality
+- id: catalog
+  name: Discover Pairdock APIs
+  tags:
+  - mcp
+  - x402
+  - web scraping
+  - memory
+health_check:
+  url: https://aisystems.megalodon.group/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Free multilingual CSV duplicate detection for 2\u201310 companies. Compare\
+  \ English, Russian and Georgian company names, domains and registration numbers.\
+  \ Also returns labeled synthetic examples and the Pairdock MCP and x402 tool catalog."
+version: 1.2.1
+provider:
+  organization: Pairdock
+  url: https://aisystems.megalodon.group
+contact:
+  url: https://aisystems.megalodon.group

@@ -25,13 +25,6 @@ skills:
   - token-risk
   - screening
   - base
-- id: v1-second-opinion
-  name: Second Opinion
-  tags:
-  - second-opinion
-  - token-risk
-  - consensus
-  - base
 - id: v1-verdict-watch
   name: Verdict Watch
   tags:

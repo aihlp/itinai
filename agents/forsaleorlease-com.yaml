@@ -1,0 +1,44 @@
+agent_id: forsaleorlease-com
+name: ForSaleOrLease.com
+a2a_config:
+  agent_card_url: https://forsaleorlease.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: search-listings
+  name: Search commercial listings
+  tags:
+  - listings
+  - search
+  - commercial-real-estate
+  - sale
+  - lease
+- id: get-listing
+  name: Get a commercial listing
+  tags:
+  - listings
+  - commercial-real-estate
+  - sale
+  - lease
+- id: submit-listing
+  name: Submit a commercial listing
+  tags:
+  - listings
+  - submit
+  - commercial-real-estate
+  - sale
+  - lease
+health_check:
+  url: https://forsaleorlease.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free nationwide US commercial real estate listings for sale or lease.
+  Search approved listings and submit listings for human review.
+version: 1.0.0
+provider:
+  organization: ForSaleOrLease.com
+  url: https://forsaleorlease.com
+contact:
+  url: https://forsaleorlease.com
