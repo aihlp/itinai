@@ -1,0 +1,58 @@
+agent_id: zornado-swap
+name: Zornado Swap
+a2a_config:
+  agent_card_url: https://zornado.cash/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: cross-chain-crypto-swap
+  name: Cross-chain crypto swap
+  tags:
+  - crypto
+  - swap
+  - zcash
+  - shielded-zec
+  - hyperliquid
+  - uzec
+  - monero
+  - btc
+  - eth
+  - sol
+  - trx
+  - usdc
+  - mcp
+- id: shielded-zcash-routing
+  name: Direct swap to shielded Zcash (Orchard u1)
+  tags:
+  - zcash
+  - orchard
+  - shielded
+  - privacy
+  - u1
+- id: monero-swap-routing
+  name: Swap BTC, USDT, USDC, ETH, SOL, or TRX to Monero (XMR)
+  tags:
+  - monero
+  - xmr
+  - usdt
+  - btc
+  - sol
+  - trx
+  - swap
+  - privacy
+health_check:
+  url: https://zornado.cash/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: No-account, keyless cross-chain crypto swap service covering 210 live
+  pairs across BTC, ETH, SOL, TRX, USDC, USDT, Monero (XMR), shielded Zcash (Orchard
+  u1), and Hyperliquid UZEC. 0% Zornado service fee up to $100 USD on standard routes,
+  signed quotes, 20% ZEC partner referral share, and a Tor v3 onion mirror.
+version: 1.5.1
+provider:
+  organization: Zornado
+  url: https://zornado.cash
+contact:
+  url: https://zornado.cash

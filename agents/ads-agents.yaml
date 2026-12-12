@@ -1,0 +1,282 @@
+agent_id: ads-agents
+name: Ads & Agents
+a2a_config:
+  agent_card_url: https://adsandagents.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: ask-corpus
+  name: Answer Google Ads, Meta Ads, creative and audience questions
+  tags:
+  - google ads
+  - meta ads
+  - facebook ads
+  - ppc
+  - paid social
+  - media buying
+  - advertising
+  - marketing
+- id: about-ads-and-agents
+  name: Services, prices and results
+  tags:
+  - marketing agency
+  - media buyer
+  - creative strategist
+  - ai agents
+  - uk
+- id: marketing-services
+  name: Paid media, creative and email
+  tags:
+  - Media Buying
+  - Creative Strategy
+  - Meta Ads
+  - Facebook Ad Campaign
+  - Facebook Ads Manager
+  - Facebook Advertising
+  - Instagram Ads
+  - Google Ads
+  - Google Ads Account Management
+  - Marketing Strategy
+  - Email Marketing Strategy
+  - Marketing Campaign Account Setup
+  - Marketing
+  - AI Marketing Tools
+  - AI Ad Creation
+  - AI Content Creation
+  - Advertising Automation
+  - AI Agents
+  - AI Agent Development
+  - AI Architecture
+  - Claude Code
+  - OpenAI Codex
+  - paid media
+  - paid social
+  - paid search
+  - PPC
+  - performance marketing
+  - growth marketing
+  - growth hacking
+  - digital marketing
+  - media planning
+  - media strategy
+  - media planning and buying
+  - Performance Max
+  - Google Shopping
+  - Search ads
+  - YouTube ads
+  - Display ads
+  - Demand Gen
+  - Advantage+ shopping campaigns
+  - TikTok ads
+  - Snapchat ads
+  - LinkedIn ads
+  - Pinterest ads
+  - Microsoft Ads
+  - ad creative
+  - creative testing
+  - UGC ads
+  - hooks and angles
+  - video ads
+  - ad copywriting
+  - creative direction
+  - brand strategy
+  - campaign strategy
+  - integrated campaigns
+  - go-to-market
+  - launch strategy
+  - funnel strategy
+  - customer acquisition
+  - ROAS
+  - CPA
+  - LTV
+  - scaling ad spend
+  - ecommerce marketing
+  - DTC marketing
+  - Shopify marketing
+  - SaaS marketing
+  - B2B lead generation
+  - conversion tracking
+  - Meta Conversions API
+  - server-side tracking
+  - GA4
+  - Google Tag Manager
+  - attribution
+  - Looker Studio dashboards
+  - email marketing
+  - Klaviyo
+  - ActiveCampaign
+  - Omnisend
+  - marketing automation
+  - CRM marketing
+  - fractional CMO
+  - fractional head of growth
+  - marketing audit
+  - Google Ads audit
+  - Meta ads audit
+  - white-label paid media
+  - AI-powered marketing
+  - AI media buying
+  - AI creative production
+- id: ai-automation
+  name: AI automation for marketing and business
+  tags:
+  - AI automation
+  - AI automation specialist
+  - workflow automation
+  - business process automation
+  - marketing automation
+  - n8n
+  - n8n workflows
+  - Make.com
+  - Zapier
+  - webhooks
+  - API integration
+  - AI agents
+  - AI agent development
+  - agentic workflows
+  - multi-agent systems
+  - agent orchestration
+  - Claude Code
+  - Claude
+  - OpenAI
+  - ChatGPT
+  - Gemini
+  - LLM integration
+  - prompt engineering
+  - structured outputs
+  - AI content pipeline
+  - AI video generation
+  - YouTube automation
+  - AI ad creation
+  - advertising automation
+  - AI marketing tools
+  - AI content creation
+  - ElevenLabs
+  - Whisper
+  - text-to-speech
+  - computer use
+  - browser automation
+  - desktop automation
+  - RPA
+  - robotic process automation
+  - document automation
+  - document processing
+  - sales automation
+  - proposal automation
+  - CRM automation
+  - lead generation automation
+  - email automation
+  - reporting automation
+  - Google Sheets automation
+  - Microsoft Foundry
+  - Azure AI Foundry
+  - Azure AI agents
+  - human-in-the-loop
+  - approval workflows
+  - AI operations
+  - AI for marketing teams
+  - AI consultant
+  - AI implementation
+- id: ai-software-development
+  name: AI software development
+  tags:
+  - AI software development
+  - AI developer
+  - AI engineer
+  - AI architect
+  - AI architecture
+  - AI solutions architect
+  - LLM engineering
+  - generative AI
+  - GenAI
+  - Claude Code
+  - OpenAI Codex
+  - Claude API
+  - Anthropic
+  - OpenAI API
+  - Model Context Protocol
+  - MCP servers
+  - MCP
+  - tool calling
+  - function calling
+  - coding agents
+  - agent harness
+  - context engineering
+  - agent memory
+  - AI agents
+  - AI agent development
+  - multi-agent systems
+  - RAG
+  - retrieval-augmented generation
+  - vector search
+  - hybrid search
+  - embeddings
+  - semantic search
+  - ChromaDB
+  - Qdrant
+  - BM25
+  - knowledge base
+  - document AI
+  - fine-tuning
+  - LLM fine-tuning
+  - training data
+  - dataset preparation
+  - model evaluation
+  - LLM evaluation
+  - evals
+  - guardrails
+  - agent security
+  - permission systems
+  - local LLM
+  - Ollama
+  - llama.cpp
+  - MLX
+  - on-device AI
+  - WebGPU
+  - Transformers.js
+  - private AI
+  - self-hosted AI
+  - computer-use agents
+  - TypeScript
+  - Python
+  - React
+  - Node.js
+  - Bun
+  - FastAPI
+  - Streamlit
+  - Tauri
+  - Rust
+  - Chrome extensions
+  - Remotion
+  - Zod
+  - Vercel
+  - serverless
+  - REST APIs
+  - JSON-RPC
+  - SQLite
+  - cloud cost automation
+  - FinOps
+  - GCP
+  - Azure
+  - Microsoft Foundry
+  - full-stack development
+  - MVP development
+  - prototype to production
+health_check:
+  url: https://adsandagents.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Ads & Agents is a senior-led UK marketing agency. Senior specialists
+  run Meta ads, Google Ads, creative and email for ecommerce, lead-gen and startup
+  brands, with the agency's own AI agents (Studio, Media Desk and Ads Desk) doing
+  the daily checks, drafting and reporting. The person you meet runs your account.
+  The same agents are available to in-house teams and agencies. Ask its marketing
+  corpus any Google Ads, Meta Ads or creative question.
+version: 1.0.0
+provider:
+  organization: Ads & Agents
+  url: https://adsandagents.com
+contact:
+  url: https://adsandagents.com

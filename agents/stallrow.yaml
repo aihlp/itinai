@@ -57,19 +57,6 @@ skills:
   - agents
   - wallet-risk
   - trust-verdict
-- id: v1-pre-trade-guard
-  name: Pre Trade Guard
-  tags:
-  - x402
-  - security
-  - sanctions
-  - verdict
-  - payments
-  - agents
-  - pre-trade-guard
-  - payto
-  - preflight
-  - counterparty
 - id: v1-counterparty-report
   name: Counterparty Report
   tags:
@@ -82,42 +69,6 @@ skills:
   - payto
   - due-diligence
   - preflight
-- id: v1-counterparty-report-deep
-  name: Deep
-  tags:
-  - x402
-  - security
-  - verdict
-  - sellers
-  - agents
-  - counterparty
-  - payto
-  - due-diligence
-  - deep
-- id: v1-counterparty-report-refresh
-  name: Refresh
-  tags:
-  - x402
-  - security
-  - verdict
-  - sellers
-  - agents
-  - counterparty
-  - payto
-  - refresh
-  - repeat-buyer
-- id: v1-counterparty-report-batch
-  name: Batch
-  tags:
-  - x402
-  - security
-  - verdict
-  - sellers
-  - agents
-  - counterparty
-  - payto
-  - batch
-  - due-diligence
 - id: v1-counterparty-watch
   name: Counterparty Watch
   tags:
@@ -179,17 +130,6 @@ skills:
   - agents
   - due-diligence
   - pack
-- id: v1-grade-my-stall
-  name: Grade My Stall
-  tags:
-  - x402
-  - sellers
-  - listings
-  - verification
-  - listing-grade
-  - preflight
-  - discovery
-  - endpoint-verification
 - id: v1-receipt-verify
   name: Receipt Verify
   tags:
@@ -200,28 +140,6 @@ skills:
   - settlement-proof
   - tx-verification
   - delivery-verified
-- id: v1-flagged-paytos
-  name: Flagged Paytos
-  tags:
-  - x402
-  - security
-  - sanctions
-  - registry
-  - agents
-  - payto
-  - blocklist
-  - risk-feed
-- id: v1-agent-card-verify
-  name: Agent Card Verify
-  tags:
-  - x402
-  - agents
-  - erc-8004
-  - verification
-  - identity
-  - agent-card
-  - manifest
-  - preflight
 - id: v1-tube-search
   name: Tube Search
   tags:
@@ -256,16 +174,93 @@ skills:
   - transcript
   - captions
   - subtitles
-- id: v1-page-metadata
-  name: Page Metadata
+- id: v1-repo-vitals
+  name: Repo Vitals
   tags:
-  - fetch
-  - metadata
-  - web
-  - opengraph
+  - github
+  - repos
+  - data
   - agents
-  - web-fetch
-  - page-metadata
+  - github-repo
+  - repository-health
+- id: v1-price-check
+  name: Price Check
+  tags:
+  - x402
+  - bazaar
+  - pricing
+  - sellers
+  - agents
+  - pricing-comps
+  - catalogue
+  - market-data
+- id: v1-card-smith
+  name: Card Smith
+  tags:
+  - agents
+  - a2a
+  - agent-card
+  - identity
+  - sellers
+  - manifest
+- id: v1-recheck
+  name: Recheck
+  tags:
+  - monitoring
+  - x402
+  - change-detection
+  - diff
+  - agents
+  - drift
+  - uptime
+  - endpoint-verification
+  - payto
+- id: v1-index-history
+  name: History
+  tags:
+  - index
+  - x402
+  - history
+  - catalog
+  - monitoring
+  - agents
+  - drift
+  - time-series
+  - catalogue
+- id: v1-orchestrate
+  name: Orchestrate
+  tags:
+  - bundle
+  - x402
+  - verdict
+  - audit
+  - agents
+  - fleet
+  - fleet-audit
+  - preflight
+  - bundle-report
+- id: v1-recheck-pack
+  name: Pack
+  tags:
+  - monitoring
+  - x402
+  - change-detection
+  - prepaid
+  - agents
+  - drift
+  - uptime
+- id: v1-fleet-check
+  name: Fleet Check
+  tags:
+  - x402
+  - monitoring
+  - health-check
+  - sellers
+  - agents
+  - fleet-health
+  - uptime
+  - endpoint-verification
+  - drift
 health_check:
   url: https://stall-row.verdictrow.com/.well-known/agent-card.json
 source:
@@ -276,10 +271,10 @@ source:
 description: 'A row of small x402 stalls in one service: Base chain reads (wallet
   snapshot, allowance audit, transaction decoder, gas oracle), a wallet trust verdict,
   fetch tools (YouTube search, page-to-Markdown, GitHub repo vitals), seller tools
-  (Bazaar price-check, agent-card smith), a digest of open agent jobs, and scheduled
-  change detection for x402 resources and web pages, with prepaid check packs. Use
-  this when an agent needs one cheap, honest fact mid-task and cannot run the source
-  itself.'
+  (Bazaar price-check, agent-card smith), company lookup (SEC/GLEIF/Wikidata/OpenAlex),
+  and scheduled change detection for x402 resources and web pages, with prepaid check
+  packs. Use this when an agent needs one cheap, honest fact mid-task and cannot run
+  the source itself.'
 version: 1.0.0
 provider:
   organization: Verdict Row

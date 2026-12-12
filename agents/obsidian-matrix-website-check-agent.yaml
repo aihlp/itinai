@@ -1,0 +1,111 @@
+agent_id: obsidian-matrix-website-check-agent
+name: Obsidian Matrix Website Check Agent
+a2a_config:
+  agent_card_url: https://audit.obsidianmatrixllc.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: free-website-check
+  name: Free website check
+  tags:
+  - website check
+  - website audit
+  - contractors
+  - local search
+  - structured data
+  - free
+- id: compare-websites
+  name: Compare two websites
+  tags:
+  - website comparison
+  - competitor comparison
+  - website check
+  - contractors
+  - local search
+  - agencies
+  - free
+- id: explain-checks
+  name: Explain the 9 checks
+  tags:
+  - website check
+  - explanation
+  - local search
+  - structured data
+  - contractors
+  - free
+- id: list-plans
+  name: Plans and prices
+  tags:
+  - pricing
+  - plans
+  - website audit
+  - monthly website report
+- id: start-monthly-website-watch
+  name: Start Monthly Website Watch ($49 a month)
+  tags:
+  - subscription
+  - monthly website report
+  - website monitoring
+  - contractors
+  - agencies
+- id: order-fixed-commercial-audit
+  name: Order the Fixed Commercial Audit ($89)
+  tags:
+  - order
+  - payment
+  - agent payments
+  - checkout
+  - website audit
+  - contractors
+- id: pay-with-bitcoin
+  name: Pay with Bitcoin
+  tags:
+  - bitcoin
+  - btc
+  - crypto payment
+  - agent payments
+  - payment
+  - contractors
+- id: buy-with-usdc-x402
+  name: Buy a plan with USDC (x402)
+  tags:
+  - usdc
+  - x402
+  - base
+  - agent payments
+  - payment
+  - contractors
+  - solana
+- id: pay-with-crypto-transfer
+  name: 'Pay by transfer: USDC on Ethereum, Bitcoin on Base or Solana'
+  tags:
+  - usdc
+  - ethereum
+  - bitcoin
+  - cbbtc
+  - base
+  - solana
+  - payment
+  - contractors
+health_check:
+  url: https://audit.obsidianmatrixllc.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Checks contractor websites (general contractors, roofers, electricians,
+  HVAC, plumbing and other trades in California, Texas, Florida and Arizona) and says,
+  in plain language, what to fix. The free website check runs 9 checks on a public
+  homepage: secure connection, business details for Google (structured data), contractor
+  license number shown, tap-to-call phone, a way to request a quote, address, page
+  title and description, phone-friendly setup and load time. It can also compare two
+  websites side by side and explain what each check looks for. Reads only the public
+  page; nothing is installed or changed. It does not verify licenses with a state
+  board and promises no search ranking. Run by Obsidian Matrix LLC, Pittsburg, California.
+  English and Spanish.'
+version: 1.6.0
+provider:
+  organization: Obsidian Matrix LLC
+  url: https://obsidianmatrixllc.com
+contact:
+  url: https://obsidianmatrixllc.com

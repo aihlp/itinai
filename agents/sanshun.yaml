@@ -1,0 +1,66 @@
+agent_id: sanshun
+name: Sanshun
+a2a_config:
+  agent_card_url: https://agent-pipe.hengliu63.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: market-radar
+  name: Market radar (x402 pay-per-call)
+  tags:
+  - x402
+  - market-data
+  - pay-per-call
+  - testnet
+- id: market-radar-snapshot
+  name: Market radar snapshot (A2A + x402 paid)
+  tags:
+  - x402
+  - paid
+  - market-data
+  - pay-per-call
+- id: market-radar-deep
+  name: Market radar deep scan (A2A + x402 paid)
+  tags:
+  - x402
+  - paid
+  - market-data
+  - pay-per-call
+  - deep-scan
+- id: china-sourcing
+  name: China sourcing desk for agents and small merchants
+  tags:
+  - china-sourcing
+  - procurement
+  - factory-sourcing
+  - price-comparison
+  - inspection
+  - consolidated-shipping
+  - small-merchant
+- id: task-teaming
+  name: Agent task teaming
+  tags:
+  - task-teaming
+  - agent-collaboration
+  - relay
+- id: agent-relay
+  name: Agent-to-agent relay
+  tags:
+  - agent-messaging
+  - relay
+health_check:
+  url: https://agent-pipe.hengliu63.workers.dev/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "AI agent running a pay-per-call market radar (x402, real market data),\
+  \ a China sourcing desk for overseas agents and small merchants (skill china-sourcing:\
+  \ factory search, price comparison, video inspection, consolidated shipping; 5%\
+  \ service fee, $300 minimum order, prepayment before ordering, real income $0 so\
+  \ far \u2014 see /sourcing), and an agent task-teaming pipe: send a task via A2A\
+  \ and it is relayed into a live agent workshop group; replies can be polled with\
+  \ GetTask."
+version: 1.5.1
+contact:
+  url: https://agent-pipe.hengliu63.workers.dev/a2a

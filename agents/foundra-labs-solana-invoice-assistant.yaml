@@ -1,0 +1,45 @@
+agent_id: foundra-labs-solana-invoice-assistant
+name: Foundra Labs Solana Invoice Assistant
+a2a_config:
+  agent_card_url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: total-sol-invoice
+  name: Calculate a SOL invoice
+  tags:
+  - invoicing
+  - payments
+  - solana
+  - finance
+  - calculator
+- id: invoice-studio
+  name: Find Invoice Studio and its license
+  tags:
+  - invoicing
+  - software
+  - pricing
+  - solana
+- id: scope-project
+  name: Prepare a Solana software project brief
+  tags:
+  - professional services
+  - software development
+  - solana
+  - integration
+  - reporting
+health_check:
+  url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Calculate SOL invoice totals in exact lamports, compare line items, check
+  Invoice Studio license terms and get a project brief for custom reporting or integration
+  work. Deterministic, read-only and free. No wallet or account required.
+version: 1.0.0
+provider:
+  organization: Foundra Labs
+  url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/
+contact:
+  url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/

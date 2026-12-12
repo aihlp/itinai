@@ -1,0 +1,27 @@
+agent_id: bitpont-bridge-directory
+name: Bitpont Bridge Directory
+a2a_config:
+  agent_card_url: https://www.bitpont.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: bridge-directory
+  name: Look up a Bridge asset or pair
+  tags:
+  - bridge
+  - token identity
+  - catalogue
+health_check:
+  url: https://www.bitpont.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Find the exact identity and public Bitpont URL of a saved Bridge asset
+  or a directional cross-chain pair.
+version: 1.0.0
+provider:
+  organization: Bitpont
+  url: https://www.bitpont.com/
+contact:
+  url: https://www.bitpont.com/
