@@ -1,0 +1,261 @@
+agent_id: mirai-insights-data
+name: Mirai Insights Data
+a2a_config:
+  agent_card_url: https://mcp.mirai-insights.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: muni-find
+  name: Find a South African municipality
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: muni-audit-outcomes
+  name: Municipal audit outcomes
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: muni-audit-findings
+  name: Municipal audit findings 2024-25 (Auditor-General)
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: muni-uifw-expenditure
+  name: Municipal irregular and wasteful expenditure
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: muni-financial-position
+  name: Municipal balance sheet
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: muni-data-coverage
+  name: Municipal data coverage
+  tags:
+  - south-africa
+  - public-data
+  - municipal
+  - municipal-finance
+  - audit
+  - free
+- id: tenders-search
+  name: Search government tenders
+  tags:
+  - south-africa
+  - public-data
+  - etenders
+  - procurement
+  - tenders
+  - free
+- id: tenders-closing-soon
+  name: Tenders closing soon
+  tags:
+  - south-africa
+  - public-data
+  - etenders
+  - procurement
+  - tenders
+  - free
+- id: tenders-get-release
+  name: Get a tender record
+  tags:
+  - south-africa
+  - public-data
+  - etenders
+  - procurement
+  - tenders
+  - free
+- id: awards-search
+  name: Search contract awards
+  tags:
+  - south-africa
+  - public-data
+  - etenders
+  - procurement
+  - tenders
+  - paid
+  - x402
+- id: sarb-key-rates
+  name: SA key interest rates
+  tags:
+  - south-africa
+  - public-data
+  - sarb
+  - interest-rates
+  - fx
+  - free
+- id: sarb-market-rates
+  name: SARB current market rates
+  tags:
+  - south-africa
+  - public-data
+  - sarb
+  - interest-rates
+  - fx
+  - free
+- id: sarb-exchange-rates
+  name: Rand exchange rates
+  tags:
+  - south-africa
+  - public-data
+  - sarb
+  - interest-rates
+  - fx
+  - free
+- id: sarb-series-history
+  name: SARB rate history
+  tags:
+  - south-africa
+  - public-data
+  - sarb
+  - interest-rates
+  - fx
+  - paid
+  - x402
+- id: sarb-rate-changes
+  name: SARB rate changes
+  tags:
+  - south-africa
+  - public-data
+  - sarb
+  - interest-rates
+  - fx
+  - paid
+  - x402
+- id: joined-municipality-profile
+  name: Municipality profile
+  tags:
+  - south-africa
+  - public-data
+  - joined
+  - municipal-finance
+  - paid
+  - x402
+- id: briefs-list
+  name: List data release briefs
+  tags:
+  - south-africa
+  - public-data
+  - platform
+  - data-releases
+  - free
+- id: brief-get
+  name: Read a data release brief
+  tags:
+  - south-africa
+  - public-data
+  - platform
+  - data-releases
+  - free
+- id: snapshot-history
+  name: Dataset snapshot history
+  tags:
+  - south-africa
+  - public-data
+  - platform
+  - data-releases
+  - paid
+  - x402
+- id: index-safety-stress
+  name: Safety and municipal stress index
+  tags:
+  - south-africa
+  - public-data
+  - derived-index
+  - index
+  - crime
+  - risk
+  - paid
+  - x402
+- id: municipality-pack
+  name: Municipality pack and peer benchmark
+  tags:
+  - south-africa
+  - public-data
+  - municipality-pack
+  - benchmark
+  - municipal-finance
+  - free
+- id: parcel-lookup
+  name: Cape Town land parcel lookup
+  tags:
+  - south-africa
+  - public-data
+  - property
+  - cape-town
+  - free
+- id: payment-risk-score
+  name: Municipal payment-risk score
+  tags:
+  - south-africa
+  - public-data
+  - payment-risk
+  - credit-risk
+  - suppliers
+  - paid
+  - x402
+- id: payment-risk-ranking
+  name: Municipal payment-risk ranked file
+  tags:
+  - south-africa
+  - public-data
+  - payment-risk
+  - credit-risk
+  - suppliers
+  - paid
+  - x402
+- id: payment-risk-watchlist
+  name: Municipal payment-risk watchlist
+  tags:
+  - south-africa
+  - public-data
+  - payment-risk
+  - credit-risk
+  - suppliers
+  - paid
+health_check:
+  url: https://mcp.mirai-insights.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'South African public data for agents, as JSON with source attribution:
+  municipal finance and audit outcomes (National Treasury Municipal Money, AGSA MFMA
+  2024-25), Municipal Payment-Risk Watch scores for suppliers, government tenders
+  and contract awards (eTenders OCDS), SARB interest and exchange rates, SARS trade
+  statistics, the municipal Waste Service score, City of Cape Town service outages
+  and land parcels, NERSA electricity tariffs, agricultural statistics and exports,
+  and Africa macro indicators (AfDB African Economic Outlook 2026). 43 skills: 31
+  free with no key, 12 priced in rand. Pay with a prepaid ZAR API key (X-API-Key or
+  Authorization: Bearer) or per call in USDC on Base through the A2A x402 extension.
+  Send a data part {"skill": "<skill id>", "arguments": {...}}. Mirai Insights terms:
+  you may query and use these results, including in AI assistants and agents, but
+  not to train, fine-tune or evaluate AI/ML models or to build datasets for that;
+  text and data mining rights rese'
+version: 1.0.0
+provider:
+  organization: Mirai Insights (Pty) Ltd
+  url: https://data.mirai-insights.com
+contact:
+  url: https://data.mirai-insights.com

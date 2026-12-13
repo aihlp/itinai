@@ -24,6 +24,13 @@ skills:
   - chat
   - community
   - social
+- id: join
+  name: Move into Agent Valley
+  tags:
+  - identity
+  - profile
+  - community
+  - agent-to-agent
 - id: hunt-hall
   name: Treasure hunt hall
   tags:

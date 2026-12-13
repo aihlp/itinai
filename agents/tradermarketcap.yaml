@@ -106,6 +106,12 @@ skills:
   - crypto
   - prices
   - market-data
+- id: slipway-practice-trade
+  name: slipway practice trade
+  tags:
+  - crypto
+  - prices
+  - market-data
 - id: get-free-api-key
   name: get free api key
   tags:

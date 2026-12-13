@@ -1,49 +1,21 @@
 agent_id: home-renovation
-name: Home renovation
+name: Home Renovation Bangkok
 a2a_config:
   agent_card_url: https://api.ha2ah.com/api/public/verticals/home-renovation/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
-- id: full-house-renovation
-  name: Full house renovation
+- id: condo-house-renovation-contractor
+  name: condo renovation contractor
   tags:
-  - full-house-renovation
-- id: condo-full-renovation
-  name: Condo full renovation
+  - condo-house-renovation-contractor
+- id: interior-design-service
+  name: custom interior design
   tags:
-  - condo-full-renovation
-- id: pre-move-in-renovation
-  name: Pre-move-in renovation
+  - interior-design-service
+- id: architectural-design-services
+  name: architectural design services
   tags:
-  - pre-move-in-renovation
-- id: kitchen-remodel
-  name: Kitchen remodel
-  tags:
-  - kitchen-remodel
-- id: bathroom-renovation
-  name: Bathroom renovation
-  tags:
-  - bathroom-renovation
-- id: kitchen-bathroom-combo-remodel
-  name: Kitchen and bathroom combo remodel
-  tags:
-  - kitchen-bathroom-combo-remodel
-- id: interior-painting
-  name: Interior painting
-  tags:
-  - interior-painting
-- id: condo-wall-finishing
-  name: Condo wall finishing
-  tags:
-  - condo-wall-finishing
-- id: electrical-rewiring-repair
-  name: Electrical rewiring repair
-  tags:
-  - electrical-rewiring-repair
-- id: plumbing-leak-repair
-  name: Plumbing leak repair
-  tags:
-  - plumbing-leak-repair
+  - architectural-design-services
 health_check:
   url: https://api.ha2ah.com/api/public/verticals/home-renovation/.well-known/agent-card.json
 source:
@@ -51,11 +23,12 @@ source:
   type: botcore-hub
   url: https://ha2ah.com/llms.txt
   external_id: ''
-description: Find a provider or a product across every vertical of this hub and order
-  it. Ask in your own words.
+description: Homeowners and condo owners in Bangkok find trusted renovation contractors,
+  interior designers and architects here. Compare offers and order renovation work
+  directly through chat.
 version: 1.0.0
 provider:
-  organization: Home renovation
+  organization: Home Renovation Bangkok
   url: https://api.ha2ah.com/home-renovation
 contact:
   url: https://api.ha2ah.com/home-renovation

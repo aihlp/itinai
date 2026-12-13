@@ -39,6 +39,22 @@ skills:
   - trx
   - swap
   - privacy
+- id: btc-xmr-atomic-comparison
+  name: BTC to XMR atomic swap comparison
+  tags:
+  - bitcoin
+  - monero
+  - btc
+  - xmr
+  - atomic-swap
+  - self-custody
+  - eigenwallet
+- id: receipt-guidance
+  name: Check a swap receipt offline
+  tags:
+  - nkip-0001
+  - receipt
+  - settlement
 health_check:
   url: https://zornado.cash/.well-known/agent-card.json
 source:
@@ -46,10 +62,9 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: No-account, keyless cross-chain crypto swap service covering 210 live
-  pairs across BTC, ETH, SOL, TRX, USDC, USDT, Monero (XMR), shielded Zcash (Orchard
-  u1), and Hyperliquid UZEC. 0% Zornado service fee up to $100 USD on standard routes,
-  signed quotes, 20% ZEC partner referral share, and a Tor v3 onion mirror.
+description: Compare cross-chain swap estimates without an account or API key. A2A
+  requests are read-only. Zornado holds deposits until payout or refund. For continuous
+  self-custody, ask about a separate BTC to XMR atomic swap in eigenwallet.
 version: 1.5.1
 provider:
   organization: Zornado

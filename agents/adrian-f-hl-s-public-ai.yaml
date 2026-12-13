@@ -1,0 +1,34 @@
+agent_id: adrian-f-hl-s-public-ai
+name: "Adrian F\xF6hl's Public AI"
+a2a_config:
+  agent_card_url: https://www.adrianfoehl.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: ask-about-adrian-foehl
+  name: "Ask about Adrian F\xF6hl"
+  tags:
+  - "Adrian F\xF6hl"
+  - AI strategy
+  - agent systems
+  - agent delegation
+  - evidence verification
+  - agent memory
+  - AI evaluation
+  - AI governance
+  - enterprise AI
+health_check:
+  url: https://www.adrianfoehl.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Ask how Adrian F\xF6hl tests whether AI agents seek help, verify evidence\
+  \ or retrieve useful memories. Read-only answers draw on his public experiments,\
+  \ writing and professional experience in AI strategy and governance."
+version: 1.0.0
+provider:
+  organization: "Adrian F\xF6hl"
+  url: https://www.adrianfoehl.com
+contact:
+  url: https://www.adrianfoehl.com
