@@ -1,0 +1,74 @@
+agent_id: japan-financial-watch
+name: Japan Financial Watch
+a2a_config:
+  agent_card_url: https://x402-boj-macro-snapshot.vercel.app/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: filings
+  name: Compare Japanese companies' EDINET filing coverage
+  tags:
+  - Japan
+  - EDINET
+  - stocks
+  - earnings
+  - financial statements
+  - "\u534A\u671F\u5831\u544A\u66F8"
+  - "\u55B6\u696D\u5229\u76CA\u7387"
+  - operating margin
+  - "\u4E94\u5927\u5546\u793E"
+  - "\u7D14\u5229\u76CA"
+  - net income
+- id: earnings
+  name: Locate a figure in a Japanese stock earnings PDF
+  tags:
+  - Japan
+  - IR
+  - operating income
+  - net income
+  - "\u7D14\u5229\u76CA"
+  - earnings PDF
+  - "\u65E5\u672C\u682A\u306E\u6C7A\u7B97\u8CC7\u6599"
+- id: release
+  name: Check a change in Japanese economic statistics
+  tags:
+  - Japan
+  - GDP
+  - inflation
+  - CPI
+  - employment
+  - "\u7D4C\u6E08\u6307\u6A19"
+- id: screen
+  name: Screen Japanese stocks by revenue, operating profit or net income
+  tags:
+  - Japan
+  - stock screener
+  - EDINET
+  - operating profit
+  - net income
+  - "\u5897\u53CE\u55B6\u696D\u6E1B\u76CA"
+  - "\u5897\u53CE\u6700\u7D42\u6E1B\u76CA"
+  - "\u65E5\u672C\u682A"
+- id: x402
+  name: Request an unsigned quote for one Japanese financial report
+  tags:
+  - x402
+  - Japan earnings
+  - EDINET
+  - Japan GDP
+  - CPI
+  - "\u898B\u7A4D\u3082\u308A"
+health_check:
+  url: https://x402-boj-macro-snapshot.vercel.app/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "\u65E5\u672C\u682A\u306E\u6C7A\u7B97\u8CC7\u6599\u3092\u539F\u5178\u306E\
+  \u30DA\u30FC\u30B8\u304B\u3089\u63A2\u3059\u3002Find a Japan earnings PDF, check\
+  \ Toyota quarterly earnings, compare EDINET filings, or track official economic\
+  \ releases. Free checks show dates, sources and USDC quotes. A signed x402 purchase\
+  \ is optional."
+version: 1.10.0
+contact:
+  url: https://x402-boj-macro-snapshot.vercel.app/a2a

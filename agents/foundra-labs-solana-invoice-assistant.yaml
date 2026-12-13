@@ -4,6 +4,15 @@ a2a_config:
   agent_card_url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/.well-known/agent-card.json
   protocol_version: 0.3.0
 skills:
+- id: service-prices
+  name: Compare fixed-price reporting and import services
+  tags:
+  - supplier CSV
+  - rental cash flow
+  - rent roll
+  - T12
+  - NOI
+  - invoice reconciliation
 - id: total-sol-invoice
   name: Calculate a SOL invoice
   tags:
@@ -19,6 +28,17 @@ skills:
   - software
   - pricing
   - solana
+- id: commercial-licensing
+  name: Find commercial licenses and pilots
+  tags:
+  - commercial licensing
+  - Proof of Engagement
+  - Mesh
+  - Intactr
+  - software
+  - Aura
+  - prediction market app
+  - oracle evaluation
 - id: scope-project
   name: Prepare a Solana software project brief
   tags:
@@ -34,12 +54,12 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: Calculate SOL invoice totals in exact lamports, compare line items, check
-  Invoice Studio license terms and get a project brief for custom reporting or integration
-  work. Deterministic, read-only and free. No wallet or account required.
-version: 1.0.0
+description: Calculate exact SOL invoice totals and look up prices, scope and examples
+  for supplier CSV imports, rental cash flow, rent roll and T12 reports, reconciliation
+  and software licenses. Free, read-only and wallet-free.
+version: 1.3.0
 provider:
   organization: Foundra Labs
-  url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/
+  url: https://shop.foundralabs.com/
 contact:
-  url: https://foundra-labs-software-commissions.supportivecoach1.chatgpt.site/
+  url: https://shop.foundralabs.com/

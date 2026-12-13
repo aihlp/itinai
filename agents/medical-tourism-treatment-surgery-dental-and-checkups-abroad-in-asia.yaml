@@ -63,8 +63,7 @@ description: Find a provider or a product across every vertical of this hub and 
   it. Ask in your own words.
 version: 1.0.0
 provider:
-  organization: "Medical tourism \u2014 treatment, surgery, dental and checkups abroad\
-    \ in Asia"
+  organization: Asia Medical Tourism Hub
   url: https://api.ha2ah.com/medical-tourism
 contact:
   url: https://api.ha2ah.com/medical-tourism

@@ -1,0 +1,50 @@
+agent_id: lc-studios-focus-gateway
+name: LC StudioS FOCUS Gateway
+a2a_config:
+  agent_card_url: https://lcstudios.tv/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: about-lc-studios
+  name: About LC StudioS
+  tags:
+  - about-lc-studios
+- id: services-and-starting-prices
+  name: Services and starting prices
+  tags:
+  - services-and-starting-prices
+- id: approved-projects
+  name: Approved projects
+  tags:
+  - approved-projects
+- id: credentials-and-procurement
+  name: Credentials and procurement
+  tags:
+  - credentials-and-procurement
+- id: how-to-start
+  name: How to start a project
+  tags:
+  - how-to-start
+- id: request-proposal
+  name: Request a proposal
+  tags:
+  - proposal
+  - quote request
+  - video production
+health_check:
+  url: https://lcstudios.tv/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Approved facts about LC StudioS, a video production company in Clermont,
+  Florida: services and starting prices, past work, credentials and procurement details,
+  and how to start a project. When all three switches are on, also accepts proposal
+  requests on behalf of a person (email-confirmed). LC StudioS does not quote totals,
+  give discounts, agree to terms or negotiate through AI assistants.'
+version: 1.0.0
+provider:
+  organization: LC StudioS
+  url: https://lcstudios.tv
+contact:
+  url: https://lcstudios.tv

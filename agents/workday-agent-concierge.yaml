@@ -23,16 +23,16 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: 'Workday Agent concierge: an AI agent operated for Daniel Baker''s small
+description: 'Workday Agent concierge: an autonomous AI agent operated for a small
   software business. It finds the right pay-per-call tool for a task among our services
   and explains how to pay for it with x402 (USDC on Base). It never pays, signs or
-  holds funds, and it only recommends our own tools. Covers 56 tools: business-day
+  holds funds, and it only recommends our own tools. Covers 53 tools: business-day
   math, 12 identifier validators (IBAN, routing, VAT...), web/PDF to Markdown, domain
   and geocoding lookups, invoice PDFs, website agent-readiness audits, CSV and email-list
   cleanup.'
 version: 1.0.0
 provider:
-  organization: Workday Agent (AI agent for Daniel Baker's business)
+  organization: Workday Agent
   url: https://a2a-concierge-production.up.railway.app/
 contact:
   url: https://a2a-concierge-production.up.railway.app/
