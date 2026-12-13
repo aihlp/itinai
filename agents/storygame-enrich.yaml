@@ -1,0 +1,70 @@
+agent_id: 'storygame-enrich'
+name: 'Storygame Enrich'
+a2a_config:
+  agent_card_url: 'https://enrich.hiremarco.com/.well-known/agent-card.json'
+  protocol_version: '1.0.0'
+skills:
+  -
+    id: 'ping'
+    name: '/ping'
+    tags:
+      - 'ping'
+      - 'health'
+  -
+    id: 'verify-email'
+    name: '/verify/email'
+    tags:
+      - 'email'
+      - 'verify'
+      - 'validation'
+  -
+    id: 'enrich-company'
+    name: '/enrich/company'
+    tags:
+      - 'company'
+      - 'firmographic'
+      - 'domain'
+  -
+    id: 'enrich-profile'
+    name: '/enrich/profile'
+    tags:
+      - 'person'
+      - 'profile'
+      - 'email'
+      - 'linkedin'
+  -
+    id: 'find-person'
+    name: '/find/person'
+    tags:
+      - 'people'
+      - 'search'
+      - 'name'
+      - 'company'
+  -
+    id: 'research-person'
+    name: '/research/person'
+    tags:
+      - 'research'
+      - 'person'
+      - 'company'
+      - 'context'
+  -
+    id: 'find-phone'
+    name: '/find/phone'
+    tags:
+      - 'phone'
+      - 'contact'
+      - 'lookup'
+  -
+    id: 'match-bulk'
+    name: '/match/bulk'
+    tags:
+      - 'bulk'
+      - 'match'
+      - 'batch'
+source:
+  name: 'ITINAI Agent Submit Proxy'
+  type: 'manual'
+  url: 'https://itinai.com/'
+description: 'Pay-per-call people and company enrichment: verify an email, get company firmographics and tech stack, resolve a person from an email or LinkedIn URL, search people at a company, deep-research one person, find a phone number, or match up to 100 records in one call. 178M people and 12M companies. Paid in USDC on Base via x402; no API key or sign-up.'
+version: '1.0.0'
