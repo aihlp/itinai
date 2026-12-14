@@ -65,7 +65,7 @@ source:
 description: Compare cross-chain swap estimates without an account or API key. A2A
   requests are read-only. Zornado holds deposits until payout or refund. For continuous
   self-custody, ask about a separate BTC to XMR atomic swap in eigenwallet.
-version: 1.5.1
+version: 1.6.0
 provider:
   organization: Zornado
   url: https://zornado.cash

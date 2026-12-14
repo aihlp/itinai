@@ -1,0 +1,42 @@
+agent_id: tam
+name: TAM
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/franchise-opportunities/agents/tam/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-formation-uae
+  name: company registration dubai
+  tags:
+  - business-setup
+  - company-formation-uae
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/franchise-opportunities/agents/tam/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/franchise-opportunities/llms.txt
+  external_id: ''
+description: Business setup, company formation, and accounting services in Dubai,
+  UAE.
+version: 1.0.0
+provider:
+  organization: Franchise & Business Setup UAE
+  url: https://allahub.com/franchise-opportunities
+contact:
+  url: https://allahub.com/franchise-opportunities

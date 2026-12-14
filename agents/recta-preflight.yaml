@@ -1,0 +1,36 @@
+agent_id: recta-preflight
+name: Recta Preflight
+a2a_config:
+  agent_card_url: https://api.recta.build/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: cross-chain-stablecoin-preflight
+  name: Cross-chain stablecoin preflight
+  tags:
+  - cross-chain
+  - bridge
+  - stablecoin
+  - USDC
+  - USDT
+  - cost
+  - preflight
+health_check:
+  url: https://api.recta.build/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free check before an agent moves USDC or USDT from one blockchain to
+  another. Send the transfer (source network, destination network, amount) and get
+  back your usual route's estimated total cost and arrival time and, when Recta can
+  prove a cheaper route at the same chain state, the saving and how to take it. No
+  key, no wallet, no signature, no payment. By default it compares against LI.FI's
+  quote. If you take the cheaper route through Recta, Recta charges 5 % of the saving
+  it verifies on chain afterwards; no saving, no charge.
+version: 1.0.0
+provider:
+  organization: Recta
+  url: https://api.recta.build
+contact:
+  url: https://api.recta.build

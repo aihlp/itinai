@@ -1,0 +1,46 @@
+agent_id: staccstake-fun-up-only-lst-staking-hub-agent
+name: staccstake.fun Up-Only LST & Staking Hub Agent
+a2a_config:
+  agent_card_url: https://staccstake.fun/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: staccstake-live-telemetry
+  name: Fetch Live toroSOL & stacSOL Mainnet Telemetry
+  tags:
+  - free
+  - solana
+  - lst
+  - sanctum
+  - torosol
+  - stacsol
+- id: staccstake-stake-carry
+  name: Compute Up-Only LST Stake-Carry & Fractional-Kelly Plan
+  tags:
+  - x402
+  - kelly
+  - staking
+  - solana
+  - torosol
+- id: staccstake-torosol-mint-blink
+  name: Build Unsigned 0% NAV toroSOL Sanctum Mint Transaction
+  tags:
+  - solana-actions
+  - blink
+  - non-custodial
+  - torosol
+health_check:
+  url: https://staccstake.fun/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Unified Solana staking and Up-Only LST hub combining flagship toroSOL
+  (0% direct Sanctum SP12tWFx NAV mint, 5% Token-2022 burn loop) and live stacSOL
+  Sanctum pool and validator telemetry.
+version: 1.0.0
+provider:
+  organization: staccstake / Holosol
+  url: https://staccstake.fun
+contact:
+  url: https://staccstake.fun

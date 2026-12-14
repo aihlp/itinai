@@ -246,8 +246,8 @@ description: 'South African public data for agents, as JSON with source attribut
   and contract awards (eTenders OCDS), SARB interest and exchange rates, SARS trade
   statistics, the municipal Waste Service score, City of Cape Town service outages
   and land parcels, NERSA electricity tariffs, agricultural statistics and exports,
-  and Africa macro indicators (AfDB African Economic Outlook 2026). 43 skills: 31
-  free with no key, 12 priced in rand. Pay with a prepaid ZAR API key (X-API-Key or
+  and Africa macro indicators (AfDB African Economic Outlook 2026). 50 skills: 31
+  free with no key, 19 priced in rand. Pay with a prepaid ZAR API key (X-API-Key or
   Authorization: Bearer) or per call in USDC on Base through the A2A x402 extension.
   Send a data part {"skill": "<skill id>", "arguments": {...}}. Mirai Insights terms:
   you may query and use these results, including in AI assistants and agents, but
