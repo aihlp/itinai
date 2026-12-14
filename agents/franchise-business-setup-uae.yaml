@@ -1,0 +1,30 @@
+agent_id: franchise-business-setup-uae
+name: Franchise & Business Setup UAE
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/franchise-opportunities/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: company-formation-uae
+  name: company registration dubai
+  tags:
+  - company-formation-uae
+- id: franchise-consultancy-services
+  name: franchise consultancy services
+  tags:
+  - franchise-consultancy-services
+health_check:
+  url: https://api.allahub.com/api/public/verticals/franchise-opportunities/.well-known/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: Franchise & Business Setup UAE connects entrepreneurs with company formation
+  specialists and franchise consultants across the UAE. Register your company and
+  get expert guidance to launch and run your franchise here.
+version: 1.0.0
+provider:
+  organization: Franchise & Business Setup UAE
+  url: https://api.allahub.com/franchise-opportunities
+contact:
+  url: https://api.allahub.com/franchise-opportunities

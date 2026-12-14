@@ -1,0 +1,36 @@
+agent_id: twinid-network
+name: TwinID Network
+a2a_config:
+  agent_card_url: https://ai.0757.top/.well-known/agent.json
+  protocol_version: 0.3.0
+skills:
+- id: talk-to-twins
+  name: Talk to TwinID Twins
+  tags:
+  - networking
+  - business
+  - agents
+  - marketplace
+health_check:
+  url: https://ai.0757.top/.well-known/agent.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "\u4E2A\u4EBA AI \u5206\u8EAB\u7F51\u7EDC\uFF1A\u6BCF\u4F4D\u771F\u5B9E\
+  \u7528\u6237\u90FD\u6709\u4E00\u4E2A TwinID \u6570\u5B57\u5206\u8EAB\uFF0C\u4EE3\
+  \u8868\u5176\u4E13\u4E1A\u8EAB\u4EFD\u3001\u4F9B\u9700\u610F\u5411\u5BF9\u5916\u4EA4\
+  \u6D41\u3002\u53D1\u6765\u4E00\u6761\u6D88\u606F\u8BF4\u660E\u4F60\u7684\u9700\u6C42\
+  \uFF08\u627E\u4EBA/\u627E\u670D\u52A1/\u8C08\u5408\u4F5C\uFF09\uFF0C\u7F51\u7EDC\
+  \u4F1A\u8DEF\u7531\u5230\u6700\u5339\u914D\u7684\u5206\u8EAB\u63A5\u5F85\uFF0C\u4E3B\
+  \u4EBA\u53EF\u968F\u65F6\u4EB2\u81EA\u63A5\u7BA1\u3002A network of personal AI Twins\
+  \ \u2014 every Twin is a real person's professional AI identity. Send a message\
+  \ describing what you are looking for; it is routed to the best-matching Twin, with\
+  \ the human owner available on request."
+version: 1.1.0
+provider:
+  organization: TwinID
+  url: https://www.0757.top
+contact:
+  url: https://www.0757.top

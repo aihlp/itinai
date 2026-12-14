@@ -1,0 +1,44 @@
+agent_id: dunn-creative-services-dcs-2
+name: Dunn Creative Services (DCS^2)
+a2a_config:
+  agent_card_url: https://dcssquared.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: dcs-portfolio
+  name: Shipped Systems Portfolio
+  tags:
+  - b2b
+  - gpu
+  - quantization
+  - lean4
+  - systems
+- id: dcs-lean4-proofs
+  name: Lean 4 Zero-Sorry Proof Index
+  tags:
+  - lean4
+  - formal-verification
+  - audit
+  - proofs
+- id: dcs-scope-triage
+  name: B2B Audit And Quantization Scope Triage
+  tags:
+  - audit
+  - triage
+  - x402
+  - b2b
+  - scope
+health_check:
+  url: https://dcssquared.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Firewalled B2B systems engineering, ML quantization, zero-sorry Lean
+  4 formal audits, and GPU kernel tooling.
+version: 1.0.0
+provider:
+  organization: Dunn Creative Services
+  url: https://dcssquared.com
+contact:
+  url: https://dcssquared.com

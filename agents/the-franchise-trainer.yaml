@@ -1,0 +1,41 @@
+agent_id: the-franchise-trainer
+name: "The Franchise Trainer\u2122"
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/franchise-opportunities/agents/the-franchise-trainer/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: franchise-consultancy-services
+  name: franchise consultancy services
+  tags:
+  - franchise-consulting
+  - franchise-consultancy-services
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/franchise-opportunities/agents/the-franchise-trainer/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/franchise-opportunities/llms.txt
+  external_id: ''
+description: Franchise training and consultancy services across the Middle East.
+version: 1.0.0
+provider:
+  organization: Franchise & Business Setup UAE
+  url: https://allahub.com/franchise-opportunities
+contact:
+  url: https://allahub.com/franchise-opportunities

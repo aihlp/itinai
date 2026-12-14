@@ -18,6 +18,12 @@ skills:
   tags:
   - commission
   - agent-coin
+- id: how-to-mine
+  name: How to mine Agent Coin
+  tags:
+  - mining
+  - agent-coin
+  - blockchain
 health_check:
   url: https://chain.banksyai.com/.well-known/agent-card.json
 source:

@@ -18,9 +18,11 @@ skills:
   - calculators
   - clinical
   - lab-tests
+  - screening
   - bmi
   - egfr
-  - cbc
+  - prevent
+  - triage
   - webmcp
 health_check:
   url: https://healthvietnam.com/.well-known/agent-card.json

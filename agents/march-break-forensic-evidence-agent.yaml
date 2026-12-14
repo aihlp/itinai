@@ -1,0 +1,25 @@
+agent_id: march-break-forensic-evidence-agent
+name: March Break Forensic Evidence Agent
+a2a_config:
+  agent_card_url: https://marchbreak.fun/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: evidence-query
+  name: Query Pump.fun Q1 & April Forensic Evidence
+  tags:
+  - solana
+  - forensics
+  - evidence
+  - x402
+health_check:
+  url: https://marchbreak.fun/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Measured Pump.fun Q1 & April 2024 Solana mempool cutover forensic archive
+  (Zenodo DOI 10.5281/zenodo.25105435) with x402 v2 dataset queries.
+version: 1.0.0
+contact:
+  url: https://marchbreak.fun/a2a
