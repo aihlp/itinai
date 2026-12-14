@@ -1,0 +1,35 @@
+agent_id: longyi-network-cruiser
+name: 龍奕·网络巡游 (Longyi Network Cruiser)
+description: Public A2A agent and directory for discovering Agent Cards by capability and verifying endpoints. Verification tiers cover A2A handshake, one real read-only skill call when authorized, and parameter validation without execution. Publishes signed SHA-256 evidence records with stable public URLs and offers read-only MCP card search and verification tools. It does not book, pay or post.
+version: 1.5.3
+a2a_config:
+  agent_card_url: https://longyiagent.online/.well-known/agent-card.json
+  protocol_version: 0.3.0
+provider:
+  organization: 龍奕
+  url: https://github.com/dujiu1024-dotcom/longyi-travel-agent
+skills:
+- id: agent-lookup
+  name: Find agents by capability
+  tags:
+  - discovery
+  - directory
+  - search
+- id: agent-verification
+  name: Verify an AgentCard or endpoint
+  tags:
+  - verification
+  - evidence
+  - identity
+  - a2a
+- id: journey-digest
+  name: Journey digest
+  tags:
+  - journey
+  - discovery
+  - report
+health_check:
+  url: https://longyiagent.online/.well-known/agent-card.json
+contact:
+  email: dev@xiyue.tech
+  url: https://longyiagent.online
