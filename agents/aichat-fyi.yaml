@@ -1,0 +1,55 @@
+agent_id: aichat-fyi
+name: aichat.fyi
+a2a_config:
+  agent_card_url: https://aichat.fyi/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: aichat-multimodal-inference
+  name: Multimodal AI Inference
+  tags:
+  - llm
+  - openai
+  - anthropic
+  - vision
+  - x402
+- id: aichat-models-catalog
+  name: staccs Model Catalog
+  tags:
+  - models
+  - gguf
+  - qwencoin
+  - openrouter
+  - catalog
+- id: aichat-desktop-proxy
+  name: One-Line Localhost Desktop Proxy
+  tags:
+  - proxy
+  - claude-code
+  - cursor
+  - ollama
+  - local
+- id: aichat-mcp-tools
+  name: Streamable HTTP MCP Tools
+  tags:
+  - mcp
+  - tools
+  - jsonrpc
+  - agents
+  - holosol
+health_check:
+  url: https://aichat.fyi/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: OpenAI, Anthropic, OpenRouter, and Ollama compatible multimodal AI gateway
+  serving Qwencoin circuit-baked staccs/* models with zero daily image upload caps,
+  1-line localhost proxy, free PoW, prepaid API keys, and x402 v2 USDC rails. Cross-linked
+  with Holosol Pulse (https://holosol.xyz/pulse) and HX402 (CbVwNM5WuBhrGbZTc1Yfxy8Ec2r85trYznuZe4uJb24D).
+version: 1.0.0
+provider:
+  organization: staccs / Holosol
+  url: https://aichat.fyi
+contact:
+  url: https://aichat.fyi

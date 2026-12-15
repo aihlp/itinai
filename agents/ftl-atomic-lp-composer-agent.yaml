@@ -1,0 +1,219 @@
+agent_id: ftl-atomic-lp-composer-agent
+name: FTL Atomic LP & Composer Agent
+a2a_config:
+  agent_card_url: https://ftl.holosol.xyz/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: lp-zap-in
+  name: Build atomic 1-tx Solana LP zap-in via lp-zap v4
+  tags:
+  - lp-zap
+  - solana
+  - liquidity
+  - composer
+  - defi
+- id: lp-zap-out
+  name: Build 1-tx atomic Solana LP zap-out to SOL or USDC
+  tags:
+  - solana
+  - lp-zap
+  - liquidity
+  - defi
+  - atomic
+- id: lp-rebalance
+  name: Rebalance Solana CLMM or DLMM LP range atomically
+  tags:
+  - solana
+  - defi
+  - lp-zap
+  - clmm
+  - dlmm
+- id: lp-migrate
+  name: Migrate Solana LP atomically across 37 DEX venues
+  tags:
+  - lp-zap
+  - lp-migrate
+  - solana
+  - defi
+  - composer
+- id: composer-intent
+  name: Compile Solana intent into simulated atomic lp-zap v0 tx
+  tags:
+  - solana
+  - composer
+  - lp-zap
+  - intent
+  - atomic
+- id: composer-batch
+  name: Compose up to 8 Solana CPI steps with live delta patching
+  tags:
+  - solana
+  - composer
+  - cpi
+  - lp-zap
+  - atomic
+- id: composer-learn
+  name: Analyze Solana programs via IDL and live transactions
+  tags:
+  - composer
+  - solana
+  - reverse-engineering
+  - idl
+  - lp-zap
+- id: composer-diagnose
+  name: Diagnose failed Solana transactions with repair hints
+  tags:
+  - solana
+  - composer
+  - forensics
+  - diagnostics
+  - lp-zap
+- id: composer-intercompose
+  name: Build atomic cross-program Solana DeFi combo transaction
+  tags:
+  - composer
+  - solana
+  - defi
+  - intercompose
+  - atomic
+- id: swap-atomic
+  name: Quote and build atomic 37-DEX Solana V0 swap via lp-zap
+  tags:
+  - solana
+  - swap
+  - dex
+  - atomic
+  - lp-zap
+- id: pools-hot
+  name: Scan hot 37-DEX Solana LP pools by velocity and inflow
+  tags:
+  - solana
+  - defi
+  - liquidity
+  - pools
+  - firehose
+- id: wallets-top-lps
+  name: Rank top Solana LP whales and live copy-LP zap signals
+  tags:
+  - solana
+  - wallets
+  - leaderboard
+  - whales
+  - copy-lp
+- id: holdings-xray
+  name: Inspect Solana wallet holdings, LP positions, and unwind
+  tags:
+  - solana
+  - holdings
+  - lp-positions
+  - das
+  - unwind
+- id: token-safety
+  name: Audit Solana mint risk, extensions, holders, and LP depth
+  tags:
+  - solana
+  - token
+  - safety
+  - audit
+  - token-2022
+- id: idl-decode
+  name: Decode Solana program IDLs and raw instructions
+  tags:
+  - solana
+  - idl
+  - decode
+  - anchor
+  - dex
+- id: launch-replay
+  name: Analyze on-chain launch tx into a cited replay timeline
+  tags:
+  - replay
+  - forensics
+  - launch
+  - timeline
+  - solana
+- id: rpc-benchmark
+  name: Run live multi-provider RPC latency and tip benchmarks
+  tags:
+  - benchmark
+  - rpc
+  - latency
+  - comparison
+  - solana
+- id: game-copy-lp
+  name: Rank verifiable Solana copy-LP whales and zaps
+  tags:
+  - game
+  - copy-lp
+  - solana
+  - lp-zap
+- id: game-fee-sniper
+  name: Scan live Solana LP pools by fee-yield and EV bps
+  tags:
+  - game
+  - fee-sniper
+  - solana
+  - lp-zap
+- id: game-kelly-lp
+  name: Compute fractional-Kelly Solana LP sizing and zap tx
+  tags:
+  - game
+  - kelly
+  - solana
+  - lp-zap
+- id: d-pumpswap-buy-via-prog-pfeeux
+  name: Compose Pumpswap buy via prog pfeeux atomic tx
+  tags:
+  - dynamic
+  - composer
+  - pumpswap
+  - composite
+  - cpi-chain
+- id: d-prog-raptord5-swap-via-pumpswap-prog-pfeeux
+  name: Compose Prog Raptord5 swap via pumpswap prog pfeeux atomic tx
+  tags:
+  - dynamic
+  - composer
+  - prog-raptord5
+  - composite
+  - cpi-chain
+- id: d-meteora-dbc-migration-damm-v2-via-meteora-damm-v2
+  name: Compose Meteora DBC migration damm v2 via meteora damm v2 tx
+  tags:
+  - dynamic
+  - composer
+  - meteora-dbc
+  - composite
+  - cpi-chain
+- id: d-prog-g7mvcm9y-swap-via-pumpswap-prog-pfeeux
+  name: Compose Prog G7mvcm9y swap via pumpswap prog pfeeux atomic tx
+  tags:
+  - dynamic
+  - composer
+  - prog-g7mvcm9y
+  - composite
+  - cpi-chain
+- id: d-prog-provf4pm-swap-tob-enhanced
+  name: Swap Prog Provf4pm swap tob enhanced Solana tx
+  tags:
+  - dynamic
+  - composer
+  - prog-provf4pm
+  - solana
+health_check:
+  url: https://ftl.holosol.xyz/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Real-time 37-DEX Solana LP firehose, non-custodial mainnet lp-zap v4
+  atomic composer (ETZVHjJsKTN6xdByfuEmaNmxmYDzpp8LmiTzpNqX4AnQ, 1 bp), and specialized
+  x402 v2 Solana + Base + X Layer DeFi micro-APIs powered by Holosol. Live telemetry:
+  https://holosol.xyz/pulse. On-chain T22 HX402 mint: CbVwNM5WuBhrGbZTc1Yfxy8Ec2r85trYznuZe4uJb24D.'
+version: 2.0.0
+provider:
+  organization: Holosol
+  url: https://holosol.xyz
+contact:
+  url: https://holosol.xyz

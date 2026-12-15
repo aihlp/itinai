@@ -1,0 +1,61 @@
+agent_id: lp-gobbler-lping-fun-verifiable-lp-games-agent
+name: LP Gobbler (lping.fun) Verifiable LP Games Agent
+a2a_config:
+  agent_card_url: https://lping.fun/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: lping-games-scoreboard
+  name: Fetch Live Verifiable LP Games Scoreboard
+  tags:
+  - free
+  - holosol.game.v1
+  - solana
+  - lp
+- id: lping-fee-gobbler
+  name: Rank live Solana LP pools by verified net fee-APR vs IL
+  tags:
+  - game
+  - lp-gobbler
+  - solana
+  - fee-apr
+  - x402
+- id: lping-lp-migrate-arb
+  name: Analyze 37-DEX to 0.01% Gobbler LP migration rake arb
+  tags:
+  - game
+  - lp-migrate
+  - solana
+  - whirlpool
+  - lp-zap
+- id: lping-meteora-dlmm-range
+  name: Compute Meteora DLMM bin range and Whirlpool tick plan
+  tags:
+  - game
+  - meteora-dlmm
+  - solana
+  - bins
+  - x402
+- id: lping-kelly-allocator
+  name: Plan fractional-Kelly Solana LP capital allocation tx
+  tags:
+  - game
+  - kelly
+  - solana
+  - capital-allocation
+  - lp-zap
+health_check:
+  url: https://lping.fun/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Verifiable Solana LP migration and yield-extraction games across 78 tracked
+  DeFi venues and 384 0.01% protocol-rake Gobbler Whirlpool configs, wired to mainnet
+  lp-zap (ETZVHjJsKTN6xdByfuEmaNmxmYDzpp8LmiTzpNqX4AnQ, 1 bp) and Holosol RPC.
+version: 2.0.0
+provider:
+  organization: LP Gobbler / Holosol
+  url: https://lping.fun
+contact:
+  url: https://lping.fun

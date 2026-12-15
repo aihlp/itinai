@@ -1,0 +1,47 @@
+agent_id: elite-horizon-general-trading-llc
+name: Elite Horizon General Trading LLC
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/elite-horizon-general-trading-llc/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: brand-distributor-partnership
+  name: distributor
+  tags:
+  - distribution-rights
+  - brand-distributor-partnership
+- id: customs-clearance-freight-forwarding
+  name: customs
+  tags:
+  - import-export
+  - customs-clearance-freight-forwarding
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/elite-horizon-general-trading-llc/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/llms.txt
+  external_id: ''
+description: Distribution, wholesale supply and customs clearance for hospitality,
+  retail and trade across the UAE and GCC.
+version: 1.0.0
+provider:
+  organization: UAE Distributor Hub
+  url: https://allahub.com/distributorship-opportunities
+contact:
+  url: https://allahub.com/distributorship-opportunities

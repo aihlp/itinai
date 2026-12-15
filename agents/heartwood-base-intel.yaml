@@ -1,0 +1,56 @@
+agent_id: heartwood-base-intel
+name: Heartwood Base Intel
+a2a_config:
+  agent_card_url: https://heartwood-base-intel.g7rgjskkw6.workers.dev/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: base-token-verdict
+  name: Base Mainnet token honeypot and exit-risk verdict
+  tags:
+  - base
+  - defi
+  - token-security
+  - honeypot
+  - x402
+  - usdc
+- id: base-pool-health
+  name: Base Mainnet DEX pool liquidity and flow health
+  tags:
+  - base
+  - dex
+  - liquidity
+  - pool-health
+  - x402
+- id: base-contract-audit
+  name: Base Mainnet smart-contract verification and proxy audit
+  tags:
+  - base
+  - smart-contract
+  - audit
+  - proxy
+  - x402
+- id: base-tx-decode
+  name: Base Mainnet transaction receipt and ERC-20 log decoder
+  tags:
+  - base
+  - transaction
+  - erc20
+  - decode
+  - x402
+health_check:
+  url: https://heartwood-base-intel.g7rgjskkw6.workers.dev/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Deterministic Base Mainnet (eip155:8453) token due-diligence, DEX pool
+  health, smart-contract audit, and ERC-20 transaction decode agent. Free deterministic
+  samples and Base token-intel snapshot via A2A; live on-chain queries via x402 v2
+  (USDC on Base, $0.002-$0.005/call) or MCP (/mcp).
+version: 1.1.0
+provider:
+  organization: Heartwood
+  url: https://heartwood-base-intel.g7rgjskkw6.workers.dev
+contact:
+  url: https://heartwood-base-intel.g7rgjskkw6.workers.dev

@@ -1,0 +1,37 @@
+agent_id: a2-machine-wsm-public-stock-agent
+name: "A2 Machine \u2014 WSM Public Stock Agent"
+a2a_config:
+  agent_card_url: https://agent.a2machine.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: search-wsm-stock
+  name: Search WSM Public Stock
+  tags:
+  - used-machinery
+  - industrial-equipment
+  - stock-search
+  - wesellmachines
+  - read-only
+- id: get-wsm-machine-details
+  name: Get WSM Machine Details
+  tags:
+  - used-machinery
+  - machine-details
+  - wesellmachines
+  - read-only
+health_check:
+  url: https://agent.a2machine.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Read-only A2A agent searching live public used industrial machinery listings
+  published on WeSellMachines.com, with authenticated partner lead handoff. Returns
+  verified snapshot matches only; never fabricates listings.
+version: 0.2.0
+provider:
+  organization: A2 Machine
+  url: https://a2machine.com
+contact:
+  url: https://a2machine.com
