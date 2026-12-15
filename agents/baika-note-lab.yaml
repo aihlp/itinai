@@ -1,0 +1,29 @@
+agent_id: baika-note-lab
+name: Baika Note Lab
+a2a_config:
+  agent_card_url: https://baika-tools.excellentseal5.chatgpt.site/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: yen-margin
+  name: Calculate a Japanese retail margin
+  tags:
+  - jpy
+  - pricing
+  - retail
+  - margin
+  - ecommerce
+health_check:
+  url: https://baika-tools.excellentseal5.chatgpt.site/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Calculate Japanese retail margins and break-even prices in JPY after
+  marketplace fees, shipping, discounts and returns. Free for one item per request.
+version: 1.0.0
+provider:
+  organization: Baika Note Lab
+  url: https://baika-tools.excellentseal5.chatgpt.site/
+contact:
+  url: https://baika-tools.excellentseal5.chatgpt.site/

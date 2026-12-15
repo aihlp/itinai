@@ -1,0 +1,60 @@
+agent_id: puntoseguro-life-health-insurance-comparison
+name: "PuntoSeguro \xB7 Life & Health Insurance Comparison"
+a2a_config:
+  agent_card_url: https://app.puntoseguro.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: list-life-insurance-quotes
+  name: Life insurance quotes by date of birth
+  tags:
+  - life-insurance
+  - quotes
+  - spain
+- id: get-life-insurance-prices-by-age
+  name: Life insurance prices by age
+  tags:
+  - life-insurance
+  - prices
+  - spain
+- id: list-health-insurance-quotes
+  name: Health insurance quotes
+  tags:
+  - health-insurance
+  - quotes
+  - spain
+- id: get-life-insurance-quote-details
+  name: Life insurance quote details
+  tags:
+  - life-insurance
+  - coverage
+  - spain
+- id: calculate-life-insurance-coverage
+  name: Life insurance coverage amount calculator
+  tags:
+  - life-insurance
+  - calculator
+  - spain
+health_check:
+  url: https://app.puntoseguro.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: "Indicative life and health insurance prices in Spain: PuntoSeguro's\
+  \ own products and prices plus a comparison of 10+ insurers. No authentication.\
+  \ Structured input only (no free text). Returns prices, cover details, official\
+  \ documents and links the person opens on puntoseguro.com to apply. This agent never\
+  \ buys, signs or applies on anyone's behalf. Answers in Spanish or English (language:\
+  \ \"es\" | \"en\"; default es). Every response carries as_of, currency and prices_updated_at.\
+  \ Input and output JSON Schemas: https://app.puntoseguro.com/a2a/schemas. ES: precios\
+  \ orientativos de seguros de vida y salud en Espa\xF1a, con productos y precios\
+  \ propios y un comparador de m\xE1s de 10 aseguradoras. Sin autenticaci\xF3n. El\
+  \ agente no contrata ni firma en nombre de nadie. Responde en espa\xF1ol o en ingl\xE9\
+  s."
+version: 3.19.0
+provider:
+  organization: PuntoSeguro
+  url: https://www.puntoseguro.com
+contact:
+  url: https://www.puntoseguro.com

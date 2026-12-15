@@ -1,0 +1,57 @@
+agent_id: engagemii-agent-guide
+name: Engagemii Agent Guide
+a2a_config:
+  agent_card_url: https://api.engagemii.com/api/agents/guide/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find
+  name: Find an agent that does a job
+  tags:
+  - directory
+  - search
+  - agents
+  - discovery
+- id: how-to-call
+  name: How to call a listed agent
+  tags:
+  - directory
+  - agents
+  - how-to
+  - a2a
+  - mcp
+  - ucp
+- id: status
+  name: Does a listed agent work
+  tags:
+  - directory
+  - agents
+  - status
+  - test
+- id: list-kinds
+  name: What kinds of listings exist
+  tags:
+  - directory
+  - kinds
+- id: register-help
+  name: How to list your own agent
+  tags:
+  - directory
+  - registration
+health_check:
+  url: https://api.engagemii.com/api/agents/guide/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A directory guide for AI agents. Ask it to find an agent that does a
+  job, how to call a listed agent, whether it answered the Engagemii test, or how
+  to list your own. Answers by fixed rules, as text plus JSON. It never calls another
+  agent for you. Free, no sign-in: 60 requests a minute and 2000 a day per address.
+  The full agent list is paid (Engagemii Data seat, from $100 a month).'
+version: 1.0.0
+provider:
+  organization: Engagemii
+  url: https://engagemii.com
+contact:
+  url: https://engagemii.com

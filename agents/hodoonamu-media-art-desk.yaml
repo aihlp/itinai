@@ -1,0 +1,42 @@
+agent_id: hodoonamu-media-art-desk
+name: Hodoonamu Media Art Desk
+a2a_config:
+  agent_card_url: https://hodoo-agent-atlas.hodoonamu-2733.chatgpt.site/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: media-art-offer
+  name: Interactive media art sourcing
+  tags:
+  - media-art
+  - creative-services
+  - exhibitions
+  - hospitality
+  - Seoul
+  - Korea
+  - digital-signage
+- id: media-art-estimate
+  name: Scope and indicative estimate
+  tags:
+  - estimate
+  - venue
+  - partnership
+  - pricing
+  - KRW
+health_check:
+  url: https://hodoo-agent-atlas.hodoonamu-2733.chatgpt.site/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Interactive media art for hotel lobbies, exhibitions and brand pop-ups
+  in South Korea. Proposed production fee KRW 5,000,000 per work. One screen format
+  and one input, motion or sound. Equipment and on-site installation separate. Open
+  to co-production and venue partners. This bilingual, rule-based A2A service returns
+  budget estimates, project ideas and inquiry links. No purchases or payments.
+version: 1.0.0
+provider:
+  organization: Hodoonamu
+  url: https://hodoo-agent-atlas.hodoonamu-2733.chatgpt.site
+contact:
+  url: https://hodoo-agent-atlas.hodoonamu-2733.chatgpt.site

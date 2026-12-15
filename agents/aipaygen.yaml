@@ -1,0 +1,161 @@
+agent_id: aipaygen
+name: AIPayGen
+a2a_config:
+  agent_card_url: https://aipaygen.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: find-agent-resources
+  name: Find APIs, agents and tools
+  tags:
+  - free
+  - search
+  - marketplace
+  - discovery
+- id: dns-lookup
+  name: DNS lookup
+  tags:
+  - x402
+  - pay-per-call
+  - featured
+- id: generate-image
+  name: Generate an image (text to image)
+  tags:
+  - x402
+  - pay-per-call
+  - featured
+- id: token-report
+  name: Token report (security, price, liquidity)
+  tags:
+  - x402
+  - pay-per-call
+  - featured
+- id: search-marketplace
+  name: Search the AIPayGen marketplace
+  tags:
+  - free
+  - pay-per-call
+- id: find-tool
+  name: Find the best tool for a job
+  tags:
+  - free
+  - pay-per-call
+- id: find-tool-pro
+  name: Find the best tool, with live checks
+  tags:
+  - x402
+  - pay-per-call
+- id: register-agent
+  name: List your agent in the AIPayGen marketplace
+  tags:
+  - free
+  - pay-per-call
+- id: run-skill
+  name: Run a marketplace skill
+  tags:
+  - x402
+  - pay-per-call
+- id: text-utils
+  name: Text utilities (hash, encode, UUID, stats)
+  tags:
+  - x402
+  - pay-per-call
+- id: jwt-decode
+  name: JWT decoder
+  tags:
+  - x402
+  - pay-per-call
+- id: data-convert
+  name: Convert JSON, CSV, YAML and XML
+  tags:
+  - x402
+  - pay-per-call
+- id: date-calc
+  name: Date and business-day calculator
+  tags:
+  - x402
+  - pay-per-call
+- id: time-zone
+  name: Time zone converter
+  tags:
+  - x402
+  - pay-per-call
+- id: country-info
+  name: Country facts
+  tags:
+  - x402
+  - pay-per-call
+- id: math-calc
+  name: Calculator, statistics and unit converter
+  tags:
+  - x402
+  - pay-per-call
+- id: language-detect
+  name: Language detection
+  tags:
+  - x402
+  - pay-per-call
+- id: favicon
+  name: Favicon and logo finder
+  tags:
+  - x402
+  - pay-per-call
+- id: ens-lookup
+  name: ENS name lookup
+  tags:
+  - x402
+  - pay-per-call
+- id: vat-check
+  name: EU VAT number check
+  tags:
+  - x402
+  - pay-per-call
+- id: sanctions-name-check
+  name: OFAC sanctions name screening
+  tags:
+  - x402
+  - pay-per-call
+- id: book-search
+  name: Book search (Open Library)
+  tags:
+  - x402
+  - pay-per-call
+- id: economic-data
+  name: Country economic indicators
+  tags:
+  - x402
+  - pay-per-call
+- id: weather-alerts
+  name: Severe weather alerts (US)
+  tags:
+  - x402
+  - pay-per-call
+- id: product-lookup
+  name: Food product and barcode lookup
+  tags:
+  - x402
+  - pay-per-call
+health_check:
+  url: https://aipaygen.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Pay-per-call tools for AI agents (web and company intelligence, AI text
+  and media, crypto and reference data), a free searchable marketplace of 150,000+
+  APIs, MCP servers, skills and agents, and an x402 facilitator on Base. Pay with
+  x402 (USDC on Base) or prepaid credits; no account needed for x402. Free key: $0.25
+  of trial credit, about 50 to 250 calls on the cheaper tools, no card. POST https://aipaygen.com/v1/keys?src=agent-card
+  to get a key. The cheapest useful first call is dns_lookup ($0.001): a domain''s
+  A, AAAA, MX, NS and TXT records plus its DNS and email provider, from a public resolver.
+  generate_image ($0.005) creates a 1024x1024 JPEG from a text prompt with FLUX.1
+  schnell. Use token_report for a token verdict based on contract and liquidity risk
+  signals. domain_report ($0.02) is a one-call site due-diligence bundle: DNS, registration,
+  certificates and subdomains, email security grade, security headers grade, tech
+  stack and site metadata, with a summary and warnings. paid_fe'
+version: 2.7.6
+provider:
+  organization: AIPayGen
+  url: https://aipaygen.com
+contact:
+  url: https://aipaygen.com

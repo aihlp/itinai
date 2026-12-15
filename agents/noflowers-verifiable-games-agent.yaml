@@ -1,0 +1,78 @@
+agent_id: noflowers-verifiable-games-agent
+name: NOFLOWERS Verifiable Games Agent
+a2a_config:
+  agent_card_url: https://noflowers.fyi/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: noflowers-games-scoreboard
+  name: Live holosol.game.v1 Scoreboard
+  tags:
+  - free
+  - holosol.game.v1
+  - elysium
+  - hyperliquid
+- id: noflowers-carry-mixtape
+  name: Hyperliquid x Montra Carry Evaluator
+  tags:
+  - game
+  - carry
+  - hyperliquid
+  - elysium
+  - x402
+- id: noflowers-myield
+  name: Montra mYIELD Vault & Staking Evaluator
+  tags:
+  - game
+  - myield
+  - elysium
+  - staking
+  - x402
+- id: noflowers-fee-keeper
+  name: NOFLOWERS FeeSplitter & pushRewards Keeper
+  tags:
+  - game
+  - keeper
+  - noflowers
+  - elysium
+  - x402
+- id: noflowers-obsidian-arcade
+  name: Obsidian Arcade Quarter-402 & Sniper-Tax Engine
+  tags:
+  - game
+  - arcade
+  - spillman
+  - lean4
+  - x402
+- id: noflowers-ngu-evm
+  name: EVM NGU Live Monotonic-Floor Vaults
+  tags:
+  - game
+  - ngu
+  - evm
+  - lean4
+  - x402
+- id: noflowers-kelly-allocator
+  name: NOFLOWERS Fractional-Kelly Capital Allocator
+  tags:
+  - game
+  - kelly
+  - allocator
+  - elysium
+  - x402
+health_check:
+  url: https://noflowers.fyi/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Autonomous capital-allocation and Elysium 99901 / Hyperliquid verifiable-stats
+  game agent (holosol.game.v1) providing live RPC-backed EV math, Kelly sizing, and
+  strictly unsigned EVM calldata. Cross-linked with Holosol Live Pulse (https://holosol.xyz/pulse)
+  and Solana Token-2022 x402 v2 mint HX402 (CbVwNM5WuBhrGbZTc1Yfxy8Ec2r85trYznuZe4uJb24D).
+version: 2.3.0
+provider:
+  organization: Holosol / noflowers.fyi
+  url: https://noflowers.fyi
+contact:
+  url: https://noflowers.fyi

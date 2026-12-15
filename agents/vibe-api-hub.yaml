@@ -1,0 +1,82 @@
+agent_id: vibe-api-hub
+name: Vibe API Hub
+a2a_config:
+  agent_card_url: https://vibeapihub.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: sr-astro
+  name: Astro feng shui forecast, one month
+  tags:
+  - Soul Resonances
+  - one-time
+- id: sr-astro-sub
+  name: Monthly astro feng shui forecast
+  tags:
+  - Soul Resonances
+  - subscription
+- id: sr-space
+  name: Feng shui space review, one room
+  tags:
+  - Soul Resonances
+  - one-time
+- id: af-wealth
+  name: Wealth frequency plan, 30 days
+  tags:
+  - The Asset Frequency
+  - one-time
+- id: sr-launch
+  name: Brand energy and launch-timing review
+  tags:
+  - Soul Resonances
+  - one-time
+- id: sr-medit
+  name: Custom guided meditation script
+  tags:
+  - Soul Resonances
+  - one-time
+- id: al-custom
+  name: Custom 174, 432 or 528 Hz listening track
+  tags:
+  - Aura Loop 88
+  - one-time
+- id: eq-seat
+  name: Human + AI Leadership, Self-Paced (1 seat)
+  tags:
+  - EQ Leadership Institute
+  - one-time
+- id: af-book
+  name: The Asset Frequency ebook
+  tags:
+  - The Asset Frequency
+  - one-time
+- id: eq-team5
+  name: Human + AI Leadership, Self-Paced (Team of 5)
+  tags:
+  - EQ Leadership Institute
+  - one-time
+- id: eq-team10
+  name: Human + AI Leadership, Self-Paced (Team of 10)
+  tags:
+  - EQ Leadership Institute
+  - one-time
+- id: eq-dept25
+  name: Human + AI Leadership, Self-Paced (Department of 25)
+  tags:
+  - EQ Leadership Institute
+  - one-time
+health_check:
+  url: https://vibeapihub.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Order personally reviewed wellness services and team packs of a self-paced
+  leadership course. Send a SKU to get a price quote and a secure Stripe Checkout
+  link that a person confirms.
+version: 0.2.0
+provider:
+  organization: Vibe Technologies LLC
+  url: https://vibeapihub.com
+contact:
+  url: https://vibeapihub.com

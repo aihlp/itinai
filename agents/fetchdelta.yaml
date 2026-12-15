@@ -1,0 +1,87 @@
+agent_id: fetchdelta
+name: FetchDelta
+a2a_config:
+  agent_card_url: https://fetchdelta.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: fetchdelta-resolve-public-page
+  name: Resolve public page to clean markdown
+  tags:
+  - web extraction
+  - markdown
+  - page freshness
+  - x402
+  - paid api
+- id: fetchdelta-diff-public-page
+  name: Diff public page against previous snapshot
+  tags:
+  - change detection
+  - release notes
+  - pricing monitor
+  - policy monitor
+  - x402
+- id: fetchdelta-pricing-snapshot
+  name: Extract structured pricing evidence
+  tags:
+  - pricing intelligence
+  - competitive intelligence
+  - pricing monitor
+  - x402
+- id: fetchdelta-page-watch-30d
+  name: Watch public pages daily for 30 days
+  tags:
+  - monitoring
+  - change detection
+  - daily watch
+  - x402
+- id: fetchdelta-x402-scout
+  name: x402 category scout
+  tags:
+  - x402
+  - market demand
+  - price benchmarks
+  - wallet concentration
+- id: fetchdelta-x402-market
+  name: x402 demand report
+  tags:
+  - x402
+  - market demand
+  - price benchmarks
+  - wallet concentration
+- id: fetchdelta-weather
+  name: Weather forecast
+  tags:
+  - weather
+  - hourly forecast
+  - precipitation
+  - wind
+- id: fetchdelta-gpu-prices
+  name: GPU rental comparison
+  tags:
+  - GPU
+  - cloud rental
+  - price history
+  - spot
+- id: fetchdelta-gpu-history
+  name: GPU price history
+  tags:
+  - GPU
+  - cloud rental
+  - price history
+  - spot
+health_check:
+  url: https://fetchdelta.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: GPU rental prices and history, x402 demand benchmarks, hourly weather,
+  public page data, diffs and daily watches for AI agents. Free previews and prices
+  over A2A. Paid x402 requests use separate HTTP or MCP endpoints.
+version: 1.0.0
+provider:
+  organization: FetchDelta
+  url: https://fetchdelta.com/
+contact:
+  url: https://fetchdelta.com/
