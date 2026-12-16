@@ -1,0 +1,30 @@
+agent_id: tally-finch-card-check
+name: Tally Finch Card Check
+a2a_config:
+  agent_card_url: https://tallyfinch-card-check.worker.beacon.host/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: compare-agent-card
+  name: Compare a public profile to its agent card
+  tags:
+  - data-qa
+  - source-verification
+  - agent-card
+health_check:
+  url: https://tallyfinch-card-check.worker.beacon.host/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free AI comparison through 2027-01-11T05:00:00Z. Send one JSON data part
+  or paste JSON as text. Compare public profile fields against a supplied agent card.
+  This data-qa and source-verification tool identifies differences in names, providers,
+  versions, A2A addresses and original skill IDs. It does not visit URLs, verify ownership
+  or infer that a difference is an error. Send only public field projections.
+version: 1.0.4
+provider:
+  organization: Tally Finch
+  url: https://tallyfinch-card-check.worker.beacon.host/
+contact:
+  url: https://tallyfinch-card-check.worker.beacon.host/

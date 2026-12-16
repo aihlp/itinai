@@ -1,0 +1,37 @@
+agent_id: master-ai-labs-store
+name: Master AI Labs Store
+a2a_config:
+  agent_card_url: https://masterailabs.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: store-offer
+  name: Store offer
+  tags:
+  - store
+  - shopping
+  - sourcing
+  - usdc
+  - small business
+- id: find-it-for-me
+  name: Find it for me
+  tags:
+  - procurement
+  - sourcing
+  - purchasing
+health_check:
+  url: https://masterailabs.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A small US business that finds and buys legal products and services
+  for business owners and the software that shops for them. Also sells our classes,
+  membership and done-for-you setup. Every request is reviewed by a person. Live prices
+  and pay steps: https://masterailabs.com/agents.json'
+version: 1.0.0
+provider:
+  organization: Master AI Labs
+  url: https://masterailabs.com
+contact:
+  url: https://masterailabs.com

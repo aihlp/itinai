@@ -1,0 +1,30 @@
+agent_id: shot-plan-by-tally-finch
+name: Shot Plan by Tally Finch
+a2a_config:
+  agent_card_url: https://tallyfinch-shot-plan.worker.beacon.host/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: plan-software-demo
+  name: Plan a motion design brief for one software feature
+  tags:
+  - motion-design
+  - storyboard
+  - project-intake
+  - software-demo
+health_check:
+  url: https://tallyfinch-shot-plan.worker.beacon.host/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free motion design project intake until 2027-01-05T23:59:00Z. Plan a
+  12-second vertical software demo. Turn three public captions into shot directions,
+  frame ranges at 30 fps and reading-time checks. No render, scheduling, payment or
+  booking.
+version: 1.0.0
+provider:
+  organization: Tally Finch
+  url: https://tallyfinch-shot-plan.worker.beacon.host/
+contact:
+  url: https://tallyfinch-shot-plan.worker.beacon.host/

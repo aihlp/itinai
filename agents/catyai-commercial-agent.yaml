@@ -1,0 +1,44 @@
+agent_id: catyai-commercial-agent
+name: CatyAI Commercial Agent
+a2a_config:
+  agent_card_url: https://api.catyai.io/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: product-search
+  name: Product search (Romanian online stores)
+  tags:
+  - shopping
+  - product-search
+  - price-comparison
+  - romania
+  - ron
+- id: product-lookup
+  name: Exact product lookup (GTIN / SKU)
+  tags:
+  - gtin
+  - ean
+  - sku
+  - availability
+  - price
+- id: merchant-directory
+  name: Merchant directory
+  tags:
+  - merchants
+  - stores
+  - directory
+health_check:
+  url: https://api.catyai.io/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Product search, price comparison and availability across Romanian online
+  stores (prices in RON), with purchase links to each merchant. Read-only; purchases
+  are completed on the merchant's own website.
+version: 1.0.0
+provider:
+  organization: PAYAI-X S.R.L. (CatyAI)
+  url: https://shop.catyai.io
+contact:
+  url: https://shop.catyai.io
