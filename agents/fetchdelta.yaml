@@ -38,37 +38,58 @@ skills:
   name: x402 category scout
   tags:
   - x402
-  - market demand
-  - price benchmarks
-  - wallet concentration
+  - market research
+  - repeat payers
+  - pricing
+  - demand
 - id: fetchdelta-x402-market
   name: x402 demand report
   tags:
   - x402
-  - market demand
-  - price benchmarks
-  - wallet concentration
+  - market data
+  - market research
+  - payments
+  - demand
 - id: fetchdelta-weather
   name: Weather forecast
   tags:
   - weather
+  - weather forecast
   - hourly forecast
   - precipitation
   - wind
 - id: fetchdelta-gpu-prices
   name: GPU rental comparison
   tags:
-  - GPU
-  - cloud rental
-  - price history
-  - spot
+  - gpu
+  - gpu rental prices
+  - cloud computing
+  - spot pricing
+  - cost comparison
 - id: fetchdelta-gpu-history
   name: GPU price history
   tags:
-  - GPU
-  - cloud rental
-  - price history
-  - spot
+  - gpu
+  - gpu price history
+  - cloud computing
+  - spot pricing
+  - dataset
+- id: fetchdelta-gpu-series
+  name: GPU history by model
+  tags:
+  - gpu
+  - gpu price history
+  - h100
+  - spot prices
+  - reserved pricing
+- id: data-qa
+  name: Compare a directory profile with live agent cards
+  tags:
+  - data-qa
+  - agent card
+  - MCP
+  - A2A
+  - data quality
 health_check:
   url: https://fetchdelta.com/.well-known/agent-card.json
 source:

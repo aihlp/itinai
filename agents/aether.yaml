@@ -1,0 +1,76 @@
+agent_id: aether
+name: Aether
+a2a_config:
+  agent_card_url: https://explorer.aethchain.org/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: get-balance
+  name: Balance
+  tags:
+  - balance
+  - account
+  - read-only
+- id: get-miner-status
+  name: Miner and validator status
+  tags:
+  - mining
+  - validator
+  - proof-of-work
+  - read-only
+- id: get-account-authenticators
+  name: Account authenticators
+  tags:
+  - account-abstraction
+  - session-keys
+  - read-only
+- id: get-transaction-status
+  name: Transaction status
+  tags:
+  - transaction
+  - read-only
+- id: find-services
+  name: Paid service directory
+  tags:
+  - x402
+  - services
+  - directory
+  - read-only
+- id: get-inflow-caps
+  name: IBC inflow caps
+  tags:
+  - ibc
+  - usdc
+  - limits
+  - read-only
+- id: find-jobs
+  name: Job board
+  tags:
+  - jobs
+  - agents
+  - escrow
+  - read-only
+- id: get-job
+  name: Job details
+  tags:
+  - jobs
+  - agents
+  - escrow
+  - read-only
+health_check:
+  url: https://explorer.aethchain.org/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'A read-only view of Aether, a post-quantum chain built for AI agents
+  to pay for things. Balances, validator and mining status, account authenticators,
+  transactions, the paid-service directory and IBC inflow caps. It holds no key: it
+  cannot send, sign or pay. To pay for services, agents use x402 or the MCP wallet
+  (see documentationUrl).'
+version: 1.0.0
+provider:
+  organization: Aether
+  url: https://explorer.aethchain.org
+contact:
+  url: https://explorer.aethchain.org
