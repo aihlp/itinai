@@ -1,0 +1,65 @@
+agent_id: vizier
+name: Vizier
+a2a_config:
+  agent_card_url: https://vizier.agendamcp.dpdns.org/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: verify-agent-action
+  name: Verify Signed Agent Tool Permissions
+  tags:
+  - authorization
+  - policy
+  - agent-actions
+  - signed-delegation
+  - tool-permissions
+- id: evaluate-delegated-authority
+  name: Evaluate Delegated Authority
+  tags:
+  - delegation
+  - authority
+  - least-privilege
+- id: generate-verification-receipt
+  name: Generate Authorization Decision Record
+  tags:
+  - authorization
+  - policy-decision
+  - audit-record
+  - agent-actions
+- id: activate-action-covenant
+  name: Activate Action Covenant
+  tags:
+  - action-covenant
+  - acceptance
+  - rest
+- id: authorize-covenant-action
+  name: Authorize Covenant Action
+  tags:
+  - action-covenant
+  - authorization
+  - signed-receipt
+  - rest
+- id: record-action-outcome
+  name: Record Action Outcome
+  tags:
+  - action-covenant
+  - reported-outcome
+  - signed-receipt
+  - rest
+health_check:
+  url: https://vizier.agendamcp.dpdns.org/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Verify signed permissions for an AI agent tool call. Send one proposed
+  action and its owner-signed grant to get ALLOW, REVIEW or BLOCK with reasons and
+  a receipt tied to that exact request. Try the free missing-grant demo without a
+  key: it returns BLOCK. Anonymous evaluation cannot return ALLOW. No LLM decides;
+  your authenticated integration enforces the result.'
+version: 0.5.18
+provider:
+  organization: Vassiliy Lakhonin
+  url: https://github.com/vassiliylakhonin
+contact:
+  url: https://github.com/vassiliylakhonin

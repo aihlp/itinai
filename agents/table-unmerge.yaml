@@ -1,0 +1,32 @@
+agent_id: table-unmerge
+name: Table Unmerge
+a2a_config:
+  agent_card_url: https://table-unmerge.worker.beacon.host/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: unmerge-html-table
+  name: Unmerge an HTML table
+  tags:
+  - html
+  - tables
+  - csv
+  - data-extraction
+  - spreadsheets
+  - developer-tools
+health_check:
+  url: https://table-unmerge.worker.beacon.host/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Extract an HTML table into rows and columns with traceable source coordinates.
+  Expands rowspan and colspan, combines multi-level headers, flags gaps and preserves
+  text. Free for one public table up to 16 by 16. A separate offline ZIP is available
+  for private or larger documents.
+version: 1.0.0
+provider:
+  organization: Usage Ledger AI
+  url: https://usage-ledger-ai.worker.beacon.host/
+contact:
+  url: https://usage-ledger-ai.worker.beacon.host/

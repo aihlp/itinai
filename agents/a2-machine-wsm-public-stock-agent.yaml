@@ -19,6 +19,19 @@ skills:
   - machine-details
   - wesellmachines
   - read-only
+- id: list-sourcing-now
+  name: List Active Sourcing-Now Demand
+  tags:
+  - sourcing-now
+  - buyer-demand
+  - used-machinery
+  - read-only
+- id: submit-sourcing-offer
+  name: Submit Sourcing Offer
+  tags:
+  - sourcing-now
+  - machine-offer
+  - human-in-the-loop
 health_check:
   url: https://agent.a2machine.com/.well-known/agent-card.json
 source:

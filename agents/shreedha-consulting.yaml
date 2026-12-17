@@ -1,0 +1,31 @@
+agent_id: shreedha-consulting
+name: Shreedha Consulting
+a2a_config:
+  agent_card_url: https://shreedha-a2a.hrtechifyed.workers.dev/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: synthetic-hr-consulting
+  name: Synthetic HR consulting intake and structured advice
+  tags:
+  - human-resources
+  - talent
+  - leadership
+  - onboarding
+  - organisation-design
+  - synthetic
+health_check:
+  url: https://shreedha-a2a.hrtechifyed.workers.dev/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Free experimental synthetic HR consulting service. AI-assisted diagnostic
+  frameworks and pilot suggestions when inference is available, with deterministic
+  fallback; not professional advice.
+version: 0.3.1
+provider:
+  organization: Shreedha Consulting (fictional educational project)
+  url: https://hrtechifyed.github.io/Shreedha-Consulting/
+contact:
+  url: https://hrtechifyed.github.io/Shreedha-Consulting/

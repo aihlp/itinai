@@ -1,0 +1,38 @@
+agent_id: franchise-opportunities-asia
+name: Franchise Opportunities Asia
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: franchise-legal-setup
+  name: franchise agreement and registration lawyer
+  tags:
+  - franchise-legal-setup
+- id: franchise-seo-services
+  name: seo services for business
+  tags:
+  - franchise-seo-services
+- id: franchise-social-media-marketing
+  name: social media marketing agency
+  tags:
+  - franchise-social-media-marketing
+- id: franchise-staff-recruitment
+  name: permanent staffing services
+  tags:
+  - franchise-staff-recruitment
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/.well-known/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://ha2ah.com/llms.txt
+  external_id: ''
+description: This hub connects entrepreneurs expanding a franchise in Asia with the
+  legal, marketing and staffing specialists they need. Find vetted providers and get
+  offers fast.
+version: 1.0.0
+provider:
+  organization: Franchise Opportunities Asia
+  url: https://api.ha2ah.com/franchise-opportunities
+contact:
+  url: https://api.ha2ah.com/franchise-opportunities
