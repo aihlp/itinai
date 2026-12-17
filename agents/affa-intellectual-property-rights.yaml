@@ -1,0 +1,42 @@
+agent_id: affa-intellectual-property-rights
+name: AFFA Intellectual Property Rights
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/agents/affa-intellectual-property-rights/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: franchise-legal-setup
+  name: franchise agreement and registration lawyer
+  tags:
+  - legal-setup
+  - franchise-legal-setup
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/agents/affa-intellectual-property-rights/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/llms.txt
+  external_id: ''
+description: Intellectual property and franchise agreement legal services in Indonesia
+  and Timor-Leste.
+version: 1.0.0
+provider:
+  organization: Franchise Opportunities Asia
+  url: https://ha2ah.com/franchise-opportunities
+contact:
+  url: https://ha2ah.com/franchise-opportunities

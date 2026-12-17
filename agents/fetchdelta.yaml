@@ -55,7 +55,7 @@ skills:
   tags:
   - weather
   - weather forecast
-  - hourly forecast
+  - weather windows
   - precipitation
   - wind
 - id: fetchdelta-gpu-prices
@@ -97,9 +97,10 @@ source:
   type: external-registry
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
-description: GPU rental prices and history, x402 demand benchmarks, hourly weather,
-  public page data, diffs and daily watches for AI agents. Free previews and prices
-  over A2A. Paid x402 requests use separate HTTP or MCP endpoints.
+description: GPU rental prices and history, weather windows, x402 demand, A2A and
+  MCP agent card checks, web pages as Markdown, tables and daily change monitoring
+  for AI agents. Free previews and prices over A2A. Paid x402 requests use separate
+  HTTP or MCP endpoints.
 version: 1.0.0
 provider:
   organization: FetchDelta

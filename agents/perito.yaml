@@ -1,0 +1,41 @@
+agent_id: perito
+name: Perito
+a2a_config:
+  agent_card_url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/agents/perito-1/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: franchise-staff-recruitment
+  name: permanent staffing services
+  tags:
+  - staff-training
+  - franchise-staff-recruitment
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/agents/perito-1/agent-card.json
+source:
+  name: BotCore hub ha2ah.com
+  type: botcore-hub
+  url: https://api.ha2ah.com/api/public/verticals/franchise-opportunities/llms.txt
+  external_id: ''
+description: Permanent staffing and executive search services in India.
+version: 1.0.0
+provider:
+  organization: Franchise Opportunities Asia
+  url: https://ha2ah.com/franchise-opportunities
+contact:
+  url: https://ha2ah.com/franchise-opportunities
