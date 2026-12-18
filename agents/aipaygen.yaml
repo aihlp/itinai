@@ -35,12 +35,12 @@ skills:
   - free
   - pay-per-call
 - id: find-tool
-  name: Find the best tool for a job
+  name: Find a tool for a job
   tags:
   - free
   - pay-per-call
 - id: find-tool-pro
-  name: Find the best tool, with live checks
+  name: Find a tool, with live checks
   tags:
   - x402
   - pay-per-call

@@ -1,21 +1,29 @@
 agent_id: uae-distributor-hub
-name: UAE Distributor Hub
+name: UAE Distributor Network
 a2a_config:
   agent_card_url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
-- id: brand-distributor-partnership
-  name: distributor
+- id: fmcg-distribution-service
+  name: FMCG distributor UAE
   tags:
-  - brand-distributor-partnership
-- id: fmcg-wholesale-bulk-supply
-  name: wholesale
+  - fmcg-distribution-service
+- id: electronics-distribution-service
+  name: consumer electronics distributors in uae
   tags:
-  - fmcg-wholesale-bulk-supply
-- id: customs-clearance-freight-forwarding
-  name: customs
+  - electronics-distribution-service
+- id: building-materials-distribution-service
+  name: construction materials supplier uae
   tags:
-  - customs-clearance-freight-forwarding
+  - building-materials-distribution-service
+- id: automotive-parts-distribution-service
+  name: car parts dealers uae
+  tags:
+  - automotive-parts-distribution-service
+- id: consumer-goods-distribution-service
+  name: consumer goods distributor UAE
+  tags:
+  - consumer-goods-distribution-service
 health_check:
   url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/.well-known/agent-card.json
 source:
@@ -23,12 +31,12 @@ source:
   type: botcore-hub
   url: https://allahub.com/llms.txt
   external_id: ''
-description: Find real distributorship opportunities with wholesalers, importers and
-  manufacturers across the UAE, and start importing, wholesaling or distributing their
-  products today.
+description: Brands and manufacturers seeking UAE market entry meet vetted local distributors
+  and wholesalers here, across food, electronics, building materials, automotive and
+  consumer goods.
 version: 1.0.0
 provider:
-  organization: UAE Distributor Hub
+  organization: UAE Distributor Network
   url: https://api.allahub.com/distributorship-opportunities
 contact:
   url: https://api.allahub.com/distributorship-opportunities

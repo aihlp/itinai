@@ -1,0 +1,109 @@
+agent_id: suprsonic
+name: Suprsonic
+a2a_config:
+  agent_card_url: https://suprsonic.ai/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: web-search
+  name: Web Search
+  tags:
+  - suprsonic
+  - web
+  - search
+- id: google-maps
+  name: Google Maps
+  tags:
+  - suprsonic
+  - google
+  - maps
+- id: web-scrape
+  name: Web Scrape
+  tags:
+  - suprsonic
+  - web
+  - scrape
+- id: video-download
+  name: Video Download
+  tags:
+  - suprsonic
+  - video
+  - download
+- id: subtitle-generation
+  name: Subtitle Generation
+  tags:
+  - suprsonic
+  - subtitle
+  - generation
+- id: profile-enrichment
+  name: Profile Enrichment
+  tags:
+  - suprsonic
+  - profile
+  - enrichment
+- id: email-finding
+  name: Email Finding
+  tags:
+  - suprsonic
+  - email
+  - finding
+- id: image-generation
+  name: Image Generation
+  tags:
+  - suprsonic
+  - image
+  - generation
+- id: text-to-speech
+  name: Text To Speech
+  tags:
+  - suprsonic
+  - text
+  - to
+  - speech
+- id: speech-to-text
+  name: Speech To Text
+  tags:
+  - suprsonic
+  - speech
+  - to
+  - text
+- id: messaging
+  name: Messaging
+  tags:
+  - suprsonic
+  - messaging
+- id: deep-research
+  name: Deep Research
+  tags:
+  - suprsonic
+  - deep
+  - research
+- id: code-execution
+  name: Code Execution
+  tags:
+  - suprsonic
+  - code
+  - execution
+- id: x402-mpp-pay-per-call
+  name: X402 Mpp Pay Per Call
+  tags:
+  - suprsonic
+  - x402
+  - mpp
+  - pay
+  - per
+  - call
+health_check:
+  url: https://suprsonic.ai/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Add dozens of capabilities to your AI agent with one API key.
+version: 1.0.0
+provider:
+  organization: O-mega Enterprise, Inc.
+  url: https://o-mega.ai
+contact:
+  email: support@suprsonic.ai
+  url: https://o-mega.ai

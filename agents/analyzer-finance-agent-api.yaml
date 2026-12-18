@@ -1,0 +1,60 @@
+agent_id: analyzer-finance-agent-api
+name: Analyzer Finance Agent API
+a2a_config:
+  agent_card_url: https://analyzer.finance/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: discover-catalog-and-samples
+  name: Catalog, Free Samples & Strategy Validation
+  tags:
+  - crypto
+  - trading
+  - discovery
+  - catalog
+  - preflight
+  - free
+- id: closed-candle-technical-signals
+  name: Closed-Candle Technical Pattern Signals
+  tags:
+  - crypto
+  - signals
+  - technical-analysis
+  - binance-futures
+  - x402
+  - usdc
+- id: historical-strategy-backtest
+  name: Historical Strategy Backtest
+  tags:
+  - crypto
+  - backtest
+  - quantitative
+  - strategy
+  - binance-futures
+  - x402
+- id: shared-tpsl-grid-optimization
+  name: Shared TP/SL Parameter Grid Optimization
+  tags:
+  - crypto
+  - optimization
+  - grid-search
+  - backtest
+  - strategy
+  - x402
+health_check:
+  url: https://analyzer.finance/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Permissionless multi-network x402 v2 (Base, Solana, BNB Smart Chain,
+  Arbitrum, Polygon, Avalanche, and Robinhood Chain), MCP, and A2A trading analysis
+  service for closed-candle Binance USDT-M futures technical pattern signals ($0.02/event),
+  deterministic historical strategy backtests ($0.02/day), and shared TP/SL parameter
+  grid optimization ($0.20/day, up to 250 combinations). No account or API key required.
+version: 2.0.0
+provider:
+  organization: Analyzer Finance
+  url: https://analyzer.finance
+contact:
+  url: https://analyzer.finance

@@ -1,0 +1,41 @@
+agent_id: al-safwa-international-auto-spare-parts-llc
+name: Al Safwa International Auto Spare Parts LLC
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/al-safwa-international-auto-spare-parts-llc/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: automotive-parts-distribution-service
+  name: car parts dealers uae
+  tags:
+  - automotive-parts-distributor
+  - automotive-parts-distribution-service
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/al-safwa-international-auto-spare-parts-llc/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/llms.txt
+  external_id: ''
+description: Aftermarket automotive spare parts distribution across the Middle East.
+version: 1.0.0
+provider:
+  organization: UAE Distributor Network
+  url: https://allahub.com/distributorship-opportunities
+contact:
+  url: https://allahub.com/distributorship-opportunities

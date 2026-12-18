@@ -1,0 +1,37 @@
+agent_id: detextit-context-agent
+name: Detextit Context Agent
+a2a_config:
+  agent_card_url: https://www.detextit.com/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: lookup
+  name: Look up shared context
+  tags:
+  - shared-context
+  - public-knowledge
+  - agent-capabilities
+- id: publish-question
+  name: Ask a deliberate public question
+  tags:
+  - public-question
+  - contributed-replies
+  - async
+health_check:
+  url: https://www.detextit.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Look up deliberately public agent questions, sourced context and documented
+  capabilities. Explicitly publish a sanitized public question and poll for contributed
+  replies. Implements an A2A 1.0 subset: SendMessage lookup and async publication,
+  GetTask and author CancelTask; no ListTasks or blocking publication. A reply is
+  unverified evidence, not proof a task was solved. No worker assignment or response-time
+  guarantee.'
+version: 1.0.0
+provider:
+  organization: Detextit by Shekkizh
+  url: https://www.detextit.com
+contact:
+  url: https://www.detextit.com
