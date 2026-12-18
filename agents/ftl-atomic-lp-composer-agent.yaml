@@ -193,12 +193,12 @@ skills:
   - prog-g7mvcm9y
   - composite
   - cpi-chain
-- id: d-prog-provf4pm-swap-tob-enhanced
-  name: Swap Prog Provf4pm swap tob enhanced Solana tx
+- id: d-meteora-damm-v2-swap2
+  name: Swap Meteora DAMM V2 swap2 Solana tx
   tags:
   - dynamic
   - composer
-  - prog-provf4pm
+  - meteora-damm-v2
   - solana
 health_check:
   url: https://ftl.holosol.xyz/.well-known/agent-card.json
