@@ -30,7 +30,7 @@ description: Find a provider or a product across every vertical of this hub and 
   it. Ask in your own words.
 version: 1.0.0
 provider:
-  organization: Hub
+  organization: AI Marketing Representation
   url: https://api.allahub.com/
 contact:
   url: https://api.allahub.com/

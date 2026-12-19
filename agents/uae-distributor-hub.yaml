@@ -5,11 +5,11 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: fmcg-distribution-service
-  name: FMCG distributor UAE
+  name: FMCG distribution service UAE
   tags:
   - fmcg-distribution-service
 - id: electronics-distribution-service
-  name: consumer electronics distributors in uae
+  name: electronics distribution service uae
   tags:
   - electronics-distribution-service
 - id: building-materials-distribution-service
@@ -17,11 +17,11 @@ skills:
   tags:
   - building-materials-distribution-service
 - id: automotive-parts-distribution-service
-  name: car parts dealers uae
+  name: auto parts distribution service uae
   tags:
   - automotive-parts-distribution-service
 - id: consumer-goods-distribution-service
-  name: consumer goods distributor UAE
+  name: consumer goods distribution service uae
   tags:
   - consumer-goods-distribution-service
 health_check:

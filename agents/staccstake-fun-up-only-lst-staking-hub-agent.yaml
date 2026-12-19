@@ -36,8 +36,8 @@ source:
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
 description: Unified Solana staking and Up-Only LST hub combining flagship toroSOL
-  (0% direct Sanctum SP12tWFx NAV mint, 5% Token-2022 burn loop) and live stacSOL
-  Sanctum pool and validator telemetry.
+  (0% direct Sanctum SP12tWFx NAV mint, Token-2022 burn loop) and live stacSOL Sanctum
+  pool and validator telemetry.
 version: 1.0.0
 provider:
   organization: staccstake / Holosol

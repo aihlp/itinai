@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: automotive-parts-distribution-service
-  name: car parts dealers uae
+  name: auto parts distribution service uae
   tags:
   - automotive-parts-distributor
   - automotive-parts-distribution-service
