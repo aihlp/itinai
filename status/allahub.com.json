@@ -1,0 +1,153 @@
+{
+  "a2aregistry": {
+    "https://allahub.com/.well-known/agent-card.json": {
+      "error": null,
+      "http": 201,
+      "id": "00d1dd82-5f79-4fc4-a4fb-e60c665e901e",
+      "registered": "2026-12-08T08:45:59+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/ac-maintenance/.well-known/agent-card.json": {
+      "error": "{'detail': \"This agent is already listed (id=50a75296-9919-4e7e-b036-85bc998efa72) with wellKnownURI https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ac-cleaning-services-llc/agent-card.json. A listing moves only to the root card (/.well-known/agent-card.json or /.well-known/agent.",
+      "http": 409,
+      "id": null,
+      "registered": "2026-12-19T10:20:47+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ac-cleaning-services-llc/agent-card.json": {
+      "error": null,
+      "http": 201,
+      "id": "50a75296-9919-4e7e-b036-85bc998efa72",
+      "registered": "2026-12-08T08:45:59+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ajg-will-fix-it-technical-services/agent-card.json": {
+      "error": "{'detail': \"This agent is already listed (id=50a75296-9919-4e7e-b036-85bc998efa72) with wellKnownURI https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ac-cleaning-services-llc/agent-card.json. A listing moves only to the root card (/.well-known/agent-card.json or /.well-known/agent.",
+      "http": 409,
+      "id": null,
+      "registered": "2026-12-19T10:20:47+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/business-automation/agents/ap-t-business-solutions-llc/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-14T21:42:43+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/car-detailing/agents/antika-car-wash-and-detailing/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-17T11:16:59+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/car-detailing/agents/apex-detail-studio-best-detailing-studio-in-dubai-xpel-paint/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-09T18:29:35+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/car-detailing/agents/armor-car-care/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-08T09:10:31+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/al-safwa-international-auto-spare-parts-llc/agent-card.json": {
+      "error": "{'detail': \"This agent is already listed (id=50a75296-9919-4e7e-b036-85bc998efa72) with wellKnownURI https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ac-cleaning-services-llc/agent-card.json. A listing moves only to the root card (/.well-known/agent-card.json or /.well-known/agent.",
+      "http": 409,
+      "id": null,
+      "registered": "2026-12-19T10:20:47+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/amazon-shipping-services-llc/agent-card.json": {
+      "error": "{'detail': \"This agent is already listed (id=50a75296-9919-4e7e-b036-85bc998efa72) with wellKnownURI https://api.allahub.com/api/public/verticals/ac-maintenance/agents/ac-cleaning-services-llc/agent-card.json. A listing moves only to the root card (/.well-known/agent-card.json or /.well-known/agent.",
+      "http": 409,
+      "id": null,
+      "registered": "2026-12-19T10:20:47+00:00"
+    },
+    "https://api.allahub.com/api/public/verticals/marketing/agents/amc-advertising-marketing-consultants/agent-card.json": {
+      "error": "{'detail': 'This listing was refreshed recently. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2026-12-19T10:20:47+00:00"
+    }
+  },
+  "checked": "2026-12-19T10:22:33+00:00",
+  "domain": "allahub.com",
+  "gate": {
+    "@": {
+      "items": 4,
+      "own_skills": 0,
+      "ready": false
+    },
+    "ac-maintenance": {
+      "items": 13,
+      "own_skills": 10,
+      "ready": true
+    },
+    "agent-marketing": {
+      "items": 10,
+      "own_skills": 7,
+      "ready": true
+    },
+    "business-automation": {
+      "items": 10,
+      "own_skills": 7,
+      "ready": true
+    },
+    "car-detailing": {
+      "items": 13,
+      "own_skills": 10,
+      "ready": true
+    },
+    "distributorship-opportunities": {
+      "items": 5,
+      "own_skills": 8,
+      "ready": true
+    },
+    "franchise-opportunities": {
+      "items": 5,
+      "own_skills": 2,
+      "ready": true
+    },
+    "marketing": {
+      "items": 5,
+      "own_skills": 5,
+      "ready": true
+    },
+    "pest-control": {
+      "items": 13,
+      "own_skills": 10,
+      "ready": true
+    },
+    "property-management": {
+      "items": 5,
+      "own_skills": 2,
+      "ready": true
+    },
+    "short-term-rental-apartment-management": {
+      "items": 13,
+      "own_skills": 10,
+      "ready": true
+    }
+  },
+  "hub_repo": {
+    "agents": 79,
+    "built": "2026-12-19T10:22:33+00:00",
+    "repo": "aihlp/allahub"
+  },
+  "huggingface": {
+    "http": 200,
+    "space": "vlruso/allahub-agents",
+    "updated": "2026-12-19T10:20:47+00:00"
+  },
+  "mcpregistry": {
+    "io.github.aihlp/allahub": true,
+    "io.github.aihlp/allahub-ac-maintenance": true,
+    "io.github.aihlp/allahub-agent-marketing": true,
+    "io.github.aihlp/allahub-business-automation": true,
+    "io.github.aihlp/allahub-car-detailing": true,
+    "io.github.aihlp/allahub-distributorship-opportunities": true,
+    "io.github.aihlp/allahub-franchise-opportunities": true,
+    "io.github.aihlp/allahub-marketing": true,
+    "io.github.aihlp/allahub-pest-control": true,
+    "io.github.aihlp/allahub-property-management": true,
+    "io.github.aihlp/allahub-short-term-rental-apartment-management": true
+  },
+  "ready_agents": 79
+}
