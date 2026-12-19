@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: consumer-goods-distribution-service
-  name: consumer goods distributor UAE
+  name: consumer goods distribution service uae
   tags:
   - consumer-goods-distributor
   - consumer-goods-distribution-service

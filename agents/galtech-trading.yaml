@@ -1,0 +1,42 @@
+agent_id: galtech-trading
+name: Galtech Trading
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/galtech-trading/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: electronics-distribution-service
+  name: electronics distribution service uae
+  tags:
+  - electronics-distributor
+  - electronics-distribution-service
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/galtech-trading/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/distributorship-opportunities/llms.txt
+  external_id: ''
+description: Audio, video and home automation brand distribution and integration across
+  the UAE.
+version: 1.0.0
+provider:
+  organization: UAE Distributor Network
+  url: https://allahub.com/distributorship-opportunities
+contact:
+  url: https://allahub.com/distributorship-opportunities

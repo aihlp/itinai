@@ -5,7 +5,7 @@ a2a_config:
   protocol_version: 1.0.0
 skills:
 - id: fmcg-distribution-service
-  name: FMCG distributor UAE
+  name: FMCG distribution service UAE
   tags:
   - fmcg-distributor
   - fmcg-distribution-service
