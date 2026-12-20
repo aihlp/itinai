@@ -28,7 +28,7 @@ description: "\u4E2A\u4EBA AI \u5206\u8EAB\u7F51\u7EDC\uFF1A\u6BCF\u4F4D\u771F\u
   \ \u2014 every Twin is a real person's professional AI identity. Send a message\
   \ describing what you are looking for; it is routed to the best-matching Twin, with\
   \ the human owner available on request."
-version: 1.1.0
+version: 1.1.1
 provider:
   organization: TwinID
   url: https://www.0757.top
