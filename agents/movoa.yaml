@@ -1,0 +1,29 @@
+agent_id: movoa
+name: Movoa
+a2a_config:
+  agent_card_url: https://movoa-studio.dockhosting.cloud/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: plan-multi-take-shot-sheet
+  name: Multi-Take Video Shot & Native Audio Planner
+  tags:
+  - ai-video
+  - minimax-h3
+  - native-audio
+  - mcp
+  - storyboard
+health_check:
+  url: https://movoa-studio.dockhosting.cloud/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Unlimited AI video generator with sound: on paid plans the tenth take
+  of a shot costs what the first did, and your first clip is free to make right now.'
+version: 1.0.0
+provider:
+  organization: Movoa
+  url: https://movoa.ai/
+contact:
+  url: https://movoa.ai/
