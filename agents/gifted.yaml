@@ -1,0 +1,51 @@
+agent_id: gifted
+name: Gifted
+a2a_config:
+  agent_card_url: https://gifted.thetempleofdoom.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: suggest-concepts
+  name: suggest concepts
+  tags:
+  - gifted
+  - gifts
+- id: start-gift-search
+  name: start gift search
+  tags:
+  - gifted
+  - gifts
+- id: get-gift-search
+  name: get gift search
+  tags:
+  - gifted
+  - gifts
+- id: browse-gift-ideas
+  name: browse gift ideas
+  tags:
+  - gifted
+  - gifts
+- id: gift-insights
+  name: gift insights
+  tags:
+  - gifted
+  - gifts
+- id: list-concepts
+  name: list concepts
+  tags:
+  - gifted
+  - gifts
+health_check:
+  url: https://gifted.thetempleofdoom.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: Describe someone you love in 30 words. Gifted imagines who they are,
+  then finds real gifts with a reason that is all about them.
+version: 1.0.0
+provider:
+  organization: The Temple of Doom
+  url: https://thetempleofdoom.com
+contact:
+  url: https://thetempleofdoom.com
