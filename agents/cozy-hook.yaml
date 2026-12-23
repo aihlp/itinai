@@ -1,0 +1,123 @@
+agent_id: cozy-hook
+name: Cozy Hook
+a2a_config:
+  agent_card_url: https://crochet.thetempleofdoom.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: list-stitches
+  name: List stitches
+  tags:
+  - crochet
+- id: list-templates
+  name: List templates
+  tags:
+  - crochet
+- id: load-template
+  name: Load template
+  tags:
+  - crochet
+- id: create-pattern
+  name: Create pattern
+  tags:
+  - crochet
+- id: get-pattern
+  name: Get pattern
+  tags:
+  - crochet
+- id: set-pattern-info
+  name: Set pattern info
+  tags:
+  - crochet
+- id: set-yarn
+  name: Set yarn
+  tags:
+  - crochet
+- id: set-colors
+  name: Set colors
+  tags:
+  - crochet
+- id: add-part
+  name: Add part
+  tags:
+  - crochet
+- id: add-round
+  name: Add round
+  tags:
+  - crochet
+- id: add-rows
+  name: Add rows
+  tags:
+  - crochet
+- id: update-round
+  name: Update round
+  tags:
+  - crochet
+- id: remove-round
+  name: Remove round
+  tags:
+  - crochet
+- id: update-part
+  name: Update part
+  tags:
+  - crochet
+- id: remove-part
+  name: Remove part
+  tags:
+  - crochet
+- id: join-parts
+  name: Join parts
+  tags:
+  - crochet
+- id: add-detail
+  name: Add detail
+  tags:
+  - crochet
+- id: remove-detail
+  name: Remove detail
+  tags:
+  - crochet
+- id: validate-pattern
+  name: Validate pattern
+  tags:
+  - crochet
+- id: stitch-counts
+  name: Stitch counts
+  tags:
+  - crochet
+- id: render-3d
+  name: Render 3d
+  tags:
+  - crochet
+- id: render-chart
+  name: Render chart
+  tags:
+  - crochet
+- id: export-written
+  name: Export written
+  tags:
+  - crochet
+- id: estimate-yarn
+  name: Estimate yarn
+  tags:
+  - crochet
+- id: parse-written-pattern
+  name: Parse written pattern
+  tags:
+  - crochet
+health_check:
+  url: https://crochet.thetempleofdoom.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: '3D crochet studio: write real crochet patterns (amigurumi, granny squares,
+  hats), check every stitch count, and see them crocheted in 3D. Charts, US/UK written
+  patterns, yardage, PDF. AI agents can design a whole amigurumi through MCP and get
+  a 3D render back.'
+version: 1.0.0
+provider:
+  organization: The Temple of Doom
+  url: https://thetempleofdoom.com
+contact:
+  url: https://thetempleofdoom.com

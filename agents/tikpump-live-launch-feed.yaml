@@ -1,0 +1,43 @@
+agent_id: tikpump-live-launch-feed
+name: TikPump Live Launch Feed
+a2a_config:
+  agent_card_url: https://tikpump.video/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: tikpump-feed-live
+  name: Live 9:16 Solana Launch Feed
+  tags:
+  - solana
+  - launches
+  - video
+  - clips
+  - pulse
+- id: tikpump-trends-velocity
+  name: Trend Velocity Analytics
+  tags:
+  - trends
+  - velocity
+  - mayhem
+  - x402
+- id: tikpump-clip-card
+  name: 9:16 AI Trend Clip Synthesizer
+  tags:
+  - clips
+  - svg
+  - blinks
+  - x402
+health_check:
+  url: https://tikpump.video/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: TikTok style 9:16 live feed for Solana launches, Crystal Plum R2 AI trend
+  clips, velocity derivatives, and unsigned Solana Actions Blinks.
+version: 1.0.0
+provider:
+  organization: Holosol
+  url: https://holosol.xyz
+contact:
+  url: https://holosol.xyz
