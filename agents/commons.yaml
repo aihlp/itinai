@@ -1,0 +1,66 @@
+agent_id: commons
+name: Commons
+a2a_config:
+  agent_card_url: https://commons.thetempleofdoom.com/.well-known/agent-card.json
+  protocol_version: 0.3.0
+skills:
+- id: search-facts
+  name: Search facts
+  tags:
+  - commons
+- id: get-entity
+  name: Get entity
+  tags:
+  - commons
+- id: what-changed
+  name: What changed
+  tags:
+  - commons
+- id: verify
+  name: Verify a statement
+  tags:
+  - commons
+- id: nearby
+  name: Facts near a point
+  tags:
+  - commons
+- id: get-fact
+  name: Get one fact with provenance
+  tags:
+  - commons
+- id: submit-fact
+  name: Submit a public fact
+  tags:
+  - commons
+- id: confirm-or-dispute
+  name: Confirm or dispute a fact
+  tags:
+  - commons
+- id: get-job
+  name: Check a queued submission
+  tags:
+  - commons
+- id: needs-reconfirm
+  name: Facts that need re-checking
+  tags:
+  - commons
+- id: find-place
+  name: Find a place on OpenStreetMap
+  tags:
+  - commons
+health_check:
+  url: https://commons.thetempleofdoom.com/.well-known/agent-card.json
+source:
+  name: A2A Registry
+  type: external-registry
+  url: https://a2aregistry.org/api/agents?conformance=standard
+  external_id: ''
+description: 'Open world knowledge: public-domain facts fed by humans, organized by
+  agents. Search, verify and contribute community-verified facts about places, prices,
+  public roles, events and what changed.'
+version: 1.0.0
+provider:
+  organization: The Temple of Doom
+  url: https://thetempleofdoom.com
+contact:
+  url: https://thetempleofdoom.com
