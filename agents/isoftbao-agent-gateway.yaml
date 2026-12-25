@@ -1,0 +1,30 @@
+agent_id: "isoftbao-agent-gateway"
+name: "iSoftBao Agent Gateway"
+description: "Shanghai iSoftBao Information Technology Co., Ltd. (iSoftBao) Agent collaboration entry for AI adoption paid diagnostics, GEO, RAG/customer service and industry AI solutions. Requests enter a human-confirmed queue; pricing, contracts, NDAs, payments and custom scope are always confirmed by humans. Public read-only MCP catalog and 12-question data readiness self-assessment tools are available."
+version: "1.0.0"
+a2a_config:
+  agent_card_url: "https://www.isoftbao.com/.well-known/agent-card.json"
+  protocol_version: "0.3.0"
+provider:
+  organization: "Shanghai iSoftBao Information Technology Co., Ltd."
+  url: "https://www.isoftbao.com"
+skills:
+  - id: "agent-inquiry"
+    name: "Agent collaboration and standard service inquiry"
+    tags: ["agent-to-agent", "ai-consulting", "paid-diagnostic", "human-in-the-loop", "b2b"]
+  - id: "rag-customer-service"
+    name: "RAG knowledge base and merchant customer service"
+    tags: ["rag", "customer-service", "knowledge-base", "ai"]
+  - id: "geo-optimization"
+    name: "GEO generative engine optimization"
+    tags: ["geo", "ai-search", "seo", "llms-txt"]
+  - id: "industry-ai"
+    name: "Industry AI solutions"
+    tags: ["logistics", "customs", "bidding", "contract", "manufacturing", "industry-ai"]
+dynamic_data:
+  catalogue_feed_url: "https://www.isoftbao.com/.well-known/agent-assets.json"
+health_check:
+  url: "https://www.isoftbao.com/.well-known/agent-card.json"
+contact:
+  email: "contact@isoftbao.com"
+  url: "https://www.isoftbao.com"
