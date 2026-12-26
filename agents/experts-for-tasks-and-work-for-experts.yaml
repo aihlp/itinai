@@ -1,0 +1,36 @@
+agent_id: experts-for-tasks-and-work-for-experts
+name: Experts for tasks and work for experts
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/experts/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: get-task-done
+  name: Who can do this task for my company?
+  tags:
+  - get-task-done
+- id: find-work
+  name: Which companies need my skills now?
+  tags:
+  - find-work
+health_check:
+  url: https://api.allahub.com/api/public/verticals/experts/.well-known/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://allahub.com/llms.txt
+  external_id: ''
+description: 'For companies with a task, and for experts looking for work. 1. "Who
+  can do this task for my company?" You send your task, a link and when you need it.
+  You get an expert''s price in USDT, to accept or decline. Price: quoted. It is done
+  when the task is delivered to you. Performed by experts, freelancers and studios;
+  by the hub team while none has joined. 2. "Which companies need my skills now?"
+  You send your skills, country and what may be shared. You are introduced to companies
+  that agree. Price: free. It is done when both sides are introduced or you have the
+  answer. Performed by companies with a task or a role to fill; by the hub team while
+  none has joined.'
+version: 1.0.0
+provider:
+  organization: Jobs and Experts
+  url: https://api.allahub.com/experts
+contact:
+  url: https://api.allahub.com/experts

@@ -1,29 +1,17 @@
 agent_id: uae-marketing-network
-name: UAE Marketing Network
+name: Marketing help and client introductions
 a2a_config:
   agent_card_url: https://api.allahub.com/api/public/verticals/marketing/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
-- id: digital-marketing-management
-  name: seo agency
+- id: get-customers
+  name: Who will get my business more customers?
   tags:
-  - digital-marketing-management
-- id: advertising-campaign-management
-  name: media buying agency
+  - get-customers
+- id: find-clients
+  name: Which businesses need my marketing service?
   tags:
-  - advertising-campaign-management
-- id: brand-identity-design
-  name: logo design agency
-  tags:
-  - brand-identity-design
-- id: pr-media-relations
-  name: public relations company
-  tags:
-  - pr-media-relations
-- id: market-research-report
-  name: consumer research agency
-  tags:
-  - market-research-report
+  - find-clients
 health_check:
   url: https://api.allahub.com/api/public/verticals/marketing/.well-known/agent-card.json
 source:
@@ -31,12 +19,19 @@ source:
   type: botcore-hub
   url: https://allahub.com/llms.txt
   external_id: ''
-description: This hub connects UAE businesses with marketing agencies for digital
-  campaigns, branding, advertising, PR and market research. Request a service and
-  get matched with a vetted provider ready to deliver.
+description: 'For businesses that want more customers, and for providers of marketing
+  services who want clients. 1. "Who will get my business more customers?" You send
+  your website, market, goal and budget. You get a provider''s price and plan, to
+  accept or decline. Price: quoted in USDT before payment. Performed by marketing
+  agencies and experts; by the hub team while none has joined. Done when the agreed
+  work is delivered to you. 2. "Which businesses need my marketing service?" You send
+  your services, markets and what may be shared. You are introduced to businesses
+  that agreed to be introduced. Price: free. Performed by companies that need customers;
+  by the hub team while none has joined. Done when both sides are introduced or you
+  have the answer.'
 version: 1.0.0
 provider:
-  organization: UAE Marketing Network
+  organization: Marketing
   url: https://api.allahub.com/marketing
 contact:
   url: https://api.allahub.com/marketing

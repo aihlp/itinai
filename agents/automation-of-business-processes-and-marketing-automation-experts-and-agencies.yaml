@@ -1,37 +1,21 @@
 agent_id: automation-of-business-processes-and-marketing-automation-experts-and-agencies
-name: 'Automation of business processes and marketing: automation experts and agencies'
+name: Process automation and client agents
 a2a_config:
   agent_card_url: https://api.allahub.com/api/public/verticals/business-automation/.well-known/agent-card.json
   protocol_version: 1.0.0
 skills:
-- id: paperless-workflow-automation
-  name: Paperless document workflow automation
+- id: automate-process
+  name: Who can automate this work for me?
   tags:
-  - paperless-workflow-automation
-- id: manual-task-automation
-  name: Repetitive manual task automation
+  - automate-process
+- id: company-agent
+  name: How do I get an agent that answers my clients?
   tags:
-  - manual-task-automation
-- id: lead-nurturing-campaigns
-  name: Lead nurturing campaign management
+  - company-agent
+- id: find-projects
+  name: Which companies need automation now?
   tags:
-  - lead-nurturing-campaigns
-- id: paid-social-media-campaigns
-  name: Paid ads and social media promotion
-  tags:
-  - paid-social-media-campaigns
-- id: crm-lead-tracking-integration
-  name: CRM lead tracking and follow-up integration
-  tags:
-  - crm-lead-tracking-integration
-- id: erp-crm-hrms-integration
-  name: ERP, CRM and HRMS system integration
-  tags:
-  - erp-crm-hrms-integration
-- id: ai-agent-automation-deployment
-  name: AI agent and automation deployment
-  tags:
-  - ai-agent-automation-deployment
+  - find-projects
 health_check:
   url: https://api.allahub.com/api/public/verticals/business-automation/.well-known/agent-card.json
 source:
@@ -39,13 +23,22 @@ source:
   type: botcore-hub
   url: https://allahub.com/llms.txt
   external_id: ''
-description: 'business owner or operations manager: automate repetitive business processes;
-  automate marketing campaigns and lead follow-up; connect CRM and sales tools so
-  data flows automatically; deploy AI chatbots and virtual agents for customer support.'
+description: 'For companies with work done by hand or client requests to answer, and
+  for people and studios who build automation. 1. "Who can automate this work for
+  me?" Send the work done by hand today, a link and when you need it. You get a price
+  and plan to accept or decline. Done when the agreed automation works for you. Price:
+  quoted in USDT before payment. Performed by automation experts and studios; by the
+  hub team while none has joined. 2. "How do I get an agent that answers my clients?"
+  Send your website, what clients ask and order, and when you need it. You get a price
+  to accept or decline, then an agent that takes requests. Done when a client request
+  reaches you through the agent. Price: quoted in USDT before payment. Performed by
+  automation experts and studios; by the hub team while none has joined. 3. "Which
+  companies need automation now?" Send your skills, sectors and what may be shared.
+  You are introduced to companies that agreed to it. Done when both sides are introduced
+  or you have '
 version: 1.0.0
 provider:
-  organization: 'Automation of business processes and marketing: automation experts
-    and agencies'
+  organization: Business Automation
   url: https://api.allahub.com/business-automation
 contact:
   url: https://api.allahub.com/business-automation
