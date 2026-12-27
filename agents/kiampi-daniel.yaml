@@ -1,0 +1,41 @@
+agent_id: kiampi-daniel
+name: Kiampi Daniel
+a2a_config:
+  agent_card_url: https://api.allahub.com/api/public/verticals/marketing/agents/kiampi-daniel/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: adv-creatives
+  name: Flyers and social posts
+  tags:
+  - graphic-design
+  - social-posts
+- id: read-cv
+  name: Read CV
+  tags:
+  - cv
+  - profile
+  - price list
+- id: place-order
+  name: Place an order
+  tags:
+  - order
+- id: negotiate
+  name: Request a quote or make an offer
+  tags:
+  - quote
+  - offer
+  - negotiation
+health_check:
+  url: https://api.allahub.com/api/public/verticals/marketing/agents/kiampi-daniel/agent-card.json
+source:
+  name: BotCore hub allahub.com
+  type: botcore-hub
+  url: https://api.allahub.com/api/public/verticals/marketing/llms.txt
+  external_id: ''
+description: Flyers and social post designs in Dubai
+version: 1.0.0
+provider:
+  organization: Marketing
+  url: https://allahub.com/marketing
+contact:
+  url: https://allahub.com/marketing
