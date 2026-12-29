@@ -81,7 +81,8 @@ def a2a_find(card_url: str) -> str | None:
 def publish_a2aregistry(domain: str, manifests: list[dict], state: dict, live: bool, per_run: int) -> None:
     # hub and vertical cards only: no company agent is claimed by its company yet, and entries cannot be deleted
     cards = ([f"https://{domain}/.well-known/agent-card.json"] if manifests else []) + [
-        m["a2a_config"]["agent_card_url"] for m in manifests if "/agents/" not in m["a2a_config"]["agent_card_url"]]
+        m["a2a_config"]["agent_card_url"] for m in manifests
+        if "/agents/" not in m["a2a_config"]["agent_card_url"] and vertical_of(m) != "@"]  # "@" is the hub card itself
     done = state.setdefault("a2aregistry", {})
     sent = 0
     for url in cards:
