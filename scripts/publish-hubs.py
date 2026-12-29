@@ -4,7 +4,7 @@ Publish our own BotCore hubs (hubs.yaml) and their agents to outside channels, t
 
 Input: the manifests the sync workflow wrote for each hub (source.type == "botcore-hub").
 Channels:
-  a2aregistry  one entry per agent card + the hub card; at most --per-run new registrations per run
+  a2aregistry  one entry per vertical card + the hub card; at most --per-run new registrations per run
                (a2aregistry has no self-service delete, so it is fed slowly)
   huggingface  one static Space per hub: README listing every agent (needs HF_TOKEN)
   mcpregistry  one server per ready vertical MCP endpoint (io.github.aihlp/<hub>-<vertical>) + the hub;
@@ -79,8 +79,9 @@ def a2a_find(card_url: str) -> str | None:
 
 
 def publish_a2aregistry(domain: str, manifests: list[dict], state: dict, live: bool, per_run: int) -> None:
-    cards = ([f"https://{domain}/.well-known/agent-card.json"] if manifests else []) + sorted(
-        (m["a2a_config"]["agent_card_url"] for m in manifests), key=lambda url: "/agents/" in url)  # verticals first
+    # hub and vertical cards only: no company agent is claimed by its company yet, and entries cannot be deleted
+    cards = ([f"https://{domain}/.well-known/agent-card.json"] if manifests else []) + [
+        m["a2a_config"]["agent_card_url"] for m in manifests if "/agents/" not in m["a2a_config"]["agent_card_url"]]
     done = state.setdefault("a2aregistry", {})
     sent = 0
     for url in cards:
