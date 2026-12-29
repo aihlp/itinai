@@ -8,10 +8,12 @@ Channels:
                (a2aregistry has no self-service delete, so it is fed slowly)
   huggingface  one static Space per hub: README listing every agent (needs HF_TOKEN)
   mcpregistry  one server per ready vertical MCP endpoint (io.github.aihlp/<hub>-<vertical>) + the hub;
-               writes server-*.json for the workflow's `mcp-publisher publish` step (GitHub OIDC, no DNS)
+               writes server-*.json for the workflow's `mcp-publisher publish` step (GitHub OIDC, no DNS);
+               a changed listing is published again as the next patch version
   hub repo     site/<hub>/: README + one page per vertical; the workflow pushes it to aihlp/<hub>
-Gate: only verticals that pass phase 1 as an outside visitor sees it (approved catalog items and a skill
-beyond the standard BotCore ones) are published anywhere -- listings are hard to roll back.
+Gate: only verticals that pass phase 1 as an outside visitor sees it (approved catalog items, and a skill
+beyond the standard BotCore ones or an entry under `verticals` in hubs.yaml) are published anywhere --
+listings are hard to roll back.
 State and read-back: status/<domain>.json (committed by the workflow).
 Without --live nothing is sent: every listing is validated (a2aregistry preview) and printed.
 """
@@ -46,13 +48,13 @@ def vertical_of(m: dict) -> str:
     return re.search(r"/verticals/([^/]+)/", m["a2a_config"]["agent_card_url"]).group(1)
 
 
-def gate(domain: str, manifests: list[dict], state: dict) -> list[dict]:
+def gate(domain: str, manifests: list[dict], state: dict, named: dict[str, str]) -> list[dict]:
     result = {}
     for slug in sorted({vertical_of(m) for m in manifests}):
         r = requests.get(f"https://api.{domain}/api/public/verticals/{slug}/catalog", timeout=30)
         items = len((r.json() if r.ok else {}).get("items") or [])
         own = sorted({k["id"] for m in manifests if vertical_of(m) == slug for k in m.get("skills", [])} - STANDARD_SKILLS)
-        result[slug] = {"items": items, "own_skills": len(own), "ready": items > 0 and bool(own)}
+        result[slug] = {"items": items, "own_skills": len(own), "ready": items > 0 and (bool(own) or slug in named)}
         print(f"gate {slug}: items={items} own_skills={len(own)} ready={result[slug]['ready']}")
     state["gate"] = result
     return [m for m in manifests if result[vertical_of(m)]["ready"]]
@@ -77,7 +79,8 @@ def a2a_find(card_url: str) -> str | None:
 
 
 def publish_a2aregistry(domain: str, manifests: list[dict], state: dict, live: bool, per_run: int) -> None:
-    cards = ([f"https://{domain}/.well-known/agent-card.json"] if manifests else []) + [m["a2a_config"]["agent_card_url"] for m in manifests]
+    cards = ([f"https://{domain}/.well-known/agent-card.json"] if manifests else []) + sorted(
+        (m["a2a_config"]["agent_card_url"] for m in manifests), key=lambda url: "/agents/" in url)  # verticals first
     done = state.setdefault("a2aregistry", {})
     sent = 0
     for url in cards:
@@ -107,7 +110,8 @@ def publish_a2aregistry(domain: str, manifests: list[dict], state: dict, live: b
 
 def readme(domain: str, manifests: list[dict]) -> str:
     lines = [f"# {domain} — agents you can call", "",
-             f"Every company here is represented by its own A2A agent. Call any agent over A2A or MCP; "
+             f"Find a provider and order through one hub, over A2A or MCP. Company agents are set up by the hub, mostly "
+             f"from public information; a listing does not mean the company runs or endorses its agent. To order, "
              f"register once at https://api.{domain}/oauth/register.", "",
              f"- Hub: https://{domain}/ · agent card https://{domain}/.well-known/agent-card.json · "
              f"MCP https://api.{domain}/@/mcp · https://{domain}/llms.txt", "", "## Agents", ""]
@@ -159,11 +163,24 @@ def short(text: str, limit: int) -> str:
     return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
 
 
-def prepare_mcpregistry(domain: str, manifests: list[dict], state: dict) -> None:
+def titled(name: str, text: str) -> str:
+    return text if text.startswith(name) else f"{name}: {text}".rstrip(": ")
+
+
+def registry_latest(name: str) -> dict | None:
+    r = requests.get(MCP, params={"search": name, "version": "latest", "limit": 100}, timeout=30)
+    r.raise_for_status()
+    return next((x["server"] for x in r.json().get("servers") or [] if x["server"]["name"] == name), None)
+
+
+def prepare_mcpregistry(domain: str, manifests: list[dict], state: dict, named: dict[str, str]) -> None:
     card = requests.get(f"https://{domain}/.well-known/agent-card.json", timeout=30).json()
-    targets = [("@", card.get("description") or domain)] if manifests else []
-    targets += [(slug, f"{slug} on {domain}: " + ", ".join(m["name"] for m in manifests if vertical_of(m) == slug))
-                for slug in sorted({vertical_of(m) for m in manifests})]
+    own = {vertical_of(m): titled(m["name"], m.get("description") or "") for m in manifests
+           if "/agents/" not in m["a2a_config"]["agent_card_url"]}
+    if manifests:
+        own["@"] = card.get("description") or domain
+    targets = [(slug, named.get(slug) or own.get(slug) or f"{slug} on {domain}")
+               for slug in sorted({vertical_of(m) for m in manifests} | set(own))]
     listed = state["mcpregistry"] = {}
     for slug, desc in targets:
         name = f"io.github.aihlp/{hub_id(domain)}" + ("" if slug == "@" else f"-{slug}")
@@ -173,10 +190,13 @@ def prepare_mcpregistry(domain: str, manifests: list[dict], state: dict) -> None
             "websiteUrl": f"https://{domain}/" + ("" if slug == "@" else slug),
             "remotes": [{"type": "streamable-http", "url": f"https://api.{domain}/{slug}/mcp"}],
         }
+        latest = registry_latest(name)
+        listed[name] = bool(latest) and all(latest.get(k) == server[k] for k in ("description", "websiteUrl", "remotes"))
+        if latest and not listed[name]:
+            major, minor, patch = latest["version"].split(".")
+            server["version"] = f"{major}.{minor}.{int(patch) + 1}"
         (ROOT / f"server-{name.split('/')[1]}.json").write_text(json.dumps(server, indent=2), encoding="utf-8")
-        r = requests.get(MCP, params={"search": name}, timeout=30)
-        listed[name] = bool(r.ok and any(x.get("server", x).get("name") == name for x in r.json().get("servers") or []))
-        print(f"mcpregistry {name}: listed={listed[name]}")
+        print(f"mcpregistry {name}: current={listed[name]} {server['version']} {server['description']}")
 
 
 def main() -> int:
@@ -192,12 +212,13 @@ def main() -> int:
         state = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         manifests = hub_manifests(domain)
         print(f"== {domain}: {len(manifests)} agents in agents/")
-        manifests = gate(domain, manifests, state)
+        named = hub.get("verticals") or {}
+        manifests = gate(domain, manifests, state, named)
         print(f"== {domain}: {len(manifests)} agents in ready verticals")
         write_hub_repo(domain, manifests, state)
         publish_a2aregistry(domain, manifests, state, args.live, args.per_run)
         publish_huggingface(domain, manifests, state, args.live)
-        prepare_mcpregistry(domain, manifests, state)
+        prepare_mcpregistry(domain, manifests, state, named)
         state.update({"domain": domain, "ready_agents": len(manifests), "checked": NOW})
         path.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return 0

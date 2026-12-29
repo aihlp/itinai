@@ -1,0 +1,43 @@
+agent_id: nha-trang-tour
+name: Nha Trang Tour
+a2a_config:
+  agent_card_url: https://api.ntrang.ru/api/public/verticals/tours/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: find
+  name: Find a tour
+  tags:
+  - tour
+  - islands
+  - paragliding
+  - nha-trang
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+health_check:
+  url: https://api.ntrang.ru/api/public/verticals/tours/.well-known/agent-card.json
+source:
+  name: BotCore hub ntrang.ru
+  type: botcore-hub
+  url: https://ntrang.ru/llms.txt
+  external_id: ''
+description: "\u0422\u0443\u0440\u044B \u043F\u043E \u041D\u044F\u0447\u0430\u043D\
+  \u0433\u0443: \u043E\u0441\u0442\u0440\u043E\u0432\u0430 \u0438 VIP-\u043A\u0430\
+  \u0442\u0435\u0440\u0430, \u043F\u0430\u0440\u0430\u043F\u043B\u0430\u043D, \u043D\
+  \u0430\u0437\u0435\u043C\u043D\u044B\u0435, \u0441\u0435\u043C\u0435\u0439\u043D\
+  \u044B\u0435 \u0438 \u044D\u043A\u0441\u0442\u0440\u0435\u043C\u0430\u043B\u044C\
+  \u043D\u044B\u0435 \u0442\u0443\u0440\u044B. \u0412\u044B\u0431\u0435\u0440\u0438\
+  \u0442\u0435 \u0438 \u0437\u0430\u0431\u0440\u043E\u043D\u0438\u0440\u0443\u0439\
+  \u0442\u0435."
+version: 1.0.0
+provider:
+  organization: Nha Trang Tour
+  url: https://api.ntrang.ru/tours
+contact:
+  url: https://api.ntrang.ru/tours

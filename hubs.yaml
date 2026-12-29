@@ -1,5 +1,7 @@
 # Our own BotCore hubs. The sync workflow reads each hub's llms.txt tree and lists every agent it publishes.
 # exclude: regexes on agent-card URLs that must never be listed (test fixtures until removed from the hub).
+# verticals: slug -> English listing text (max 100 chars). A vertical named here is published although its card has
+# only the standard BotCore skills; it still needs catalog items. Others take the text of their own card.
 hubs:
   - domain: ha2ah.com
     limit: 500
@@ -9,3 +11,18 @@ hubs:
     limit: 500
     exclude:
       - "/verticals/(tc-|test_)"
+  - domain: ntrang.ru
+    limit: 500
+    exclude:
+      - "/verticals/(tc-|test_)"
+      - "/agents/" # personal agents there have no name, skills or description yet
+      - "/verticals/(free|a2a|health)/" # no catalog of their own
+    verticals:
+      "@": "Nha Trang, Vietnam: find and order tours, scooter rental, food, cosmetics and local services."
+      ocs: "Oceanus Club, Nha Trang: order cosmetics, Vietnamese coffee, food boxes and scooter rental."
+      biz: "Marketing in Nha Trang: local blogger Reels and TikTok, ad campaigns, video tours, landing pages."
+      scooter: "Scooter rental in Nha Trang: electric scooters and petrol bikes, by the day or longer."
+      tours: "Nha Trang tours: islands, speedboats, paragliding, land and family tours. Find and book."
+      tools: "Everyday services in Nha Trang: AI automation lessons, babysitting, bicycle rental, food."
+      dental: "Dentistry in Nha Trang: request an exam, cleaning, braces, implants or whitening from a clinic."
+      realty: "Homes in Nha Trang: request an apartment, house, villa or room to rent, or a property to buy."

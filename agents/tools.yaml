@@ -1,0 +1,36 @@
+agent_id: tools
+name: Tools
+a2a_config:
+  agent_card_url: https://api.ntrang.ru/api/public/verticals/tools/.well-known/agent-card.json
+  protocol_version: 1.0.0
+skills:
+- id: find
+  name: Find a service or product
+  tags:
+  - services
+  - food
+  - rental
+- id: order
+  name: Place an order
+  tags:
+  - order
+- id: order-status
+  name: Check an order
+  tags:
+  - order
+  - status
+health_check:
+  url: https://api.ntrang.ru/api/public/verticals/tools/.well-known/agent-card.json
+source:
+  name: BotCore hub ntrang.ru
+  type: botcore-hub
+  url: https://ntrang.ru/llms.txt
+  external_id: ''
+description: "Tools: everyday services and goods in Nha Trang \u2014 AI automation\
+  \ lessons, smoothies and bento, babysitting, bicycle rental."
+version: 1.0.0
+provider:
+  organization: Tools
+  url: https://api.ntrang.ru/tools
+contact:
+  url: https://api.ntrang.ru/tools
