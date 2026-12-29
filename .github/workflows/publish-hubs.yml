@@ -83,6 +83,12 @@ jobs:
             cd "/tmp/$hub" && git add -A && { git diff --cached --quiet || { git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update from $hub hub" && git push -q origin HEAD:main; }; }; cd -
           done
 
+      - name: Channel report (where each hub is listed)
+        id: channels
+        continue-on-error: true
+        run: |
+          python scripts/channel-report.py
+
       - name: Save publish state
         run: |
           git config user.name "github-actions[bot]"
@@ -95,3 +101,9 @@ jobs:
           git add status
           git commit -qm "publish state $(date -u +%FT%TZ)"
           git push -f origin HEAD:publish-status
+
+      - name: Alarm if a listing is gone
+        if: steps.channels.outcome == 'failure'
+        run: |
+          echo "::error::A hub listing is gone or an endpoint does not answer: see status/CHANNELS.md on branch publish-status"
+          exit 1
