@@ -1,5 +1,5 @@
 agent_id: hub
-name: Hub
+name: allahub.com
 a2a_config:
   agent_card_url: https://api.allahub.com/api/public/verticals/@/.well-known/agent-card.json
   protocol_version: 1.0.0
@@ -26,8 +26,8 @@ source:
   type: botcore-hub
   url: https://allahub.com/llms.txt
   external_id: ''
-description: Find a provider or a product across every vertical of this hub and order
-  it. Ask in your own words.
+description: Find and order business services in Dubai and the UAE. Ask in your own
+  words.
 version: 1.0.0
 provider:
   organization: AI Marketing Representation
