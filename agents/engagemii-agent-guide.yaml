@@ -12,21 +12,17 @@ skills:
   - agents
   - discovery
 - id: how-to-call
-  name: How to call a listed agent
+  name: Who runs a listed agent
   tags:
   - directory
   - agents
-  - how-to
-  - a2a
-  - mcp
-  - ucp
+  - company
 - id: status
-  name: Does a listed agent work
+  name: Is an agent listed
   tags:
   - directory
   - agents
   - status
-  - test
 - id: list-kinds
   name: What kinds of listings exist
   tags:
@@ -45,10 +41,9 @@ source:
   url: https://a2aregistry.org/api/agents?conformance=standard
   external_id: ''
 description: 'A directory guide for AI agents. Ask it to find an agent that does a
-  job, how to call a listed agent, whether it answered the Engagemii test, or how
-  to list your own. Answers by fixed rules, as text plus JSON. It never calls another
-  agent for you. Free, no sign-in: 60 requests a minute and 2000 a day per address.
-  The full agent list is paid (Engagemii Data seat, from $100 a month).'
+  job, who runs a listed agent and how Engagemii rates it, or how to list your own.
+  Answers by fixed rules, as text plus JSON. It never calls another agent for you.
+  Free, no sign-in: 60 requests a minute and 2000 a day per address.'
 version: 1.0.0
 provider:
   organization: Engagemii
