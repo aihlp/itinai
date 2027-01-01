@@ -1,0 +1,22 @@
+agent_id: 'aback-tools'
+name: 'Aback Tools'
+a2a_config:
+  agent_card_url: 'https://abacktools.com/.well-known/agent-card.json'
+  protocol_version: '1.0.0'
+skills:
+  -
+    id: 'tool-search'
+    name: 'tool-search'
+    tags:
+      - 'tool-search'
+  -
+    id: 'online-tools'
+    name: 'online-tools'
+    tags:
+      - 'online-tools'
+source:
+  name: 'ITINAI Agent Submit Proxy'
+  type: 'manual'
+  url: 'https://itinai.com/'
+description: 'Finds the right one of 3,000+ free browser tools on abacktools.com (PDF, images, data, text, audio, video, calculators) and returns a link that opens it with the input filled in. Read-only, no key.'
+version: '1.0.0'
