@@ -1,0 +1,99 @@
+{
+  "a2aregistry": {
+    "https://api.ntrang.ru/api/public/verticals/biz/.well-known/agent-card.json": {
+      "error": "{'detail': 'Too many requests from this address. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2027-01-02T11:47:33+00:00"
+    },
+    "https://api.ntrang.ru/api/public/verticals/dental/.well-known/agent-card.json": {
+      "error": "{'detail': 'Too many requests from this address. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2027-01-02T11:47:33+00:00"
+    },
+    "https://api.ntrang.ru/api/public/verticals/ocs/.well-known/agent-card.json": {
+      "error": "{'detail': 'Too many requests from this address. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2027-01-02T11:47:33+00:00"
+    },
+    "https://api.ntrang.ru/api/public/verticals/tours/.well-known/agent-card.json": {
+      "error": "{'detail': 'Too many requests from this address. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2027-01-02T11:47:33+00:00"
+    },
+    "https://ntrang.ru/.well-known/agent-card.json": {
+      "error": "{'detail': 'Too many requests from this address. Retry after the time in the Retry-After header.'}",
+      "http": 429,
+      "id": null,
+      "registered": "2027-01-02T11:47:33+00:00"
+    }
+  },
+  "checked": "2027-01-02T11:48:47+00:00",
+  "domain": "ntrang.ru",
+  "gate": {
+    "@": {
+      "items": 84,
+      "own_skills": 0,
+      "ready": true
+    },
+    "biz": {
+      "items": 21,
+      "own_skills": 0,
+      "ready": true
+    },
+    "dental": {
+      "items": 6,
+      "own_skills": 7,
+      "ready": true
+    },
+    "ocs": {
+      "items": 48,
+      "own_skills": 0,
+      "ready": true
+    },
+    "realty": {
+      "items": 6,
+      "own_skills": 7,
+      "ready": true
+    },
+    "scooter": {
+      "items": 27,
+      "own_skills": 0,
+      "ready": true
+    },
+    "tools": {
+      "items": 44,
+      "own_skills": 0,
+      "ready": true
+    },
+    "tours": {
+      "items": 41,
+      "own_skills": 0,
+      "ready": true
+    }
+  },
+  "hub_repo": {
+    "agents": 8,
+    "built": "2027-01-02T11:48:47+00:00",
+    "repo": "aihlp/ntrang"
+  },
+  "huggingface": {
+    "http": 200,
+    "space": "vlruso/ntrang-agents",
+    "updated": "2027-01-02T11:47:33+00:00"
+  },
+  "mcpregistry": {
+    "io.github.aihlp/ntrang": true,
+    "io.github.aihlp/ntrang-biz": true,
+    "io.github.aihlp/ntrang-dental": true,
+    "io.github.aihlp/ntrang-ocs": true,
+    "io.github.aihlp/ntrang-realty": true,
+    "io.github.aihlp/ntrang-scooter": true,
+    "io.github.aihlp/ntrang-tools": true,
+    "io.github.aihlp/ntrang-tours": true
+  },
+  "ready_agents": 8
+}

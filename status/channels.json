@@ -1,0 +1,125 @@
+{
+  "ha2ah.com": {
+    "MCP endpoint answers": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "MCP Registry": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Glama": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "GitHub": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Hugging Face": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "TensorBlock": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "punkpeye remote MCP": {
+      "state": "missing"
+    },
+    "pab1it0 awesome-a2a": {
+      "state": "missing"
+    },
+    "ai-boost awesome-a2a": {
+      "state": "missing"
+    }
+  },
+  "allahub.com": {
+    "MCP endpoint answers": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "MCP Registry": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Glama": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "GitHub": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Hugging Face": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "TensorBlock": {
+      "state": "listed",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02"
+    },
+    "punkpeye remote MCP": {
+      "state": "missing"
+    },
+    "pab1it0 awesome-a2a": {
+      "state": "missing"
+    },
+    "ai-boost awesome-a2a": {
+      "state": "missing"
+    }
+  },
+  "ntrang.ru": {
+    "MCP endpoint answers": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "MCP Registry": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Glama": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "GitHub": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "Hugging Face": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "TensorBlock": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "state": "listed"
+    },
+    "punkpeye remote MCP": {
+      "state": "missing"
+    },
+    "pab1it0 awesome-a2a": {
+      "state": "missing"
+    },
+    "ai-boost awesome-a2a": {
+      "state": "missing"
+    }
+  }
+}
