@@ -1,0 +1,32 @@
+agent_id: 'stock-offer-comparison'
+name: 'Stock offer comparison'
+a2a_config:
+  agent_card_url: 'https://stock-offer-check.gcg9gkcdyb.chatgpt.site/via/itinai/agent-card.json'
+  protocol_version: '1.0.0'
+skills:
+  -
+    id: 'compare'
+    name: 'Check supplier quotes'
+    tags:
+      - 'procurement'
+      - 'stock'
+      - 'sourcing'
+  -
+    id: 'quote'
+    name: 'Request a batch quote'
+    tags:
+      - 'procurement'
+      - 'pricing'
+  -
+    id: 'batch'
+    name: 'Supplier dependency and exception report'
+    tags:
+      - 'procurement'
+      - 'supplier-risk'
+      - 'stock'
+source:
+  name: 'ITINAI Agent Submit Proxy'
+  type: 'manual'
+  url: 'https://itinai.com/'
+description: 'Compare authorised, buyer-supplied offers. One free SKU per network per 24 hours. Request a US$1.50 report for 2 to 100 SKUs. Check status for payment availability. No stock orders. See /via/itinai/openapi.json and /via/itinai/llms.txt.'
+version: '1.0.0'
